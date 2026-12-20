@@ -137,7 +137,7 @@ Previews are arranged from the smallest alerts to the largest panels. Where a GI
 <tr><th align="center">Headset connected</th><th align="center">Headset disconnected</th></tr>
 <tr><td align="center"><img src="docs/images/v1.0/preview-headset-connected.png" width="290" alt="Headset connection pop-up with a headphones icon"></td><td align="center"><img src="docs/images/v1.0/preview-headset-disconnected.png" width="290" alt="Headset disconnect pop-up with matching icon"></td></tr>
 <tr><th align="center">Speaker connected</th><th align="center">Speaker disconnect · GIF</th></tr>
-<tr><td align="center"><img src="docs/images/v1.0/preview-speaker-connected.png" width="290" alt="Speaker connection pop-up with a speaker icon"></td><td align="center"><img src="docs/images/v1.0/speaker-disconnect-motion.gif" width="290" alt="Speaker disconnect pop-up appearing and dismissing"></td></tr>
+<tr><td align="center"><img src="docs/images/v1.0/preview-speaker-connected.png" width="290" alt="Speaker connection pop-up with a speaker icon"></td><td align="center"><img src="docs/images/v1.0/speaker-disconnect-motion-transparent.gif" width="290" alt="Speaker disconnect pop-up appearing and dismissing"></td></tr>
 </table>
 </div>
 
@@ -146,9 +146,9 @@ Previews are arranged from the smallest alerts to the largest panels. Where a GI
 <div align="center">
 <table>
 <tr><th align="center">Clock &amp; connections</th><th align="center">Music player · GIF</th></tr>
-<tr><td align="center"><img src="docs/images/v1.0/preview-clock.png" width="335" alt="Expanded clock and device status view"></td><td align="center"><img src="docs/images/v1.0/music.gif" width="335" alt="Music player expansion demo"></td></tr>
+<tr><td align="center"><img src="docs/images/v1.0/preview-clock.png" width="335" alt="Expanded clock and device status view"></td><td align="center"><img src="docs/images/v1.0/music-transparent.gif" width="335" alt="Music player expansion demo"></td></tr>
 <tr><th align="center">Timer · GIF</th><th align="center">Quick Controls · GIF</th></tr>
-<tr><td align="center"><img src="docs/images/v1.0/timer.gif" width="335" alt="Timer demo"></td><td align="center"><img src="docs/images/v1.0/quick-controls-motion.gif" width="335" alt="Quick Controls opening from the pill"></td></tr>
+<tr><td align="center"><img src="docs/images/v1.0/timer-transparent.gif" width="335" alt="Timer demo"></td><td align="center"><img src="docs/images/v1.0/quick-controls-motion-transparent.gif" width="335" alt="Quick Controls opening from the pill"></td></tr>
 <tr><th align="center">App menu</th><th align="center">Hourly weather</th></tr>
 <tr><td align="center"><img src="docs/images/v1.0/preview-menu.png" width="335" alt="App menu preview"></td><td align="center"><img src="docs/images/v1.0/preview-weather.png" width="335" alt="Hourly weather preview"></td></tr>
 <tr><th align="center">System Monitor</th><th align="center">Screen QR Code</th></tr>
@@ -158,16 +158,22 @@ Previews are arranged from the smallest alerts to the largest panels. Where a GI
 
 ### Full panels
 
-<div align="center">
-<table>
-<tr><th align="center">Clipboard History · GIF</th><th align="center">Appearance</th></tr>
-<tr><td align="center"><img src="docs/images/v1.0/clipboard-motion.gif" width="440" alt="Clipboard History demo"></td><td align="center"><img src="docs/images/v1.0/preview-appearance.png" width="440" alt="Appearance preview"></td></tr>
-<tr><th align="center">Settings</th><th align="center">Study Hub · GIF</th></tr>
-<tr><td align="center"><img src="docs/images/v1.0/preview-settings.png" width="440" alt="Settings preview"></td><td align="center"><img src="docs/images/v1.0/study-hub-motion.gif" width="440" alt="Study Hub opening with sample tasks"></td></tr>
-<tr><th colspan="2" align="center">AI Assistant</th></tr>
-<tr><td colspan="2" align="center"><img src="docs/images/v1.0/preview-ai-assistant.png" width="440" alt="AI Assistant preview"></td></tr>
-</table>
-</div>
+<p align="center">
+<strong>Clipboard History · GIF &nbsp; · &nbsp; Appearance</strong><br>
+<img src="docs/images/v1.0/clipboard-motion-transparent.gif" width="46%" alt="Clipboard History demo">
+<img src="docs/images/v1.0/preview-appearance.png" width="46%" alt="Appearance preview">
+</p>
+
+<p align="center">
+<strong>Settings &nbsp; · &nbsp; Study Hub · To Do scrolling</strong><br>
+<img src="docs/images/v1.0/preview-settings.png" width="46%" alt="Settings preview">
+<img src="docs/images/v1.0/study-hub-todo-scroll.gif" width="46%" alt="Study Hub To Do list scrolling through sample tasks">
+</p>
+
+<p align="center">
+<strong>AI Assistant</strong><br>
+<img src="docs/images/v1.0/preview-ai-assistant.png" width="46%" alt="AI Assistant preview">
+</p>
 
 *The earbuds GIF is the same asset bundled in the v1.0 EXE. All other previews were rendered from the v1.0 source snapshot in a temporary profile with demo data. They do not record a live device or player.*
 
