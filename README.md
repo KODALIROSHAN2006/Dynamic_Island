@@ -184,7 +184,7 @@ See [Contributing](CONTRIBUTING.md) for tests and [Rebuild notes](docs/REBUILD.m
 ## 7. Contributors
 
 - **[Kodali Roshan](https://github.com/KODALIROSHAN2006)** — project creator and maintainer.
-- **Development assistance:** Built with help from OpenAI Codex and ChatGPT.
+- **AI tools acknowledged by the maintainer:** OpenAI Codex, ChatGPT (GPT‑6.3 Astra), and dot. These are AI tools, not repository collaborators.
 
 Want to help? Start with the [contribution guide](CONTRIBUTING.md). See [Credits and third-party notices](CREDITS.md) for design references and library attribution.
 
