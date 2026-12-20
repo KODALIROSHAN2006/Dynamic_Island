@@ -118,91 +118,38 @@ Previews are ordered from the shortest pill and pop-ups to the tallest panels. E
 
 ### Compact pills and pop-ups
 
-<p align="center">
-<sub><strong>Volume &nbsp; · &nbsp; Brightness</strong></sub><br>
-<img src="docs/images/v1.0/preview-volume.png" width="37%" alt="Volume preview">
-<img src="docs/images/v1.0/preview-brightness.png" width="37%" alt="Brightness preview">
-</p>
-
-<p align="center">
-<sub><strong>Charging &nbsp; · &nbsp; Headset connected</strong></sub><br>
-<img src="docs/images/v1.0/preview-charging.png" width="37%" alt="Charging preview">
-<img src="docs/images/v1.0/preview-headset-connected.png" width="37%" alt="Headset connection pop-up with a headphones icon">
-</p>
-
-<p align="center">
-<sub><strong>Speaker connected &nbsp; · &nbsp; Network connected</strong></sub><br>
-<img src="docs/images/v1.0/preview-speaker-connected.png" width="37%" alt="Speaker connection pop-up with a speaker icon">
-<img src="docs/images/v1.0/preview-network-connected.png" width="37%" alt="Network connected preview">
-</p>
-
-<p align="center">
-<sub><strong>Earbuds disconnected &nbsp; · &nbsp; Headset disconnected</strong></sub><br>
-<img src="docs/images/v1.0/preview-bluetooth-disconnected.png" width="37%" alt="Bluetooth disconnection pop-up preview">
-<img src="docs/images/v1.0/preview-headset-disconnected.png" width="37%" alt="Headset disconnect pop-up with matching icon">
-</p>
-
-<p align="center">
-<sub><strong>Now Playing &nbsp; · &nbsp; Timer finished</strong></sub><br>
-<img src="docs/images/v1.0/preview-now-playing.png" width="37%" alt="Now Playing preview">
-<img src="docs/images/v1.0/preview-timer-finished.png" width="37%" alt="Timer finished preview">
-</p>
-
-<p align="center">
-<sub><strong>Earbuds connect · GIF &nbsp; · &nbsp; Idle clock</strong></sub><br>
-<img src="assets/approved-connected-animation.gif" width="37%" alt="Bundled earbuds connection animation">
-<img src="docs/images/v1.0/preview-idle.png" width="37%" alt="Idle clock preview">
-</p>
-
-<p align="center">
-<sub><strong>Speaker disconnect · GIF</strong></sub><br>
-<img src="docs/images/v1.0/speaker-disconnect-motion-transparent.gif" width="37%" alt="Speaker disconnect pop-up appearing and dismissing">
-</p>
+<div align="center">
+<table width="100%" align="center">
+<tr><td width="50%" align="center"><strong>Volume</strong><br><br><img src="docs/images/v1.0/preview-volume.png" width="74%" alt="Volume preview"></td><td width="50%" align="center"><strong>Brightness</strong><br><br><img src="docs/images/v1.0/preview-brightness.png" width="74%" alt="Brightness preview"></td></tr>
+<tr><td width="50%" align="center"><strong>Charging</strong><br><br><img src="docs/images/v1.0/preview-charging.png" width="74%" alt="Charging preview"></td><td width="50%" align="center"><strong>Headset connected</strong><br><br><img src="docs/images/v1.0/preview-headset-connected.png" width="74%" alt="Headset connection pop-up with a headphones icon"></td></tr>
+<tr><td width="50%" align="center"><strong>Speaker connected</strong><br><br><img src="docs/images/v1.0/preview-speaker-connected.png" width="74%" alt="Speaker connection pop-up with a speaker icon"></td><td width="50%" align="center"><strong>Network connected</strong><br><br><img src="docs/images/v1.0/preview-network-connected.png" width="74%" alt="Network connected preview"></td></tr>
+<tr><td width="50%" align="center"><strong>Earbuds disconnected</strong><br><br><img src="docs/images/v1.0/preview-bluetooth-disconnected.png" width="74%" alt="Bluetooth disconnection pop-up preview"></td><td width="50%" align="center"><strong>Headset disconnected</strong><br><br><img src="docs/images/v1.0/preview-headset-disconnected.png" width="74%" alt="Headset disconnect pop-up with matching icon"></td></tr>
+<tr><td width="50%" align="center"><strong>Now Playing</strong><br><br><img src="docs/images/v1.0/preview-now-playing.png" width="74%" alt="Now Playing preview"></td><td width="50%" align="center"><strong>Timer finished</strong><br><br><img src="docs/images/v1.0/preview-timer-finished.png" width="74%" alt="Timer finished preview"></td></tr>
+<tr><td width="50%" align="center"><strong>Earbuds connect · GIF</strong><br><br><img src="assets/approved-connected-animation.gif" width="74%" alt="Bundled earbuds connection animation"></td><td width="50%" align="center"><strong>Idle clock</strong><br><br><img src="docs/images/v1.0/preview-idle.png" width="74%" alt="Idle clock preview"></td></tr>
+<tr><td colspan="2" align="center"><strong>Speaker disconnect · GIF</strong><br><br><img src="docs/images/v1.0/speaker-disconnect-motion-transparent.gif" width="37%" alt="Speaker disconnect pop-up appearing and dismissing"></td></tr>
+</table>
+</div>
 
 ### Expanded controls and tools
 
-<p align="center">
-<sub><strong>Timer · GIF &nbsp; · &nbsp; Clipboard History · GIF</strong></sub><br>
-<img src="docs/images/v1.0/timer-transparent.gif" width="42%" alt="Timer demo">
-<img src="docs/images/v1.0/clipboard-motion-transparent.gif" width="42%" alt="Clipboard History demo">
-</p>
-
-<p align="center">
-<sub><strong>Screen QR Code &nbsp; · &nbsp; Clock &amp; connections</strong></sub><br>
-<img src="docs/images/v1.0/preview-screen-qr.png" width="42%" alt="Screen QR Code preview">
-<img src="docs/images/v1.0/preview-clock.png" width="42%" alt="Expanded clock and device status view">
-</p>
-
-<p align="center">
-<sub><strong>Quick Controls · GIF &nbsp; · &nbsp; Hourly weather</strong></sub><br>
-<img src="docs/images/v1.0/quick-controls-motion-transparent.gif" width="42%" alt="Quick Controls opening from the pill">
-<img src="docs/images/v1.0/preview-weather.png" width="42%" alt="Hourly weather preview">
-</p>
-
-<p align="center">
-<sub><strong>System Monitor &nbsp; · &nbsp; Music player · GIF</strong></sub><br>
-<img src="docs/images/v1.0/preview-system-monitor.png" width="42%" alt="System Monitor preview">
-<img src="docs/images/v1.0/music-transparent.gif" width="42%" alt="Music player expansion demo">
-</p>
+<div align="center">
+<table width="100%" align="center">
+<tr><td width="50%" align="center"><strong>Timer · GIF</strong><br><br><img src="docs/images/v1.0/timer-transparent.gif" width="84%" alt="Timer demo"></td><td width="50%" align="center"><strong>Clipboard History · GIF</strong><br><br><img src="docs/images/v1.0/clipboard-motion-transparent.gif" width="84%" alt="Clipboard History demo"></td></tr>
+<tr><td width="50%" align="center"><strong>Screen QR Code</strong><br><br><img src="docs/images/v1.0/preview-screen-qr.png" width="84%" alt="Screen QR Code preview"></td><td width="50%" align="center"><strong>Clock &amp; connections</strong><br><br><img src="docs/images/v1.0/preview-clock.png" width="84%" alt="Expanded clock and device status view"></td></tr>
+<tr><td width="50%" align="center"><strong>Quick Controls · GIF</strong><br><br><img src="docs/images/v1.0/quick-controls-motion-transparent.gif" width="84%" alt="Quick Controls opening from the pill"></td><td width="50%" align="center"><strong>Hourly weather</strong><br><br><img src="docs/images/v1.0/preview-weather.png" width="84%" alt="Hourly weather preview"></td></tr>
+<tr><td width="50%" align="center"><strong>System Monitor</strong><br><br><img src="docs/images/v1.0/preview-system-monitor.png" width="84%" alt="System Monitor preview"></td><td width="50%" align="center"><strong>Music player · GIF</strong><br><br><img src="docs/images/v1.0/music-transparent.gif" width="84%" alt="Music player expansion demo"></td></tr>
+</table>
+</div>
 
 ### Full panels
 
-<p align="center">
-<sub><strong>Study Hub · To Do scrolling &nbsp; · &nbsp; AI Assistant</strong></sub><br>
-<img src="docs/images/v1.0/study-hub-todo-scroll.gif" width="46%" alt="Study Hub To Do list scrolling through sample tasks">
-<img src="docs/images/v1.0/preview-ai-assistant.png" width="46%" alt="AI Assistant preview">
-</p>
-
-<p align="center">
-<sub><strong>Settings &nbsp; · &nbsp; Appearance</strong></sub><br>
-<img src="docs/images/v1.0/preview-settings.png" width="46%" alt="Settings preview">
-<img src="docs/images/v1.0/preview-appearance.png" width="46%" alt="Appearance preview">
-</p>
-
-<p align="center">
-<sub><strong>App menu</strong></sub><br>
-<img src="docs/images/v1.0/preview-menu.png" width="46%" alt="App menu preview">
-</p>
+<div align="center">
+<table width="100%" align="center">
+<tr><td width="50%" align="center"><strong>Study Hub · To Do scrolling</strong><br><br><img src="docs/images/v1.0/study-hub-todo-scroll.gif" width="92%" alt="Study Hub To Do list scrolling through sample tasks"></td><td width="50%" align="center"><strong>AI Assistant</strong><br><br><img src="docs/images/v1.0/preview-ai-assistant.png" width="92%" alt="AI Assistant preview"></td></tr>
+<tr><td width="50%" align="center"><strong>Settings</strong><br><br><img src="docs/images/v1.0/preview-settings.png" width="92%" alt="Settings preview"></td><td width="50%" align="center"><strong>Appearance</strong><br><br><img src="docs/images/v1.0/preview-appearance.png" width="92%" alt="Appearance preview"></td></tr>
+<tr><td colspan="2" align="center"><strong>App menu</strong><br><br><img src="docs/images/v1.0/preview-menu.png" width="46%" alt="App menu preview"></td></tr>
+</table>
+</div>
 
 *The earbuds GIF is the same asset bundled in the v1.0 EXE. All other previews were rendered from the v1.0 source snapshot in a temporary profile with demo data. They do not record a live device or player.*
 
