@@ -21,7 +21,7 @@ from .weather import fetch_json
 
 ASSET = "DynamicIsland.exe"
 STANDALONE_NAMES = (ASSET, "DynamicIslandPython.exe")
-DEFAULT_REPO = "KODALIROSHAN2006/Dynamic-Island-for-windows"
+DEFAULT_REPO = "KODALIROSHAN2006/Dynamic_Island"
 LEGACY_REPO = "KODALIROSHAN2006/dynamic-island"
 # Historical preview release, published before the 1.x numbering restart.
 LEGACY_RELEASE_TAGS = frozenset({"v2.1"})

@@ -23,7 +23,7 @@ SOURCES = ("LRCLIB",)
 Lines = list[tuple[float, str]]
 
 _SIGNATURE_URL = "https://lrclib.net/api/get"
-_PROJECT_URL = "https://github.com/KODALIROSHAN2006/Dynamic-Island-for-windows"
+_PROJECT_URL = "https://github.com/KODALIROSHAN2006/Dynamic_Island"
 _READ_LIMIT = 512 * 1024
 _REQUEST_INTERVAL = 0.25
 _OUTAGE_PAUSE = 30.0

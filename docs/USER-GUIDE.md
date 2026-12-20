@@ -4,8 +4,8 @@
 
 ## 1. Start the Island
 
-1. On Windows 11 x64, download **Dynamic Island.exe** from the private v1.0 release's **Assets**. GitHub's **Source code** archives are not the runnable app.
-2. Quit any older copy, then double-click **Dynamic Island.exe**. No extraction or Python installation is needed.
+1. On Windows 11 x64, download **Dynamic Island.exe** from the v1.0 release's **Assets**. GitHub's **Source code** archives are not the runnable app.
+2. Open the EXE directly; no extraction is needed.
 3. Look for the pill at the top of your display. Right-click it to open the app menu.
 4. For automatic startup, open **Settings → Launch at startup**. Otherwise, run the EXE whenever you want the Island.
 
@@ -100,5 +100,5 @@ Keys are stored in Windows Credential Manager; requests go to the provider you c
 
 - **Appearance:** Choose Auto, Light, or Dark; adjust scale and top gap; choose the accent, equalizer, seek-hover style, and player background. Accent applies only to selected UI elements.
 - **Settings:** Toggle Do Not Disturb, fullscreen hiding, or sign-in startup. Choose a lyric transition; the display option appears on multi-monitor setups. When the app detects fullscreen video, hiding remains active while the video is paused and ends on fullscreen exit.
-- **Updates:** Check the [private release page](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0) for this build. This build does not automatically fetch updates from this private repository.
+- **Updates:** Download future builds from [GitHub Releases](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases). The original v1.0 EXE checks a retired release feed by default. If you use its Software Update panel, close the app, set the Windows user environment variable `ISLAND_RELEASE_REPO` to `KODALIROSHAN2006/Dynamic_Island`, and reopen it. The original EXE and its settings files are otherwise unchanged.
 - **Quit Island:** Choose it at the bottom of Settings to stop the app entirely. Reopen the EXE to bring the pill back.

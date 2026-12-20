@@ -16,13 +16,13 @@ A desktop pill for Windows 11, built by Kodali Roshan with Python and PySide6.
 
 ## 1. Download and launch
 
-1. Sign in to GitHub with access to this private repo. Open [v1.0](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0) and download **Dynamic Island.exe** under **Assets**.
+1. Open [v1.0](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0) and download **Dynamic Island.exe** under **Assets**.
 2. Quit any older copy of Dynamic Island, then open the EXE on **Windows 11 x64**. No installer, extraction, or separate Python installation is needed.
 3. Look for the pill at the top of your screen. Click it to expand, or right-click to open the app menu.
 
 The **Source code (zip)** and **Source code (tar.gz)** downloads are for reading or building the app. They’re not needed to run it.
 
-> **About this build:** v1.0 is an unsigned private test build. It passed startup testing on the development laptop; fresh-PC and full hardware compatibility are not yet verified. Check the executable’s SHA-256 in the [verification notes](docs/WINDOWS-QA.md) before running it.
+> **About this build:** v1.0 is an unsigned test build. It passed startup testing on the development laptop; fresh-PC and full hardware compatibility are not yet verified. Check the executable’s SHA-256 in the [verification notes](docs/WINDOWS-QA.md) before running it.
 
 <div align="center">
 

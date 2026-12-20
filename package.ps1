@@ -39,7 +39,7 @@ InstallerType: inno
 Installers:
   - Architecture: x64
     Scope: user
-    InstallerUrl: https://github.com/KODALIROSHAN2006/Dynamic-Island-for-windows/releases/download/v$version/$installer
+    InstallerUrl: https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/download/v$version/$installer
     InstallerSha256: $sha
 ManifestType: singleton
 ManifestVersion: 1.6.0

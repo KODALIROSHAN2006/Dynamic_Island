@@ -31,7 +31,7 @@ Do not distribute these test builds.
   This established the binary families below; it was not recursive license
   examination of the embedded standard-library ZIP, Python archive, binaries,
   or every transitive dependency. It is not an SBOM for any future build.
-  Public [release inventory and hashes](https://github.com/KODALIROSHAN2006/Dynamic-Island-for-windows/releases/expanded_assets/v1.0).
+  The historical release inventory was hosted in the retiring repository. The hash above records the inspected archive; the current release contains a different executable.
 
 ## Desktop: observed in the v1.0 package
 
