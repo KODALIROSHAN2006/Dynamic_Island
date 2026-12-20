@@ -10,7 +10,7 @@ A desktop pill for Windows 11, built by Kodali Roshan with Python and PySide6.
 
 <img src="docs/images/preview-compact.png" width="300" alt="Compact Dynamic Island pill showing album art, track information, and an equalizer">
 
-[Quick start](#1-download-and-launch) · [Controls](#2-learn-the-controls) · [Feature walkthrough](#3-use-the-app) · [AI setup](#4-set-up-the-optional-ai-assistant) · [Screenshots](#5-explore-the-screen-gallery)
+[Quick start](#1-download-and-launch) · [Controls](#2-learn-the-controls) · [Feature walkthrough](#3-use-the-app) · [Screenshots & GIFs](#4-explore-the-screen-gallery) · [AI setup](#5-set-up-the-optional-ai-assistant)
 
 </div>
 
@@ -99,22 +99,31 @@ Tools open from the pill’s **right-click menu** unless noted otherwise.
 | **Appearance & Settings** | Choose a theme, adjust the pill, and set preferences such as Launch at startup. |
 | **System pop-ups** | See changes to volume, brightness, charging, network, or playback, and get an alert when a timer ends. |
 
-## 4. Set up the optional AI Assistant
-
-1. In **Settings → AI Provider**, choose **Gemini** or **OpenRouter**.
-2. Save an API key from your own provider account. Select an available model; you only need one provider.
-3. Open **AI Assistant** from the menu or Quick Controls and try a prompt. Use Smart Search matches to jump to the relevant app screen.
-
-Direct Gemini requests are text-only in this build. Model availability and quotas depend on the provider.
-
-You only need one provider. No key is included, and you don’t need one for the rest of the app. See [Privacy](PRIVACY.md) for how the app handles settings and external services.
-
 <a id="screen-gallery"></a>
 <a id="pop-up-gallery"></a>
 
-## 5. Explore the screen gallery
+## 4. Explore the screen gallery
 
-<table>
+### In motion
+
+<table width="100%" align="center">
+<tr><th width="50%" align="center">Earbuds connect</th><th width="50%" align="center">Music player</th></tr>
+<tr>
+<td align="center"><img src="assets/approved-connected-animation.gif" width="320" alt="Bundled earbuds connection animation"></td>
+<td align="center"><img src="docs/images/music.gif" width="320" alt="Music player expansion demo"></td>
+</tr>
+<tr><th align="center">Clipboard History</th><th align="center">Timer</th></tr>
+<tr>
+<td align="center"><img src="docs/images/shelf.gif" width="320" alt="Clipboard History demo"></td>
+<td align="center"><img src="docs/images/timer.gif" width="320" alt="Timer demo"></td>
+</tr>
+</table>
+
+*The earbuds GIF is included in v1.0. The other animations are walkthrough previews with sample data.*
+
+### Screenshots
+
+<table width="100%" align="center">
 <tr>
 <th width="50%">Music player</th>
 <th width="50%">Clock &amp; connections</th>
@@ -151,10 +160,9 @@ You only need one provider. No key is included, and you don’t need one for the
 
 *Screenshots use sample data. Some previews show earlier layouts; live device names and battery values come from Windows.*
 
-<details>
-<summary><strong>More screens and pop-ups</strong></summary>
+### More screens and pop-ups
 
-<table>
+<table width="100%" align="center">
 <tr><th width="50%">App menu</th><th width="50%">Appearance</th></tr>
 <tr><td align="center"><img src="docs/images/preview-menu.png" width="330" alt="App menu preview"></td><td align="center"><img src="docs/images/preview-appearance.png" width="330" alt="Appearance preview"></td></tr>
 <tr><th width="50%">Settings</th><th width="50%">Idle clock</th></tr>
@@ -171,17 +179,16 @@ You only need one provider. No key is included, and you don’t need one for the
 <tr><td align="center"><img src="docs/images/preview-timer-finished.png" width="330" alt="Timer finished preview"></td><td align="center"><img src="docs/images/preview-network-connected.png" width="330" alt="Network connected preview"></td></tr>
 </table>
 
-</details>
 
-<details>
-<summary><strong>Animation previews</strong></summary>
+## 5. Set up the optional AI Assistant
 
-- [Player expansion](docs/images/music.gif)
-- [Bluetooth connection](docs/images/earbuds-procedural.gif) (design preview; the packaged earbuds animation differs)
-- [Clipboard History](docs/images/shelf.gif)
-- [Timer](docs/images/timer.gif)
+1. In **Settings → AI Provider**, choose **Gemini** or **OpenRouter**.
+2. Save an API key from your own provider account. Select an available model; you only need one provider.
+3. Open **AI Assistant** from the menu or Quick Controls and try a prompt. Use Smart Search matches to jump to the relevant app screen.
 
-</details>
+Direct Gemini requests are text-only in this build. Model availability and quotas depend on the provider.
+
+You only need one provider. No key is included, and you don’t need one for the rest of the app. See [Privacy](PRIVACY.md) for how the app handles settings and external services.
 
 <a id="build-from-source"></a>
 
