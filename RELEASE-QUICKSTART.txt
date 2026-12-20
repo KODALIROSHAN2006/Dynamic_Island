@@ -1,8 +1,7 @@
-Dynamic Island for Windows development builds
+Dynamic Island v1.0 for Windows
 
-Keep the historical v1.0 tag and assets unchanged. Local builds are for testing only.
-Follow CONTRIBUTING.md to set up Python 3.13 x64 and run the Windows checks.
-Use python build.py for dist\DynamicIsland.exe and docs/REBUILD.md to inspect it.
-Run python tools/verify_release.py --check-distribution before release preparation.
-If blocked, stop. The unresolved evidence is in docs/THIRD-PARTY-INVENTORY.md.
-Never upload development binaries in place of verified packages.
+Private test release: https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0
+
+Download Dynamic Island.exe from Assets. The Source code archives are for building or reviewing the app. The EXE is unsigned; see docs/WINDOWS-QA.md for its checksum and verification scope.
+
+For source builds, use Python 3.13 x64 and follow CONTRIBUTING.md and docs/REBUILD.md. The private test build is not cleared for public distribution; see docs/THIRD-PARTY-INVENTORY.md.

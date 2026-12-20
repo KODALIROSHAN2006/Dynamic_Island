@@ -1,17 +1,15 @@
 # Dynamic Island for Windows: User guide
 
-[Download v1.0](https://github.com/KODALIROSHAN2006/Dynamic-Island-for-windows/releases/tag/v1.0) · [Screen gallery](../README.md#screen-gallery) · [Pop-up gallery](../README.md#pop-up-gallery)
+[Download v1.0](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0)
 
 ## 1. Start the Island
 
-The download instructions below refer to v1.0. The [current source changes](../README.md#changes-since-v10) are awaiting a new release. If testing from source, use the [Windows setup steps](../README.md#build-from-source).
-
-1. On Windows 11 x64, download the portable ZIP from the release’s **Assets**. GitHub’s automatically generated **Source code** ZIP is not the runnable app.
-2. Extract the entire ZIP and open **DynamicIslandPython.exe**. If an older copy is running, quit it first. You don’t need Python.
+1. On Windows 11 x64, download **Dynamic Island.exe** from the private v1.0 release's **Assets**. GitHub's **Source code** archives are not the runnable app.
+2. Quit any older copy, then double-click **Dynamic Island.exe**. No extraction or Python installation is needed.
 3. Look for the pill at the top of your display. Right-click it to open the app menu.
 4. For automatic startup, open **Settings → Launch at startup**. Otherwise, run the EXE whenever you want the Island.
 
-The build is unsigned. Download only from the official release and verify the published checksum before trusting the EXE. Settings, keys, and clipboard data are kept separately.
+The build is unsigned. Download only from the official release and verify the checksum in the [Windows verification notes](WINDOWS-QA.md) before trusting the EXE. Settings, keys, and clipboard data are kept separately.
 
 For current source builds, choose a stable folder before enabling startup. If the app stays Off, check **Task Manager → Startup apps** and the shortcut in **Win+R → shell:startup**. Windows can disable a registered entry. Move the program only after turning the switch off, then enable it from the new path.
 
@@ -102,5 +100,5 @@ Keys are stored in Windows Credential Manager; requests go to the provider you c
 
 - **Appearance:** Choose Auto, Light, or Dark; adjust scale and top gap; choose the accent, equalizer, seek-hover style, and player background. Accent applies only to selected UI elements.
 - **Settings:** Toggle Do Not Disturb, fullscreen hiding, or sign-in startup. Choose a lyric transition; the display option appears on multi-monitor setups. When the app detects fullscreen video, hiding remains active while the video is paused and ends on fullscreen exit.
-- **Software update:** Go to **Settings → Software update** to check this GitHub repository for a newer stable release. In-app installation is for the packaged EXE; the downloadable ZIP is also available on [Releases](https://github.com/KODALIROSHAN2006/Dynamic-Island-for-windows/releases/latest).
+- **Updates:** Check the [private release page](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0) for this build. This build does not automatically fetch updates from this private repository.
 - **Quit Island:** Choose it at the bottom of Settings to stop the app entirely. Reopen the EXE to bring the pill back.

@@ -1,14 +1,10 @@
 # Change history
 
-## Unreleased
+## [v1.0](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0)
 
-- Verify per-user startup shortcuts, handle a vanished audio endpoint, and keep connection alerts visible during network changes.
-- Show laptop power in compact media, keep the left swipe, and highlight Quit Island in red.
-- Request Gemini search automatically when available. Keep free OpenRouter routing and simplify assistant navigation.
-- Preserve weather selections, debounce location search and reject incomplete forecast data.
-- Stop spectrum capture on pause, slow idle polling and enforce type checks on Windows.
-- Replace the historical earbud artwork, retain attribution and add [EXE inspection and Qt rebuild instructions](docs/REBUILD.md).
+- Private Windows x64 release with one standalone executable and matching app source.
+- Bluetooth connection notices display a centered device name at a shared font size. Disconnect notices use the matching device icon.
+- Direct Gemini submits text without automatic Google Search. The optional Assistant supports a user-supplied Gemini or OpenRouter key.
+- Smart Search matches open the relevant app view.
 
-## [v1.0](https://github.com/KODALIROSHAN2006/Dynamic-Island-for-windows/releases/tag/v1.0)
-
-The original standalone and portable assets remain available. See [the original hashes and inventory](docs/THIRD-PARTY-INVENTORY.md#historical-comparison).
+See the [verification notes](docs/WINDOWS-QA.md) for scope and limitations.
