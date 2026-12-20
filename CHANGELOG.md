@@ -9,6 +9,6 @@
 - Stop spectrum capture on pause, slow idle polling and enforce type checks on Windows.
 - Replace the historical earbud artwork, retain attribution and add [EXE inspection and Qt rebuild instructions](docs/REBUILD.md).
 
-## [v1.0](https://github.com/KODALIROSHAN2006/Dynamic-Island-for-windows/releases/tag/v1.0)
+## [v1.0](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0)
 
 The original standalone and portable assets remain available. See [the original hashes and inventory](docs/THIRD-PARTY-INVENTORY.md#historical-comparison).
