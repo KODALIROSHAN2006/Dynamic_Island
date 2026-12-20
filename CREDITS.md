@@ -1,7 +1,13 @@
 # Credits and licenses
 
 ### Dynamic Island project
-[Read the project’s MIT License](LICENSE). It applies to the original Dynamic Island Python contributions.
+[Read the project’s MIT License](LICENSE). It covers the original Dynamic Island Python contributions.
+
+- **Permission:** You may use, modify, and share the project code, including for commercial purposes.
+- **Condition:** Keep the copyright and license notice with copies or substantial portions of the code.
+- **Warranty:** The software is provided as is, without a warranty.
+
+This is a plain-language summary. The full license text controls.
 
 ### Windows libraries and other components
 [Read the PyWinRT notice](PYWINRT-LICENSE.txt). It credits the Windows Runtime library used by the app, not the Dynamic Island project itself. Its copyright and license text are reproduced separately.
@@ -12,7 +18,6 @@ For Qt, PySide6, and other bundled dependencies, see the [third-party inventory]
 
 This rebuild uses Lucide vector paths from lucide-static 1.91.0. The full ISC and MIT notices are in [LUCIDE-LICENSE.txt](LUCIDE-LICENSE.txt). The icons are bundled locally. No Node runtime is needed.
 
-The MIT license in this directory covers the original contributions to this Python edition. Third-party software, data and assets retain their own licensing terms.
 
 **Maintainer:** [Kodali Roshan](https://github.com/KODALIROSHAN2006). This Python/PySide project was built with AI-assisted development. The earlier Windows WPF [DynamicIsland 1.28.0 by mihailkotovski](https://github.com/mihailkotovski/DynamicIsland/tree/v1.28.0) was a behavior and visual reference. Mihail Kotovski retains credit for the referenced interaction design. The project is not affiliated with Apple.
 
