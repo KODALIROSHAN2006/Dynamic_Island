@@ -1,4 +1,14 @@
-# Credits and distribution notes
+# Credits and licenses
+
+| Scope | License or notice |
+| --- | --- |
+| Original Dynamic Island Python contributions | [Project MIT License](LICENSE) |
+| PyWinRT Windows bindings | [PyWinRT MIT notice](PYWINRT-LICENSE.txt), including the library’s copyright credits |
+| Qt, PySide6, and other bundled dependencies | [Third-party inventory](docs/THIRD-PARTY-INVENTORY.md) and [rebuild notes](docs/REBUILD.md) |
+
+The two MIT texts cover different code. The PyWinRT notice identifies the owners of that library; it does not change ownership of this project.
+
+## Attribution and distribution notes
 
 This rebuild uses Lucide vector paths from lucide-static 1.91.0. The full ISC and MIT notices are in [LUCIDE-LICENSE.txt](LUCIDE-LICENSE.txt). The icons are bundled locally. No Node runtime is needed.
 
@@ -8,7 +18,7 @@ The MIT license in this directory covers the original contributions to this Pyth
 
 The compared upstream tag did not contain a project-wide license file. Its public availability is not a basis for redistributing its code. The upstream WPF executable, C# and XAML and font bundles are not shipped in this tree. An exact-file match cannot detect translated code; see the [provenance record](docs/PROVENANCE.md) for verified changes and areas still under review.
 
-**Historical v1.0 earbud animation.** [AirPods (3rd generation) by polyman](https://sketchfab.com/3d-models/airpods-3e-generation-ed331e742ab944e683dcddd59ab0713e), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The upstream project removed the case and rendered [81 views in Blender](https://github.com/mihailkotovski/DynamicIsland/blob/v1.28.0/Gadgets/Earbuds.png). Version 1.0 shipped that unchanged sheet. The v1.0 credits document the stated permission; its terms were not independently authenticated in this audit. The asset is excluded from this project's MIT grant. The historical tag and release have not been rewritten.
+**Historical v1.0 earbud animation.** [AirPods (3rd generation) by polyman](https://sketchfab.com/3d-models/airpods-3e-generation-ed331e742ab944e683dcddd59ab0713e), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The upstream project removed the case and rendered [81 views in Blender](https://github.com/mihailkotovski/DynamicIsland/blob/v1.28.0/Gadgets/Earbuds.png). The earlier public Windows v1.0 release shipped that unchanged sheet; the private v1.0 build in this repository does not use it. The earlier release’s credits document the stated permission; its terms were not independently authenticated in this audit. The asset is excluded from this project's MIT grant. The historical tag and release have not been rewritten.
 
 **Approved connected animation.** [Kodali Roshan](https://github.com/KODALIROSHAN2006) confirmed ownership of the inputs and authorized public distribution of the exact connected animation bundled with this project. The asset is verified by SHA-256 in the Windows build recipe. No personal profile or settings are included.
 
@@ -23,4 +33,3 @@ The Windows Runtime bindings use [PyWinRT v3.2.1](https://github.com/pywinrt/pyw
 The Windows application uses Qt Core, Gui, Network, SVG and Widgets via PySide6 and Shiboken. For the open-source build, see [LGPLv3](COPYING-LGPL-3.0.txt), [GPLv3](COPYING-GPL-3.0.txt), [recipient rebuild instructions](docs/REBUILD.md) and the [distribution inventory](docs/THIRD-PARTY-INVENTORY.md). Review of the exact modules and plugins remains open. [Qt licensing](https://www.qt.io/development/open-source-lgpl-obligations)
 
 Lyrics and media artwork belong to their respective rights holders. The native app requests available synchronized lines from [LRCLIB’s documented API](https://lrclib.net/docs), when enabled. No sample songs, recordings, or lyrics catalogue are included.
-
