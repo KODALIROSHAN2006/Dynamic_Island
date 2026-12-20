@@ -24,15 +24,22 @@ The **Source code (zip)** and **Source code (tar.gz)** downloads are for reading
 
 > **About this build:** v1.0 is an unsigned private test build. It passed startup testing on the development laptop; fresh-PC and full hardware compatibility are not yet verified. Check the executable’s SHA-256 in the [verification notes](docs/WINDOWS-QA.md) before running it.
 
+<div align="center">
+
 ## 2. Learn the controls
 
-| Gesture | What it does |
-| --- | --- |
-| **Left-click** | Expand or collapse the current view. |
-| **Right-click** | Open the app menu and Settings. |
-| **Middle-click** or **hold left-click** | Open Quick Controls. |
-| **Scroll on the left half** | Adjust brightness where the display supports it. |
-| **Scroll on the right half** | Adjust Windows volume. |
+<table align="center">
+<thead><tr><th>Gesture</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td align="left"><strong>Left-click</strong></td><td align="left">Expand or collapse the current view.</td></tr>
+<tr><td align="left"><strong>Right-click</strong></td><td align="left">Open the app menu and Settings.</td></tr>
+<tr><td align="left"><strong>Middle-click</strong> or <strong>hold left-click</strong></td><td align="left">Open Quick Controls.</td></tr>
+<tr><td align="left"><strong>Scroll on the left half</strong></td><td align="left">Adjust brightness where the display supports it.</td></tr>
+<tr><td align="left"><strong>Scroll on the right half</strong></td><td align="left">Adjust Windows volume.</td></tr>
+</tbody>
+</table>
+
+</div>
 
 ## 3. Use the app
 
