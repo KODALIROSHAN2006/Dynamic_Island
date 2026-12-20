@@ -53,6 +53,12 @@ build instructions and any third-party plugin sources.
 | qt-everywhere-src-6.12.1.tar.xz | cedb7a6dd4aec5d1c9d03df46028a523c9a274869528a6f3041667f47d14966f |
 | pyside-setup-everywhere-src-6.12.1.tar.xz | 0aa1cc6fccad1a3d326c01a793597d2c7cc9c81a9da2c2dd37e5d0bab04f2300 |
 
+## Published v1.0 Qt binary check
+
+For the GitHub asset `Dynamic.Island.exe` (SHA-256 `c00d6f66c0340584bbf5bbb64f455ca2e536b37b0bb2ff0a61674c6c664bd578`), all 42 DLL and PYD files under the bundled PySide6 and Shiboken6 paths matched their paths and bytes in the official Windows x64 PySide6 Essentials and Shiboken6 6.12.1 wheels. The wheel downloads were checked against PyPI's advertised SHA-256 digests. This check covers the Qt/Python-binding binaries in those paths, not all dependencies in the executable.
+
+The result identifies the binary inputs. It does not establish a complete corresponding-source delivery route or a verified recipient replacement path for every bundled module in the published EXE. The distribution review remains open.
+
 ## Modified-source QtSvg exercise on Windows x64
 
 A local verification rebuilt QtSvg from the hash-pinned Qt 6.12.1 source
