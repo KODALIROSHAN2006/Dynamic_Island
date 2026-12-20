@@ -26,7 +26,7 @@ DISTRIBUTION_BLOCKERS = (
 REQUIRED_PORTABLE_FILES = (
     "README.md",
     "PRIVACY.md",
-    "LICENSE",
+    "LICENSE.md",
     "CREDITS.md",
     "LUCIDE-LICENSE.txt",
     "PYWINRT-LICENSE.txt",

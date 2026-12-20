@@ -101,7 +101,7 @@ def inspect(exe: Path, destination: Path) -> None:
     required = {
         "libcrypto-3.dll", "libssl-3.dll", "PySide6/plugins/tls/qschannelbackend.dll",
         "PySide6/Qt6Core.dll", "PySide6/plugins/platforms/qwindows.dll",
-        "notices/LICENSE", "notices/CREDITS.md", "notices/CPython/LICENSE.txt",
+        "notices/CREDITS.md", "notices/CPython/LICENSE.txt",
         "notices/COPYING-GPL-3.0.txt", "notices/COPYING-LGPL-3.0.txt",
         "notices/PYWINRT-LICENSE.txt", "notices/LUCIDE-LICENSE.txt", "notices/docs/REBUILD.md",
     }
@@ -111,6 +111,8 @@ def inspect(exe: Path, destination: Path) -> None:
     index = ROOT / "third_party" / "qt-6.12.1" / "index.json"
     for row in json.loads(index.read_text(encoding="utf-8"))["references"]:
         required.add(f"notices/third_party/qt-6.12.1/{row['sha256']}.txt")
+    if not {"notices/LICENSE", "notices/LICENSE.md"} & manifest.keys():
+        problems.append("missing project MIT license notice")
     problems.extend(sorted(required - manifest.keys()))
     with exe.open("rb") as stream:
         digest = hashlib.file_digest(stream, "sha256").hexdigest()

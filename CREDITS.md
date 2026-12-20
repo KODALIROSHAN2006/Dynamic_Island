@@ -1,7 +1,7 @@
 # Credits and licenses
 
 ### Dynamic Island project
-[Read the project’s MIT License](LICENSE). It covers the original Dynamic Island Python contributions.
+[Read the project’s MIT License](LICENSE.md). It covers the original Dynamic Island Python contributions.
 
 - **Permission:** You may use, modify, and share the project code, including for commercial purposes.
 - **Condition:** Keep the copyright and license notice with copies or substantial portions of the code.

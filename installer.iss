@@ -25,7 +25,7 @@ Source: "LUCIDE-LICENSE.txt"; DestDir: "{app}"
 Source: "PYWINRT-LICENSE.txt"; DestDir: "{app}"
 Source: "dist\DynamicIsland.exe"; DestDir: "{app}"; Flags: ignoreversion
 Source: "CREDITS.md"; DestDir: "{app}"
-Source: "LICENSE"; DestDir: "{app}"
+Source: "LICENSE.md"; DestDir: "{app}"
 Source: "PRIVACY.md"; DestDir: "{app}"
 Source: "README.md"; DestDir: "{app}"
 Source: "docs\images\*"; DestDir: "{app}\docs\images"
