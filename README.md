@@ -10,9 +10,11 @@ A desktop pill for Windows 11, built by Kodali Roshan with Python and PySide6.
 
 <img src="docs/images/preview-compact.png" width="300" alt="Compact Dynamic Island pill showing album art, track information, and an equalizer">
 
+[Quick start](#1-download-and-launch) · [Controls](#2-learn-the-controls) · [Feature walkthrough](#3-use-the-app) · [AI setup](#4-set-up-the-optional-ai-assistant) · [Screenshots](#5-explore-the-screen-gallery)
+
 </div>
 
-## Quick start
+## 1. Download and launch
 
 1. Sign in to GitHub with access to this private repo. Open [v1.0](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0) and download **Dynamic Island.exe** under **Assets**.
 2. Quit any older copy of Dynamic Island, then open the EXE on **Windows 11 x64**. No installer, extraction, or separate Python installation is needed.
@@ -22,7 +24,7 @@ The **Source code (zip)** and **Source code (tar.gz)** downloads are for reading
 
 > **About this build:** v1.0 is an unsigned private test build. It passed startup testing on the development laptop; fresh-PC and full hardware compatibility are not yet verified. Check the executable’s SHA-256 in the [verification notes](docs/WINDOWS-QA.md) before running it.
 
-## Use the pill
+## 2. Learn the controls
 
 | Gesture | What it does |
 | --- | --- |
@@ -32,7 +34,57 @@ The **Source code (zip)** and **Source code (tar.gz)** downloads are for reading
 | **Scroll on the left half** | Adjust brightness where the display supports it. |
 | **Scroll on the right half** | Adjust Windows volume. |
 
-## What’s inside
+## 3. Use the app
+
+Tools open from the pill’s **right-click menu** unless noted otherwise.
+
+<details open>
+<summary><strong>Music and Bluetooth</strong></summary>
+
+1. Start a track in a Windows player or browser that exposes media controls. Click the playing pill to open the player.
+2. Play, pause, skip, or seek from the player. Artwork and synced lyrics appear when available. Where supported, the expanded player can adjust the active app’s volume separately from system volume.
+3. Connect or disconnect earbuds, a headset, or a speaker through Windows Bluetooth. Dynamic Island shows the device name and matching icon. Battery is shown only when Windows provides it.
+4. If a notice doesn’t appear, check whether **Do Not Disturb** is on and whether Windows selected that device as the active audio output.
+
+</details>
+
+<details>
+<summary><strong>Clipboard History</strong></summary>
+
+1. Copy text, a link, a file, or an image in Windows. Open **Clipboard History**.
+2. Click an item, then paste with **Ctrl+V**. You can also drag a card into an app that accepts that type of content.
+3. Use **×** to dismiss a single entry or **Clear all** to empty history. Clearing an entry does not delete its original file.
+
+</details>
+
+<details>
+<summary><strong>Timer, Pomodoro, and Study Hub</strong></summary>
+
+1. Open **Timer &amp; Pomodoro**. Pick a preset or custom duration, then select **Start** or **Pomodoro 25/5**.
+2. Click the running timer to pause, resume, or stop it. Click the completion notice to dismiss it.
+3. Open **Study Hub** to add tasks, notes, reminders, classes, or exams. Use Calendar for dated items or import an iCalendar file. Alerts depend on the app running and your notification settings.
+
+</details>
+
+<details>
+<summary><strong>Weather, system status, and QR scanning</strong></summary>
+
+1. In **Weather**, choose your location to see current conditions and the hourly forecast.
+2. Open **System Monitor** for CPU and memory usage. The expanded clock can show available battery and audio-device details.
+3. Open **Screen QR Code** to scan all displays or a selected region. A decoded result is copied to the clipboard.
+
+</details>
+
+<details>
+<summary><strong>Personalize, start at sign-in, or quit</strong></summary>
+
+1. Open **Appearance** to change theme, scale, top spacing, or accent.
+2. In **Settings**, adjust notification and fullscreen behavior or enable **Launch at startup**.
+3. To close the app completely, choose **Quit Island** in Settings. Reopen the EXE to bring it back.
+
+</details>
+
+### Feature index
 
 | Feature | What you can do |
 | --- | --- |
@@ -47,7 +99,20 @@ The **Source code (zip)** and **Source code (tar.gz)** downloads are for reading
 | **Appearance & Settings** | Choose a theme, adjust the pill, and set preferences such as Launch at startup. |
 | **System pop-ups** | See changes to volume, brightness, charging, network, or playback, and get an alert when a timer ends. |
 
-## A closer look
+## 4. Set up the optional AI Assistant
+
+1. In **Settings → AI Provider**, choose **Gemini** or **OpenRouter**.
+2. Save an API key from your own provider account. Select an available model; you only need one provider.
+3. Open **AI Assistant** from the menu or Quick Controls and try a prompt. Use Smart Search matches to jump to the relevant app screen.
+
+Direct Gemini requests are text-only in this build. Model availability and quotas depend on the provider.
+
+You only need one provider. No key is included, and you don’t need one for the rest of the app. See [Privacy](PRIVACY.md) for how the app handles settings and external services.
+
+<a id="screen-gallery"></a>
+<a id="pop-up-gallery"></a>
+
+## 5. Explore the screen gallery
 
 <table>
 <tr>
@@ -118,13 +183,9 @@ The **Source code (zip)** and **Source code (tar.gz)** downloads are for reading
 
 </details>
 
-## Optional: Set up the AI Assistant
+<a id="build-from-source"></a>
 
-Open **Settings → AI Provider**, choose **Gemini** or **OpenRouter**, and save your own API key for that provider. Select an available model, then open **AI Assistant**. Direct Gemini requests are text-only in this build. Model availability and quotas depend on the provider.
-
-You only need one provider. No key is included, and you don’t need one for the rest of the app. See [Privacy](PRIVACY.md) for how the app handles settings and external services.
-
-## Run from source
+## 6. Build from source
 
 On Windows 11 x64 with Python 3.13 x64, open PowerShell in the project folder:
 
