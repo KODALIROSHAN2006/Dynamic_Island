@@ -31,13 +31,15 @@ The **Source code (zip)** and **Source code (tar.gz)** downloads are for reading
 <table align="center">
 <thead><tr><th>Gesture</th><th>What it does</th></tr></thead>
 <tbody>
-<tr><td align="left"><strong>Left-click</strong></td><td align="left">Expand or collapse the current view.</td></tr>
-<tr><td align="left"><strong>Right-click</strong></td><td align="left">Open the app menu and Settings.</td></tr>
-<tr><td align="left"><strong>Middle-click</strong> or <strong>hold left-click</strong></td><td align="left">Open Quick Controls.</td></tr>
-<tr><td align="left"><strong>Scroll on the left half</strong></td><td align="left">Adjust brightness where the display supports it.</td></tr>
-<tr><td align="left"><strong>Scroll on the right half</strong></td><td align="left">Adjust Windows volume.</td></tr>
+<tr><td align="left"><strong>Left-click</strong></td><td align="left">Expand or collapse the pill.</td></tr>
+<tr><td align="left"><strong>Right-click</strong></td><td align="left">Open the app menu. Choose Settings from there.</td></tr>
+<tr><td align="left"><strong>Middle-click</strong> or <strong>hold left-click</strong></td><td align="left">Open Quick Controls directly.</td></tr>
+<tr><td align="left"><strong>Scroll over the left half of the pill</strong></td><td align="left">Adjust brightness where the display supports it.</td></tr>
+<tr><td align="left"><strong>Scroll over the right half of the pill</strong></td><td align="left">Adjust Windows volume.</td></tr>
 </tbody>
 </table>
+
+With a mouse wheel, scroll down to raise the level and up to lower it. Touchpad gestures may be reversed by Windows settings.
 
 </div>
 
