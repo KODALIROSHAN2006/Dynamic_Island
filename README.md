@@ -179,4 +179,11 @@ See [Contributing](CONTRIBUTING.md) for tests and [Rebuild notes](docs/REBUILD.m
 
 ---
 
-Maintained by [Kodali Roshan](https://github.com/KODALIROSHAN2006), with development assistance from Codex and Claude. [MIT License](LICENSE.md) for original project code · [Credits and third-party notices](CREDITS.md). Not affiliated with Apple.
+## 7. Contributors
+
+- **[Kodali Roshan](https://github.com/KODALIROSHAN2006)** — project creator and maintainer.
+- **Development assistance:** Codex and Claude are credited as AI tools, not repository collaborators.
+
+Want to help? Start with the [contribution guide](CONTRIBUTING.md). See [Credits and third-party notices](CREDITS.md) for design references and library attribution.
+
+[MIT License](LICENSE.md) for original project code. Not affiliated with Apple.
