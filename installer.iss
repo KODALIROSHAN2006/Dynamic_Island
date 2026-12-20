@@ -22,7 +22,7 @@ AppMutex=Local\DynamicIslandPython.SingleInstance
 
 [Files]
 Source: "LUCIDE-LICENSE.txt"; DestDir: "{app}"
-Source: "PYWINRT-LICENSE.txt"; DestDir: "{app}"
+Source: "PYWINRT-LICENSE.md"; DestDir: "{app}"
 Source: "dist\DynamicIsland.exe"; DestDir: "{app}"; Flags: ignoreversion
 Source: "CREDITS.md"; DestDir: "{app}"
 Source: "LICENSE.md"; DestDir: "{app}"

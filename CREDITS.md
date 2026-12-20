@@ -10,7 +10,7 @@
 This is a plain-language summary. The full license text controls.
 
 ### Windows libraries and other components
-[Read the PyWinRT notice](PYWINRT-LICENSE.txt). It credits the Windows Runtime library used by the app, not the Dynamic Island project itself. Its copyright and license text are reproduced separately.
+[Read the PyWinRT notice](PYWINRT-LICENSE.md). It credits the Windows Runtime library used by the app, not the Dynamic Island project itself. Its copyright and license text are reproduced separately.
 
 For Qt, PySide6, and other bundled dependencies, see the [third-party inventory](docs/THIRD-PARTY-INVENTORY.md) and [rebuild notes](docs/REBUILD.md). These components retain their own terms.
 
@@ -33,7 +33,7 @@ The upstream font notes identify Apple’s separate terms. The upstream README c
 
 Local city suggestions use GeoNames via geonamescache. The Python port indexes the city names and supplies selected English exonyms. Online geocoding and forecasts use Open-Meteo. Location data © GeoNames, CC BY 4.0. Weather data via Open-Meteo, CC BY 4.0. The free hosted endpoint is for noncommercial use. [GeoNames](https://www.geonames.org/) · [Open-Meteo](https://open-meteo.com/en/terms) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-The Windows Runtime bindings use [PyWinRT v3.2.1](https://github.com/pywinrt/pywinrt/blob/v3.2.1/LICENSE). Its [MIT notice](PYWINRT-LICENSE.txt) accompanies the executable, installer and portable package.
+The Windows Runtime bindings use [PyWinRT v3.2.1](https://github.com/pywinrt/pywinrt/blob/v3.2.1/LICENSE). Its [MIT notice](PYWINRT-LICENSE.md) accompanies the executable, installer and portable package.
 
 The Windows application uses Qt Core, Gui, Network, SVG and Widgets via PySide6 and Shiboken. For the open-source build, see [LGPLv3](COPYING-LGPL-3.0.txt), [GPLv3](COPYING-GPL-3.0.txt), [recipient rebuild instructions](docs/REBUILD.md) and the [distribution inventory](docs/THIRD-PARTY-INVENTORY.md). Review of the exact modules and plugins remains open. [Qt licensing](https://www.qt.io/development/open-source-lgpl-obligations)
 

@@ -22,7 +22,7 @@ if ($LASTEXITCODE) { throw 'Installer build failed' }
 $base = "DynamicIslandPython-$version-windows-x64"
 $installer = "$base-setup.exe"
 $zip = "dist\$base-portable.zip"
-$files = @($exe, 'LICENSE','CREDITS.md','LUCIDE-LICENSE.txt','PYWINRT-LICENSE.txt','COPYING-GPL-3.0.txt','PRIVACY.md','README.md')
+$files = @($exe, 'LICENSE.md','CREDITS.md','LUCIDE-LICENSE.txt','PYWINRT-LICENSE.md','COPYING-GPL-3.0.txt','PRIVACY.md','README.md')
 & $Python tools/portable.py $zip @files
 if ($LASTEXITCODE) { throw 'Portable packaging failed' }
 $sha = & $Python tools/checksums.py $exe "dist\$installer" $zip

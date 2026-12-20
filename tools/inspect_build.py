@@ -103,7 +103,7 @@ def inspect(exe: Path, destination: Path) -> None:
         "PySide6/Qt6Core.dll", "PySide6/plugins/platforms/qwindows.dll",
         "notices/CREDITS.md", "notices/CPython/LICENSE.txt",
         "notices/COPYING-GPL-3.0.txt", "notices/COPYING-LGPL-3.0.txt",
-        "notices/PYWINRT-LICENSE.txt", "notices/LUCIDE-LICENSE.txt", "notices/docs/REBUILD.md",
+        "notices/LUCIDE-LICENSE.txt", "notices/docs/REBUILD.md",
     }
     required.update("notices/third_party/" + filename for filename in (
         "PortAudio.txt", "PyAudio-MIT.txt", "CC-BY-4.0.txt", "README.md", "qt-6.12.1/index.json",
@@ -113,6 +113,8 @@ def inspect(exe: Path, destination: Path) -> None:
         required.add(f"notices/third_party/qt-6.12.1/{row['sha256']}.txt")
     if not {"notices/LICENSE", "notices/LICENSE.md"} & manifest.keys():
         problems.append("missing project MIT license notice")
+    if not {"notices/PYWINRT-LICENSE.txt", "notices/PYWINRT-LICENSE.md"} & manifest.keys():
+        problems.append("missing PyWinRT license notice")
     problems.extend(sorted(required - manifest.keys()))
     with exe.open("rb") as stream:
         digest = hashlib.file_digest(stream, "sha256").hexdigest()
