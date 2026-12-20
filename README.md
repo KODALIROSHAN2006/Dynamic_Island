@@ -104,7 +104,7 @@ Tools open from the pill’s **right-click menu** unless noted otherwise.
 
 ## 4. Explore the screen gallery
 
-Start with the compact pill and small alerts, then move up to Bluetooth pop-ups, expanded controls, and full panels. GIFs sit alongside the screens they show.
+Previews are arranged from the smallest alerts to the largest panels. Where a GIF shows the same view, it replaces the still image.
 
 ### Compact pill and small alerts
 
@@ -125,14 +125,12 @@ Start with the compact pill and small alerts, then move up to Bluetooth pop-ups,
 
 <div align="center">
 <table>
-<tr><th align="center">Bluetooth connected</th><th align="center">Bluetooth disconnected</th></tr>
-<tr><td align="center"><img src="docs/images/v1.0/preview-bluetooth-connected.png" width="290" alt="Bluetooth connection pop-up preview"></td><td align="center"><img src="docs/images/v1.0/preview-bluetooth-disconnected.png" width="290" alt="Bluetooth disconnection pop-up preview"></td></tr>
+<tr><th align="center">Earbuds connect · GIF</th><th align="center">Earbuds disconnected</th></tr>
+<tr><td align="center"><img src="assets/approved-connected-animation.gif" width="290" alt="Bundled earbuds connection animation"></td><td align="center"><img src="docs/images/v1.0/preview-bluetooth-disconnected.png" width="290" alt="Bluetooth disconnection pop-up preview"></td></tr>
 <tr><th align="center">Headset connected</th><th align="center">Headset disconnected</th></tr>
 <tr><td align="center"><img src="docs/images/v1.0/preview-headset-connected.png" width="290" alt="Headset connection pop-up with a headphones icon"></td><td align="center"><img src="docs/images/v1.0/preview-headset-disconnected.png" width="290" alt="Headset disconnect pop-up with matching icon"></td></tr>
-<tr><th align="center">Speaker connected</th><th align="center">Speaker disconnected</th></tr>
-<tr><td align="center"><img src="docs/images/v1.0/preview-speaker-connected.png" width="290" alt="Speaker connection pop-up with a speaker icon"></td><td align="center"><img src="docs/images/v1.0/preview-speaker-disconnected.png" width="290" alt="Speaker disconnect pop-up with matching icon"></td></tr>
-<tr><th align="center">Speaker disconnect · GIF</th><th align="center">Earbuds connect · GIF</th></tr>
-<tr><td align="center"><img src="docs/images/v1.0/speaker-disconnect-motion.gif" width="290" alt="Speaker disconnect pop-up appearing and dismissing"></td><td align="center"><img src="assets/approved-connected-animation.gif" width="290" alt="Bundled earbuds connection animation"></td></tr>
+<tr><th align="center">Speaker connected</th><th align="center">Speaker disconnect · GIF</th></tr>
+<tr><td align="center"><img src="docs/images/v1.0/preview-speaker-connected.png" width="290" alt="Speaker connection pop-up with a speaker icon"></td><td align="center"><img src="docs/images/v1.0/speaker-disconnect-motion.gif" width="290" alt="Speaker disconnect pop-up appearing and dismissing"></td></tr>
 </table>
 </div>
 
@@ -140,18 +138,14 @@ Start with the compact pill and small alerts, then move up to Bluetooth pop-ups,
 
 <div align="center">
 <table>
-<tr><th align="center">Clock &amp; connections</th><th align="center">Music player</th></tr>
-<tr><td align="center"><img src="docs/images/v1.0/preview-clock.png" width="335" alt="Expanded clock and device status view"></td><td align="center"><img src="docs/images/v1.0/preview-media.png" width="335" alt="Expanded music player with playback controls"></td></tr>
-<tr><th align="center">Music player · GIF</th><th align="center">Timer · GIF</th></tr>
-<tr><td align="center"><img src="docs/images/v1.0/music.gif" width="335" alt="Music player expansion demo"></td><td align="center"><img src="docs/images/v1.0/timer.gif" width="335" alt="Timer demo"></td></tr>
-<tr><th align="center">Quick Controls</th><th align="center">Quick Controls · GIF</th></tr>
-<tr><td align="center"><img src="docs/images/v1.0/preview-quick-controls.png" width="335" alt="Quick Controls preview"></td><td align="center"><img src="docs/images/v1.0/quick-controls-motion.gif" width="335" alt="Quick Controls opening from the pill"></td></tr>
-<tr><th align="center">Timer &amp; Pomodoro</th><th align="center">App menu</th></tr>
-<tr><td align="center"><img src="docs/images/v1.0/preview-timer-setup.png" width="335" alt="Timer & Pomodoro preview"></td><td align="center"><img src="docs/images/v1.0/preview-menu.png" width="335" alt="App menu preview"></td></tr>
-<tr><th align="center">Hourly weather</th><th align="center">System Monitor</th></tr>
-<tr><td align="center"><img src="docs/images/v1.0/preview-weather.png" width="335" alt="Hourly weather preview"></td><td align="center"><img src="docs/images/v1.0/preview-system-monitor.png" width="335" alt="System Monitor preview"></td></tr>
-<tr><th colspan="2" align="center">Screen QR Code</th></tr>
-<tr><td colspan="2" align="center"><img src="docs/images/v1.0/preview-screen-qr.png" width="335" alt="Screen QR Code preview"></td></tr>
+<tr><th align="center">Clock &amp; connections</th><th align="center">Music player · GIF</th></tr>
+<tr><td align="center"><img src="docs/images/v1.0/preview-clock.png" width="335" alt="Expanded clock and device status view"></td><td align="center"><img src="docs/images/v1.0/music.gif" width="335" alt="Music player expansion demo"></td></tr>
+<tr><th align="center">Timer · GIF</th><th align="center">Quick Controls · GIF</th></tr>
+<tr><td align="center"><img src="docs/images/v1.0/timer.gif" width="335" alt="Timer demo"></td><td align="center"><img src="docs/images/v1.0/quick-controls-motion.gif" width="335" alt="Quick Controls opening from the pill"></td></tr>
+<tr><th align="center">App menu</th><th align="center">Hourly weather</th></tr>
+<tr><td align="center"><img src="docs/images/v1.0/preview-menu.png" width="335" alt="App menu preview"></td><td align="center"><img src="docs/images/v1.0/preview-weather.png" width="335" alt="Hourly weather preview"></td></tr>
+<tr><th align="center">System Monitor</th><th align="center">Screen QR Code</th></tr>
+<tr><td align="center"><img src="docs/images/v1.0/preview-system-monitor.png" width="335" alt="System Monitor preview"></td><td align="center"><img src="docs/images/v1.0/preview-screen-qr.png" width="335" alt="Screen QR Code preview"></td></tr>
 </table>
 </div>
 
@@ -159,20 +153,12 @@ Start with the compact pill and small alerts, then move up to Bluetooth pop-ups,
 
 <div align="center">
 <table>
-<tr><th align="center">Clipboard History</th></tr>
-<tr><td align="center"><img src="docs/images/v1.0/preview-clipboard.png" width="440" alt="Clipboard History preview"></td></tr>
-<tr><th align="center">Clipboard History · GIF</th></tr>
-<tr><td align="center"><img src="docs/images/v1.0/clipboard-motion.gif" width="440" alt="Clipboard History demo"></td></tr>
-<tr><th align="center">Appearance</th></tr>
-<tr><td align="center"><img src="docs/images/v1.0/preview-appearance.png" width="440" alt="Appearance preview"></td></tr>
-<tr><th align="center">Settings</th></tr>
-<tr><td align="center"><img src="docs/images/v1.0/preview-settings.png" width="440" alt="Settings preview"></td></tr>
-<tr><th align="center">Study Hub</th></tr>
-<tr><td align="center"><img src="docs/images/v1.0/preview-study.png" width="440" alt="Study Hub preview"></td></tr>
-<tr><th align="center">Study Hub · GIF</th></tr>
-<tr><td align="center"><img src="docs/images/v1.0/study-hub-motion.gif" width="440" alt="Study Hub opening with sample tasks"></td></tr>
-<tr><th align="center">AI Assistant</th></tr>
-<tr><td align="center"><img src="docs/images/v1.0/preview-ai-assistant.png" width="440" alt="AI Assistant preview"></td></tr>
+<tr><th align="center">Clipboard History · GIF</th><th align="center">Appearance</th></tr>
+<tr><td align="center"><img src="docs/images/v1.0/clipboard-motion.gif" width="440" alt="Clipboard History demo"></td><td align="center"><img src="docs/images/v1.0/preview-appearance.png" width="440" alt="Appearance preview"></td></tr>
+<tr><th align="center">Settings</th><th align="center">Study Hub · GIF</th></tr>
+<tr><td align="center"><img src="docs/images/v1.0/preview-settings.png" width="440" alt="Settings preview"></td><td align="center"><img src="docs/images/v1.0/study-hub-motion.gif" width="440" alt="Study Hub opening with sample tasks"></td></tr>
+<tr><th colspan="2" align="center">AI Assistant</th></tr>
+<tr><td colspan="2" align="center"><img src="docs/images/v1.0/preview-ai-assistant.png" width="440" alt="AI Assistant preview"></td></tr>
 </table>
 </div>
 
