@@ -1,0 +1,107 @@
+<div align="center">
+
+# Dynamic Island for Windows
+
+**See what’s playing, switch tools, and catch device changes without leaving your window.**
+
+A desktop pill for Windows 11, built by Kodali Roshan with Python and PySide6.
+
+**[Download Dynamic Island.exe](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/download/v1.0/Dynamic.Island.exe)** · [Release notes](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0) · [User guide](docs/USER-GUIDE.md)
+
+<img src="docs/images/preview-compact.png" width="300" alt="Compact Dynamic Island pill showing album art, track information, and an equalizer">
+
+</div>
+
+## Quick start
+
+1. Sign in to GitHub with access to this private repo. Open [v1.0](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0) and download **Dynamic Island.exe** under **Assets**.
+2. Quit any older copy of Dynamic Island, then open the EXE on **Windows 11 x64**. No installer, extraction, or separate Python installation is needed.
+3. Look for the pill at the top of your screen. Click it to expand, or right-click to open the app menu.
+
+The **Source code (zip)** and **Source code (tar.gz)** downloads are for reading or building the app. They’re not needed to run it.
+
+> **About this build:** v1.0 is an unsigned private test build. It passed startup testing on the development laptop; fresh-PC and full hardware compatibility are not yet verified. Check the executable’s SHA-256 in the [verification notes](docs/WINDOWS-QA.md) before running it.
+
+## Use the pill
+
+| Gesture | What it does |
+| --- | --- |
+| **Left-click** | Expand or collapse the current view. |
+| **Right-click** | Open the app menu and Settings. |
+| **Middle-click** or **hold left-click** | Open Quick Controls. |
+| **Scroll on the left half** | Adjust brightness where the display supports it. |
+| **Scroll on the right half** | Adjust Windows volume. |
+
+## What’s inside
+
+| Feature | What you can do |
+| --- | --- |
+| **Music** | Control supported players, see artwork, and follow synced lyrics when available. |
+| **Bluetooth** | See centered device names and matching earbuds, headset, or speaker icons on connection changes. Battery appears when Windows reports it. |
+| **Clipboard History** | Reuse recent text, links, files, and screenshots. |
+| **Timer & Pomodoro** | Start a countdown or focus session from the pill. |
+| **Study Hub** | Organize tasks, notes, reminders, classes, and exams. |
+| **Weather & System Monitor** | Check your city’s forecast, CPU, memory, and power status. |
+| **Screen QR Code** | Scan a QR code on your screen without reaching for your phone. |
+| **AI Assistant** | Ask questions with your own Gemini or OpenRouter key. Use Smart Search matches to jump to relevant app screens. |
+
+## A closer look
+
+<table>
+<tr>
+<th width="50%">Music player</th>
+<th width="50%">Clock &amp; connections</th>
+</tr>
+<tr>
+<td align="center"><img src="docs/images/preview-media.png" width="330" alt="Expanded music player with playback controls"></td>
+<td align="center"><img src="docs/images/preview-clock.png" width="330" alt="Expanded clock and device status view"></td>
+</tr>
+<tr>
+<th>Bluetooth connected</th>
+<th>Bluetooth disconnected</th>
+</tr>
+<tr>
+<td align="center"><img src="docs/images/preview-bluetooth-connected.png" width="330" alt="Bluetooth connection pop-up preview"></td>
+<td align="center"><img src="docs/images/preview-bluetooth-disconnected.png" width="330" alt="Bluetooth disconnection pop-up preview"></td>
+</tr>
+<tr>
+<th>Study Hub</th>
+<th>Clipboard History</th>
+</tr>
+<tr>
+<td align="center"><img src="docs/images/preview-study.png" width="330" alt="Study Hub preview"></td>
+<td align="center"><img src="docs/images/preview-clipboard.png" width="330" alt="Clipboard History preview"></td>
+</tr>
+<tr>
+<th>AI Assistant</th>
+<th>Quick Controls</th>
+</tr>
+<tr>
+<td align="center"><img src="docs/images/preview-ai-assistant.png" width="330" alt="AI Assistant preview"></td>
+<td align="center"><img src="docs/images/preview-quick-controls.png" width="330" alt="Quick Controls preview"></td>
+</tr>
+</table>
+
+*Screenshots use sample data. Some previews show earlier layouts; live device names and battery values come from Windows.*
+
+## Optional: Set up the AI Assistant
+
+Open **Settings → AI Provider**, choose **Gemini** or **OpenRouter**, and save your own API key for that provider. Select an available model, then open **AI Assistant**. Direct Gemini requests are text-only in this build. Model availability and quotas depend on the provider.
+
+You only need one provider. No key is included, and you don’t need one for the rest of the app. See [Privacy](PRIVACY.md) for how the app handles settings and external services.
+
+## Run from source
+
+On Windows 11 x64 with Python 3.13 x64, open PowerShell in the project folder:
+
+```powershell
+py -3.13 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt -r requirements-dev.txt -c constraints-win64.txt
+.\.venv\Scripts\python.exe main.py
+```
+
+See [Contributing](CONTRIBUTING.md) for tests and [Rebuild notes](docs/REBUILD.md) for packaging. Report security issues through the [security policy](SECURITY.md).
+
+---
+
+Maintained by [Kodali Roshan](https://github.com/KODALIROSHAN2006), with development assistance from Codex and Claude. [MIT License](LICENSE.md) for original project code · [Credits and third-party notices](CREDITS.md). Not affiliated with Apple.
