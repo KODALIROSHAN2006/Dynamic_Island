@@ -44,6 +44,8 @@ The **Source code (zip)** and **Source code (tar.gz)** downloads are for reading
 | **Weather & System Monitor** | Check your city’s forecast, CPU, memory, and power status. |
 | **Screen QR Code** | Scan a QR code on your screen without reaching for your phone. |
 | **AI Assistant** | Ask questions with your own Gemini or OpenRouter key. Use Smart Search matches to jump to relevant app screens. |
+| **Appearance & Settings** | Choose a theme, adjust the pill, and set preferences such as Launch at startup. |
+| **System pop-ups** | See changes to volume, brightness, charging, network, or playback, and get an alert when a timer ends. |
 
 ## A closer look
 
@@ -83,6 +85,38 @@ The **Source code (zip)** and **Source code (tar.gz)** downloads are for reading
 </table>
 
 *Screenshots use sample data. Some previews show earlier layouts; live device names and battery values come from Windows.*
+
+<details>
+<summary><strong>More screens and pop-ups</strong></summary>
+
+<table>
+<tr><th width="50%">App menu</th><th width="50%">Appearance</th></tr>
+<tr><td align="center"><img src="docs/images/preview-menu.png" width="330" alt="App menu preview"></td><td align="center"><img src="docs/images/preview-appearance.png" width="330" alt="Appearance preview"></td></tr>
+<tr><th width="50%">Settings</th><th width="50%">Idle clock</th></tr>
+<tr><td align="center"><img src="docs/images/preview-settings.png" width="330" alt="Settings preview"></td><td align="center"><img src="docs/images/preview-idle.png" width="330" alt="Idle clock preview"></td></tr>
+<tr><th width="50%">Timer & Pomodoro</th><th width="50%">Hourly weather</th></tr>
+<tr><td align="center"><img src="docs/images/preview-timer-setup.png" width="330" alt="Timer & Pomodoro preview"></td><td align="center"><img src="docs/images/preview-weather.png" width="330" alt="Hourly weather preview"></td></tr>
+<tr><th width="50%">System Monitor</th><th width="50%">Screen QR Code</th></tr>
+<tr><td align="center"><img src="docs/images/preview-system-monitor.png" width="330" alt="System Monitor preview"></td><td align="center"><img src="docs/images/preview-screen-qr.png" width="330" alt="Screen QR Code preview"></td></tr>
+<tr><th width="50%">Now Playing</th><th width="50%">Charging</th></tr>
+<tr><td align="center"><img src="docs/images/preview-now-playing.png" width="330" alt="Now Playing preview"></td><td align="center"><img src="docs/images/preview-charging.png" width="330" alt="Charging preview"></td></tr>
+<tr><th width="50%">Volume</th><th width="50%">Brightness</th></tr>
+<tr><td align="center"><img src="docs/images/preview-volume.png" width="330" alt="Volume preview"></td><td align="center"><img src="docs/images/preview-brightness.png" width="330" alt="Brightness preview"></td></tr>
+<tr><th width="50%">Timer finished</th><th width="50%">Network connected</th></tr>
+<tr><td align="center"><img src="docs/images/preview-timer-finished.png" width="330" alt="Timer finished preview"></td><td align="center"><img src="docs/images/preview-network-connected.png" width="330" alt="Network connected preview"></td></tr>
+</table>
+
+</details>
+
+<details>
+<summary><strong>Animation previews</strong></summary>
+
+- [Player expansion](docs/images/music.gif)
+- [Bluetooth connection](docs/images/earbuds-procedural.gif) (design preview; the packaged earbuds animation differs)
+- [Clipboard History](docs/images/shelf.gif)
+- [Timer](docs/images/timer.gif)
+
+</details>
 
 ## Optional: Set up the AI Assistant
 
