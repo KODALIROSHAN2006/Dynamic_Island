@@ -8,7 +8,7 @@ A desktop pill for Windows 11, built by Kodali Roshan with Python and PySide6.
 
 **[Download Dynamic Island.exe](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/download/v1.0/Dynamic.Island.exe)** · [Release notes](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0) · [User guide](docs/USER-GUIDE.md)
 
-<img src="docs/images/preview-compact.png" width="300" alt="Compact Dynamic Island pill showing album art, track information, and an equalizer">
+<img src="docs/images/v1.0/preview-compact.png" width="300" alt="Compact Dynamic Island pill showing album art, track information, and an equalizer">
 
 [Quick start](#1-download-and-launch) · [Controls](#2-learn-the-controls) · [Feature walkthrough](#3-use-the-app) · [Screenshots & GIFs](#4-explore-the-screen-gallery) · [AI setup](#5-set-up-the-optional-ai-assistant)
 
@@ -110,16 +110,23 @@ Tools open from the pill’s **right-click menu** unless noted otherwise.
 <tr><th width="50%" align="center">Earbuds connect</th><th width="50%" align="center">Music player</th></tr>
 <tr>
 <td align="center"><img src="assets/approved-connected-animation.gif" width="320" alt="Bundled earbuds connection animation"></td>
-<td align="center"><img src="docs/images/music.gif" width="320" alt="Music player expansion demo"></td>
+<td align="center"><img src="docs/images/v1.0/music.gif" width="320" alt="Music player expansion demo"></td>
 </tr>
 <tr><th align="center">Clipboard History</th><th align="center">Timer</th></tr>
 <tr>
-<td align="center"><img src="docs/images/shelf.gif" width="320" alt="Clipboard History demo"></td>
-<td align="center"><img src="docs/images/timer.gif" width="320" alt="Timer demo"></td>
+<td align="center"><img src="docs/images/v1.0/clipboard-motion.gif" width="320" alt="Clipboard History demo"></td>
+<td align="center"><img src="docs/images/v1.0/timer.gif" width="320" alt="Timer demo"></td>
 </tr>
+<tr><th align="center">Quick Controls</th><th align="center">Study Hub</th></tr>
+<tr>
+<td align="center"><img src="docs/images/v1.0/quick-controls-motion.gif" width="320" alt="Quick Controls opening from the pill"></td>
+<td align="center"><img src="docs/images/v1.0/study-hub-motion.gif" width="320" alt="Study Hub opening with sample tasks"></td>
+</tr>
+<tr><th colspan="2" align="center">Bluetooth speaker disconnect</th></tr>
+<tr><td colspan="2" align="center"><img src="docs/images/v1.0/speaker-disconnect-motion.gif" width="360" alt="Speaker disconnect pop-up appearing and dismissing"></td></tr>
 </table>
 
-*The earbuds GIF is included in v1.0. The other animations are walkthrough previews with sample data.*
+*The earbuds GIF is the same asset bundled in the v1.0 EXE. The other clips use the v1.0 renderer with demo data. They do not record a live device or player.*
 
 ### Screenshots
 
@@ -129,54 +136,65 @@ Tools open from the pill’s **right-click menu** unless noted otherwise.
 <th width="50%">Clock &amp; connections</th>
 </tr>
 <tr>
-<td align="center"><img src="docs/images/preview-media.png" width="330" alt="Expanded music player with playback controls"></td>
-<td align="center"><img src="docs/images/preview-clock.png" width="330" alt="Expanded clock and device status view"></td>
+<td align="center"><img src="docs/images/v1.0/preview-media.png" width="330" alt="Expanded music player with playback controls"></td>
+<td align="center"><img src="docs/images/v1.0/preview-clock.png" width="330" alt="Expanded clock and device status view"></td>
 </tr>
 <tr>
 <th>Bluetooth connected</th>
 <th>Bluetooth disconnected</th>
 </tr>
 <tr>
-<td align="center"><img src="docs/images/preview-bluetooth-connected.png" width="330" alt="Bluetooth connection pop-up preview"></td>
-<td align="center"><img src="docs/images/preview-bluetooth-disconnected.png" width="330" alt="Bluetooth disconnection pop-up preview"></td>
+<td align="center"><img src="docs/images/v1.0/preview-bluetooth-connected.png" width="330" alt="Bluetooth connection pop-up preview"></td>
+<td align="center"><img src="docs/images/v1.0/preview-bluetooth-disconnected.png" width="330" alt="Bluetooth disconnection pop-up preview"></td>
 </tr>
 <tr>
 <th>Study Hub</th>
 <th>Clipboard History</th>
 </tr>
 <tr>
-<td align="center"><img src="docs/images/preview-study.png" width="330" alt="Study Hub preview"></td>
-<td align="center"><img src="docs/images/preview-clipboard.png" width="330" alt="Clipboard History preview"></td>
+<td align="center"><img src="docs/images/v1.0/preview-study.png" width="330" alt="Study Hub preview"></td>
+<td align="center"><img src="docs/images/v1.0/preview-clipboard.png" width="330" alt="Clipboard History preview"></td>
 </tr>
 <tr>
 <th>AI Assistant</th>
 <th>Quick Controls</th>
 </tr>
 <tr>
-<td align="center"><img src="docs/images/preview-ai-assistant.png" width="330" alt="AI Assistant preview"></td>
-<td align="center"><img src="docs/images/preview-quick-controls.png" width="330" alt="Quick Controls preview"></td>
+<td align="center"><img src="docs/images/v1.0/preview-ai-assistant.png" width="330" alt="AI Assistant preview"></td>
+<td align="center"><img src="docs/images/v1.0/preview-quick-controls.png" width="330" alt="Quick Controls preview"></td>
 </tr>
 </table>
 
-*Screenshots use sample data. Some previews show earlier layouts; live device names and battery values come from Windows.*
+*All screenshots in this gallery were rendered from the v1.0 source snapshot in a temporary profile. Names, media, notes, and battery values are examples.*
+
+### Bluetooth by device type
+
+<table width="100%" align="center">
+<tr><th width="50%">Speaker connected</th><th width="50%">Speaker disconnected</th></tr>
+<tr><td align="center"><img src="docs/images/v1.0/preview-speaker-connected.png" width="330" alt="Speaker connection pop-up with a speaker icon"></td><td align="center"><img src="docs/images/v1.0/preview-speaker-disconnected.png" width="330" alt="Speaker disconnect pop-up with matching icon"></td></tr>
+<tr><th>Headset connected</th><th>Headset disconnected</th></tr>
+<tr><td align="center"><img src="docs/images/v1.0/preview-headset-connected.png" width="330" alt="Headset connection pop-up with a headphones icon"></td><td align="center"><img src="docs/images/v1.0/preview-headset-disconnected.png" width="330" alt="Headset disconnect pop-up with matching icon"></td></tr>
+</table>
+
+
 
 ### More screens and pop-ups
 
 <table width="100%" align="center">
 <tr><th width="50%">App menu</th><th width="50%">Appearance</th></tr>
-<tr><td align="center"><img src="docs/images/preview-menu.png" width="330" alt="App menu preview"></td><td align="center"><img src="docs/images/preview-appearance.png" width="330" alt="Appearance preview"></td></tr>
+<tr><td align="center"><img src="docs/images/v1.0/preview-menu.png" width="330" alt="App menu preview"></td><td align="center"><img src="docs/images/v1.0/preview-appearance.png" width="330" alt="Appearance preview"></td></tr>
 <tr><th width="50%">Settings</th><th width="50%">Idle clock</th></tr>
-<tr><td align="center"><img src="docs/images/preview-settings.png" width="330" alt="Settings preview"></td><td align="center"><img src="docs/images/preview-idle.png" width="330" alt="Idle clock preview"></td></tr>
+<tr><td align="center"><img src="docs/images/v1.0/preview-settings.png" width="330" alt="Settings preview"></td><td align="center"><img src="docs/images/v1.0/preview-idle.png" width="330" alt="Idle clock preview"></td></tr>
 <tr><th width="50%">Timer & Pomodoro</th><th width="50%">Hourly weather</th></tr>
-<tr><td align="center"><img src="docs/images/preview-timer-setup.png" width="330" alt="Timer & Pomodoro preview"></td><td align="center"><img src="docs/images/preview-weather.png" width="330" alt="Hourly weather preview"></td></tr>
+<tr><td align="center"><img src="docs/images/v1.0/preview-timer-setup.png" width="330" alt="Timer & Pomodoro preview"></td><td align="center"><img src="docs/images/v1.0/preview-weather.png" width="330" alt="Hourly weather preview"></td></tr>
 <tr><th width="50%">System Monitor</th><th width="50%">Screen QR Code</th></tr>
-<tr><td align="center"><img src="docs/images/preview-system-monitor.png" width="330" alt="System Monitor preview"></td><td align="center"><img src="docs/images/preview-screen-qr.png" width="330" alt="Screen QR Code preview"></td></tr>
+<tr><td align="center"><img src="docs/images/v1.0/preview-system-monitor.png" width="330" alt="System Monitor preview"></td><td align="center"><img src="docs/images/v1.0/preview-screen-qr.png" width="330" alt="Screen QR Code preview"></td></tr>
 <tr><th width="50%">Now Playing</th><th width="50%">Charging</th></tr>
-<tr><td align="center"><img src="docs/images/preview-now-playing.png" width="330" alt="Now Playing preview"></td><td align="center"><img src="docs/images/preview-charging.png" width="330" alt="Charging preview"></td></tr>
+<tr><td align="center"><img src="docs/images/v1.0/preview-now-playing.png" width="330" alt="Now Playing preview"></td><td align="center"><img src="docs/images/v1.0/preview-charging.png" width="330" alt="Charging preview"></td></tr>
 <tr><th width="50%">Volume</th><th width="50%">Brightness</th></tr>
-<tr><td align="center"><img src="docs/images/preview-volume.png" width="330" alt="Volume preview"></td><td align="center"><img src="docs/images/preview-brightness.png" width="330" alt="Brightness preview"></td></tr>
+<tr><td align="center"><img src="docs/images/v1.0/preview-volume.png" width="330" alt="Volume preview"></td><td align="center"><img src="docs/images/v1.0/preview-brightness.png" width="330" alt="Brightness preview"></td></tr>
 <tr><th width="50%">Timer finished</th><th width="50%">Network connected</th></tr>
-<tr><td align="center"><img src="docs/images/preview-timer-finished.png" width="330" alt="Timer finished preview"></td><td align="center"><img src="docs/images/preview-network-connected.png" width="330" alt="Network connected preview"></td></tr>
+<tr><td align="center"><img src="docs/images/v1.0/preview-timer-finished.png" width="330" alt="Timer finished preview"></td><td align="center"><img src="docs/images/v1.0/preview-network-connected.png" width="330" alt="Network connected preview"></td></tr>
 </table>
 
 
