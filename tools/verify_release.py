@@ -29,7 +29,7 @@ REQUIRED_PORTABLE_FILES = (
     "LICENSE.md",
     "CREDITS.md",
     "LUCIDE-LICENSE.txt",
-    "PYWINRT-LICENSE.md",
+    "third_party/PYWINRT-LICENSE.md",
     "COPYING-GPL-3.0.txt",
     "COPYING-LGPL-3.0.txt",
     "docs/REBUILD.md",

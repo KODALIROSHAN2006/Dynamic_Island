@@ -113,7 +113,10 @@ def inspect(exe: Path, destination: Path) -> None:
         required.add(f"notices/third_party/qt-6.12.1/{row['sha256']}.txt")
     if not {"notices/LICENSE", "notices/LICENSE.md"} & manifest.keys():
         problems.append("missing project MIT license notice")
-    if not {"notices/PYWINRT-LICENSE.txt", "notices/PYWINRT-LICENSE.md"} & manifest.keys():
+    if not {
+        "notices/PYWINRT-LICENSE.txt", "notices/PYWINRT-LICENSE.md",
+        "notices/third_party/PYWINRT-LICENSE.md",
+    } & manifest.keys():
         problems.append("missing PyWinRT license notice")
     problems.extend(sorted(required - manifest.keys()))
     with exe.open("rb") as stream:
