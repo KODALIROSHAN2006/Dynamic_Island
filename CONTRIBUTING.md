@@ -32,8 +32,13 @@ Run the relevant checks before opening a pull request:
 
 For UI changes, use sample data and check the affected layouts at 100%, 125%, 150%, and 200% scale where practical. The separate browser companion uses Node 24; its output should stay out of the desktop package.
 
-## Open a pull request
+## Before opening a pull request
 
-Explain what changed, how you tested it, and which devices or scenarios you could not test. Include a regression test when practical. Keep API keys, profile files, clipboard contents, and locally built executables out of commits and attachments.
+- **Explain the change.** Give a short before-and-after summary, say which part of the app is affected, and link the issue if there is one.
+- **Show what you tested.** List the commands and results. For behavior changes, add a regression test where practical. Record checks you skipped or couldn't run rather than assuming they passed.
+- **Check the actual Windows UI.** For UI changes, include a screenshot with sample data. For hardware-dependent changes, identify which audio device, player, or display you tested.
+- **Keep the diff focused.** Update relevant docs; avoid unrelated formatting, dependency, or packaging changes. Don't commit API keys, profile files, clipboard contents, or locally built EXEs.
+
+For documentation-only changes, check the links and try any commands you added or changed. Say explicitly if no application behavior changed.
 
 Building locally does not clear a binary for distribution. See the [Windows verification notes](docs/WINDOWS-QA.md), [rebuild guide](docs/REBUILD.md), and [credits and licenses](CREDITS.md).

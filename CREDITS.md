@@ -1,12 +1,12 @@
 # Credits and licenses
 
-| Scope | License or notice |
-| --- | --- |
-| Original Dynamic Island Python contributions | [Project MIT License](LICENSE) |
-| PyWinRT Windows bindings | [PyWinRT MIT notice](PYWINRT-LICENSE.txt), including the library’s copyright credits |
-| Qt, PySide6, and other bundled dependencies | [Third-party inventory](docs/THIRD-PARTY-INVENTORY.md) and [rebuild notes](docs/REBUILD.md) |
+### Dynamic Island project
+[Read the project’s MIT License](LICENSE). It applies to the original Dynamic Island Python contributions.
 
-The two MIT texts cover different code. The PyWinRT notice identifies the owners of that library; it does not change ownership of this project.
+### Windows libraries and other components
+[Read the PyWinRT notice](PYWINRT-LICENSE.txt). It credits the Windows Runtime library used by the app, not the Dynamic Island project itself. Its copyright and license text are reproduced separately.
+
+For Qt, PySide6, and other bundled dependencies, see the [third-party inventory](docs/THIRD-PARTY-INVENTORY.md) and [rebuild notes](docs/REBUILD.md). These components retain their own terms.
 
 ## Attribution and distribution notes
 
