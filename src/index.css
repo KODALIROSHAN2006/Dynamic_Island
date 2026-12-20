@@ -1,0 +1,231 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --island-canvas-bg: radial-gradient(115% 95% at 15% 10%, #eef2f8 0%, #f2f2f7 50%, #e5e5ea 100%);
+  --island-ambient-glow: radial-gradient(640px circle at 50% 0%, rgba(0, 122, 255, 0.09), transparent 72%), radial-gradient(520px circle at 84% 78%, rgba(88, 86, 214, 0.07), transparent 72%);
+  --island-text-primary: #000000;
+  --island-text-secondary: rgba(60, 60, 67, 0.70);
+  --island-text-tertiary: rgba(60, 60, 67, 0.44);
+  --island-surface-pill: rgba(255, 255, 255, 0.84);
+  --island-surface-solid: #F2F2F7;
+  --island-card: rgba(255, 255, 255, 0.88);
+  --island-card-solid: #FFFFFF;
+  --island-control: rgba(120, 120, 128, 0.12);
+  --island-control-hover: rgba(120, 120, 128, 0.19);
+  --island-hairline: rgba(60, 60, 67, 0.13);
+  --island-specular: rgba(255, 255, 255, 0.92);
+  --island-track: rgba(120, 120, 128, 0.20);
+  --island-input-bg: rgba(118, 118, 128, 0.12);
+  --island-toggle-on: #34C759;
+  --island-orange: #FF9500;
+  --island-red: #FF3B30;
+  --island-indigo: #5856D6;
+  --workbench-bg: rgba(255, 255, 255, 0.82);
+  --workbench-border: rgba(60, 60, 67, 0.12);
+  --workbench-shadow: 0 24px 56px -18px rgba(15, 23, 42, 0.14), 0 6px 18px -6px rgba(15, 23, 42, 0.06);
+  color-scheme: light;
+}
+
+.dark {
+  --island-canvas-bg: radial-gradient(115% 95% at 15% 12%, #0e1422 0%, #050507 52%, #000000 100%);
+  --island-ambient-glow: radial-gradient(640px circle at 50% 0%, rgba(10, 132, 255, 0.13), transparent 72%), radial-gradient(520px circle at 84% 78%, rgba(94, 92, 230, 0.10), transparent 72%);
+  --island-text-primary: #FFFFFF;
+  --island-text-secondary: rgba(235, 235, 245, 0.68);
+  --island-text-tertiary: rgba(235, 235, 245, 0.42);
+  --island-surface-pill: rgba(20, 20, 24, 0.86);
+  --island-surface-solid: #000000;
+  --island-card: rgba(28, 28, 30, 0.88);
+  --island-card-solid: #1C1C1E;
+  --island-control: rgba(120, 120, 128, 0.24);
+  --island-control-hover: rgba(120, 120, 128, 0.34);
+  --island-hairline: rgba(84, 84, 88, 0.44);
+  --island-specular: rgba(255, 255, 255, 0.26);
+  --island-track: rgba(120, 120, 128, 0.34);
+  --island-input-bg: rgba(118, 118, 128, 0.22);
+  --island-toggle-on: #30D158;
+  --island-orange: #FF9F0A;
+  --island-red: #FF453A;
+  --island-indigo: #5E5CE6;
+  --workbench-bg: rgba(28, 28, 30, 0.82);
+  --workbench-border: rgba(255, 255, 255, 0.12);
+  --workbench-shadow: 0 28px 64px -16px rgba(0, 0, 0, 0.78), 0 8px 24px -8px rgba(0, 0, 0, 0.50);
+  color-scheme: dark;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: "Segoe UI Variable", "Segoe UI", system-ui, sans-serif;
+    background-color: #f2f2f7;
+    color: var(--island-text-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition: background-color 200ms ease, color 200ms ease;
+  }
+
+  .dark body {
+    background-color: #000000;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Tabular numerals for clocks, timers, weather, and telemetry. */
+  .tabular-display {
+    font-family: "Segoe UI Variable", "Segoe UI", system-ui, sans-serif;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .font-mono-num {
+    font-family: "Cascadia Mono", "Consolas", ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@keyframes island-content-enter {
+  from {
+    opacity: 0.08;
+    transform: translateY(2px) scale(0.992);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.island-content-fade {
+  animation: island-content-enter 160ms cubic-bezier(0.32, 0.72, 0, 1) both;
+}
+
+/* Subtle slim Apple scrollbars inside scrollable Dynamic Island panels */
+.island-scroll::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+.island-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.island-scroll::-webkit-scrollbar-thumb {
+  background: var(--island-hairline);
+  border-radius: 9999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .island-content-fade {
+    animation: none;
+  }
+}
+
+
+/* Local black stage; the rest of the app keeps the selected theme. */
+.music-player-dark {
+  --island-text-primary: #F6F7FA;
+  --island-text-secondary: #C0C6D0;
+  --island-text-tertiary: #89929F;
+  --island-surface-solid: #000;
+  --island-card: rgba(17, 19, 23, 0.86);
+  --island-card-solid: #181B20;
+  --island-control: rgba(123, 134, 153, 0.23);
+  --island-control-hover: rgba(123, 134, 153, 0.36);
+  --island-hairline: rgba(183, 193, 209, 0.18);
+  --island-track: rgba(175, 188, 207, 0.34);
+  background: #000;
+  color-scheme: dark;
+}
+.music-stage {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  border-radius: 24px;
+  pointer-events: none;
+}
+.nebula-cloud {
+  position: absolute;
+  width: 73%;
+  height: 64%;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, currentColor 0%, color-mix(in srgb, currentColor 49%, transparent) 29%, transparent 70%);
+  animation: nebula-drift 64s ease-in-out alternate infinite;
+}
+.nebula-violet {
+  top: 25%; left: -4%; color: rgba(113, 86, 213, 0.37);
+  --nebula-angle: -13deg; --nebula-x: 28%; --nebula-y: -19%;
+}
+.nebula-blue {
+  top: 14%; left: 29%; color: rgba(56, 109, 223, 0.31);
+  --nebula-angle: 18deg; --nebula-x: -25%; --nebula-y: 26%;
+  animation-duration: 83s; animation-delay: -24s;
+}
+.nebula-teal {
+  top: 45%; left: 12%; width: 59%; height: 43%; color: rgba(38, 157, 172, 0.25);
+  --nebula-angle: -22deg; --nebula-x: 17%; --nebula-y: -31%;
+  animation-duration: 49s; animation-delay: -22s;
+}
+@keyframes nebula-drift {
+  from { transform: rotate(var(--nebula-angle)); }
+  to { transform: translate(var(--nebula-x), var(--nebula-y)) rotate(calc(var(--nebula-angle) + 11deg)) scale(1.14, 0.90); }
+}
+.music-particle {
+  display: block;
+  position: absolute;
+  width: var(--particle-size);
+  height: var(--particle-size);
+  border-radius: 50%;
+  background: #EAF0FF;
+  box-shadow: 0 0 5px 0.5px currentColor;
+  opacity: var(--particle-alpha);
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+.music-particle::before {
+  content: "";
+  position: absolute;
+  width: 1px;
+  left: 45%;
+  height: var(--tail-size);
+}
+.music-stage-stars .music-particle {
+  left: var(--along);
+  animation-name: music-particles-fall;
+}
+.music-stage-stars .music-particle::before {
+  bottom: 60%;
+  background: linear-gradient(transparent, currentColor);
+}
+.music-stage-stars .music-particle.spark::after {
+  content: "";
+  position: absolute;
+  inset: -1.6px;
+  background: #F4F7FF;
+  clip-path: polygon(50% 0%, 60% 40%, 100% 50%, 60% 60%, 50% 100%, 39% 62%, 0% 50%, 39% 39%);
+}
+.music-stage-embers .music-particle {
+  left: var(--along);
+  color: #FF8E46;
+  background: #FFDBA1;
+  animation-name: music-particles-rise;
+}
+.music-stage-embers .music-particle::before {
+  top: 60%;
+  background: linear-gradient(currentColor, transparent);
+}
+.music-stage-track { background: rgba(13, 15, 19, 0.62); }
+.music-stage-paused * { animation-play-state: paused !important; }
+@media (prefers-reduced-motion: reduce) {
+  .music-stage * { animation-play-state: paused !important; }
+}
+@keyframes music-particles-fall {
+  0% { top: -9%; opacity: 0; }
+  15%, 84% { opacity: var(--particle-alpha); }
+  100% { top: 109%; opacity: 0; transform: translateX(7px); }
+}
+@keyframes music-particles-rise {
+  0% { top: 107%; opacity: 0; }
+  19%, 75% { opacity: var(--particle-alpha); }
+  100% { top: -9%; opacity: 0; transform: translateX(-13px); }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Windows Dynamic Island",
+  "description": "Apple-inspired Windows Dynamic Island productivity hub, media controller, system monitor, and Gemini smart assistant.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,86 @@
+{
+  "source_archive_sha256": "9de4dc0300b189770b32aa0e8b599fa5155f354bb687e394450a4a31a7e03d05",
+  "source_commit": "8b68e78c31dd1e12e9c603901b8cd0d9d6510b2a",
+  "files": {
+    "portaudio_v19/src/hostapi/wasapi/pa_win_wasapi.c": {
+      "source_sha256": "383a68f34c3a3b8a76ddaa4ffe22fa1d019877588b206a575faa7f13cc18080e",
+      "notice_blocks": 1
+    },
+    "portaudio_v19/src/hostapi/wmme/pa_win_wmme.c": {
+      "source_sha256": "13eb696ac78114e61f1bf76b3ab052661fae44cfbdddeb3f7f5afdded37659bf",
+      "notice_blocks": 1
+    },
+    "portaudio_v19/src/hostapi/dsound/pa_win_ds.c": {
+      "source_sha256": "5a48463b64d096a7669e43560977aa450d3bdee6e639c716ebe422950c5785d7",
+      "notice_blocks": 1
+    },
+    "portaudio_v19/src/hostapi/dsound/pa_win_ds_dynlink.c": {
+      "source_sha256": "ab836b225fcdc20df1e431cefda8147165be0de9e2a530aa36bd670e4e0f2de1",
+      "notice_blocks": 1
+    },
+    "portaudio_v19/src/os/win/pa_win_hostapis.c": {
+      "source_sha256": "d4dbac6f25f2ac88ec2798700892f808f48a0d7f41f84a88e3de4f0d6b9e3a86",
+      "notice_blocks": 1
+    },
+    "portaudio_v19/src/os/win/pa_win_util.c": {
+      "source_sha256": "3f0fa66ee1fbdb5029b38a1bb55e94760d81b2c7b42c4a3edf33613d2ea82a1f",
+      "notice_blocks": 1
+    },
+    "portaudio_v19/src/os/win/pa_win_waveformat.c": {
+      "source_sha256": "60d3af993fe0e49e024e6bbc00978a88798bbad981d97a493cbf011abfa5f57a",
+      "notice_blocks": 1
+    },
+    "portaudio_v19/src/os/win/pa_win_coinitialize.c": {
+      "source_sha256": "239282f41bab523f62264e333ea807976da56c7b7709bd4b68bc86dac0e655ac",
+      "notice_blocks": 1
+    },
+    "portaudio_v19/src/common/pa_allocation.c": {
+      "source_sha256": "b231014d05b717d65611b4bc6ba2a4ed97c7676ed5c9397f30654f04d026f133",
+      "notice_blocks": 1
+    },
+    "portaudio_v19/src/common/pa_converters.c": {
+      "source_sha256": "33bef2041f9a77fcadbaec6b0e230d6c9b7fd0f47b5cfc5caa78772783aaee5d",
+      "notice_blocks": 1
+    },
+    "portaudio_v19/src/common/pa_cpuload.c": {
+      "source_sha256": "2eb5c46ba5e3d21b6703fe8b9fe76fbe503b1b15e47784bfdc247826fab06be6",
+      "notice_blocks": 1
+    },
+    "portaudio_v19/src/common/pa_dither.c": {
+      "source_sha256": "45d8282ab863872117996a459b6012596ebdbb080c63b7353fe32760764412d6",
+      "notice_blocks": 1
+    },
+    "portaudio_v19/src/common/pa_debugprint.c": {
+      "source_sha256": "5d88d5ca9a8198ca92fe4987bceab66449bb5fe9948283734493aedf23066fff",
+      "notice_blocks": 1
+    },
+    "portaudio_v19/src/common/pa_front.c": {
+      "source_sha256": "47639c148a42eeb4df523fa03bda5ed9d9cb3da81a9cedfe9dc7d9f06067c5a7",
+      "notice_blocks": 1
+    },
+    "portaudio_v19/src/common/pa_process.c": {
+      "source_sha256": "d0bac08337e6dbd0eb84ff0570c278fd1edfff45a17cfe0bcce6a24735214c01",
+      "notice_blocks": 1
+    },
+    "portaudio_v19/src/common/pa_stream.c": {
+      "source_sha256": "52db804c6fe9448108d34b822aa48b03adbccc7289f2f489b844c4331c8a0348",
+      "notice_blocks": 1
+    },
+    "portaudio_v19/src/common/pa_trace.c": {
+      "source_sha256": "044770f21c7a414e8ec5b409d8670e9f510ef63e09ba70a4fe83242636ab72e2",
+      "notice_blocks": 1
+    },
+    "portaudio_v19/src/common/pa_ringbuffer.c": {
+      "source_sha256": "b37c4fabbdaf3656268fb3ad4508ed34ca2f28fccaa181327ebd6b946dff5d8b",
+      "notice_blocks": 1
+    },
+    "portaudio_v19/include/portaudio.h": {
+      "source_sha256": "e0a2d3e900d5162364b1343df6433bdd6a8bb2e3cb29857a36bd1c99b5c86805",
+      "notice_blocks": 1
+    },
+    "portaudio_v19/src/hostapi/skeleton/pa_hostapi_skeleton.c": {
+      "source_sha256": "7ccbef42148f551bc014cf4a001668ba11335d8580e56f487117348f5128d886",
+      "notice_blocks": 1
+    }
+  }
+}

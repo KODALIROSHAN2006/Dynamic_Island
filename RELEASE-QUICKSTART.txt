@@ -1,0 +1,8 @@
+Dynamic Island for Windows development builds
+
+Keep the historical v1.0 tag and assets unchanged. Local builds are for testing only.
+Follow CONTRIBUTING.md to set up Python 3.13 x64 and run the Windows checks.
+Use python build.py for dist\DynamicIsland.exe and docs/REBUILD.md to inspect it.
+Run python tools/verify_release.py --check-distribution before release preparation.
+If blocked, stop. The unresolved evidence is in docs/THIRD-PARTY-INVENTORY.md.
+Never upload development binaries in place of verified packages.

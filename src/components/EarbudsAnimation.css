@@ -1,0 +1,33 @@
+.earbud-cue {
+  display: block;
+  flex: none;
+  color: var(--island-toggle-on, #5cc3ab);
+}
+
+.earbud-cue__ripple {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .earbud-cue--animate .earbud-cue__pair {
+    transform-origin: center;
+    animation: island-earbud-dock 540ms cubic-bezier(.24, .85, .38, 1) both;
+  }
+
+  .earbud-cue--animate .earbud-cue__ripple {
+    transform-origin: center;
+    animation: island-earbud-signal 720ms ease-out both;
+  }
+}
+
+@keyframes island-earbud-dock {
+  0% { transform: translateY(5px) scale(.8); opacity: 0; }
+  64% { transform: translateY(-2px) scale(1.04); opacity: 1; }
+  100% { transform: translateY(0) scale(1); opacity: 1; }
+}
+
+@keyframes island-earbud-signal {
+  0% { transform: scale(.65); opacity: 0; }
+  24% { opacity: .6; }
+  100% { transform: scale(1.08); opacity: 0; }
+}
