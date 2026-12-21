@@ -6,7 +6,7 @@
 
 A desktop pill for Windows 11, built by Kodali Roshan with Python and PySide6.
 
-**[Download Dynamic Island.exe](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/download/v1.0/Dynamic.Island.exe)** · [Release notes](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0) · [User guide](docs/USER-GUIDE.md)
+**[Download Dynamic_Island_v1.0.exe](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/download/v1.0/Dynamic_Island_v1.0.exe)** · [Release notes](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0) · [User guide](docs/USER-GUIDE.md)
 
 <a href="#4-explore-the-screen-gallery"><img src="docs/images/v1.0/music-transparent.gif" width="390" alt="Dynamic Island expanding into the music player"></a>
 
@@ -18,13 +18,13 @@ A desktop pill for Windows 11, built by Kodali Roshan with Python and PySide6.
 
 ## 1. Download and launch
 
-1. Open [v1.0](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0) and download **Dynamic Island.exe** under **Assets**.
+1. Open [v1.0](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0) and download **Dynamic_Island_v1.0.exe** under **Assets**.
 2. Quit any older copy of Dynamic Island, then open the EXE on **Windows 11 x64**. No installer, extraction, or separate Python installation is needed.
 3. Look for the pill at the top of your screen. Click it to expand, or right-click to open the app menu.
 
 The **Source code (zip)** and **Source code (tar.gz)** downloads are for reading or building the app. They’re not needed to run it.
 
-> **About this build:** v1.0 is an unsigned test build. It passed startup testing on the development laptop; fresh-PC and full hardware compatibility are not yet verified. Check the executable’s SHA-256 in the [verification notes](docs/WINDOWS-QA.md) before running it.
+> **About this build:** v1.0 is an unsigned test build. Check the published executable’s SHA-256 and the test coverage for each build in the [verification notes](docs/WINDOWS-QA.md). Fresh-PC and full hardware compatibility are not yet verified.
 
 <div align="center">
 
