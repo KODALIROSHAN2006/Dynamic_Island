@@ -4,7 +4,7 @@
 
 ## 1. Start the Island
 
-1. On Windows 11 x64, download **Dynamic Island.exe** from the v1.0 release's **Assets**. GitHub's **Source code** archives are not the runnable app.
+1. On Windows 11 x64, download **Dynamic_Island_v1.0.exe** from the v1.0 release's **Assets**. GitHub's **Source code** archives are not the runnable app.
 2. Open the EXE directly; no extraction is needed.
 3. Look for the pill at the top of your display. Right-click it to open the app menu.
 4. For automatic startup, open **Settings → Launch at startup**. Otherwise, run the EXE whenever you want the Island.
@@ -14,6 +14,8 @@ The build is unsigned. Download only from the official release and verify the ch
 For current source builds, choose a stable folder before enabling startup. If the app stays Off, check **Task Manager → Startup apps** and the shortcut in **Win+R → shell:startup**. Windows can disable a registered entry. Move the program only after turning the switch off, then enable it from the new path.
 
 ## 2. Use the pill
+
+<img src="images/v1.0/preview-menu.png" width="320" alt="Archived v1.0 preview of menu">
 
 | Gesture | What it does |
 | --- | --- |
@@ -56,6 +58,8 @@ Clipboard history is local to your Windows profile. Don’t rely on automatic fi
 
 ## 5. Run a timer or Pomodoro
 
+<img src="images/v1.0/preview-timer-setup.png" width="320" alt="Archived v1.0 preview of timer-setup">
+
 1. Open **Timer & Pomodoro**.
 2. Pick **5 min**, **10 min**, or **25 min**, or set your own duration with **− / +**. Select **Start** for a countdown, or **Pomodoro 25/5** for a focus session followed by a break.
 3. Click the running timer pill to expand it and use the pause/resume or stop controls.
@@ -80,7 +84,7 @@ Open **Screen QR Code**. Choose **All screens** to look across the desktop, or c
 
 ## 8. Check weather and system status
 
-Typing a city shows local suggestions first. Online results may follow. Select a row to save it. Searching for **Mohan Babu University** also finds **Rangampeta (MBU)** in Tirupati district. Use **Automatic** to return to Windows location.
+Typing a city shows local suggestions first. Online results may follow. Select a row to save it. Use **Automatic** to return to Windows location.
 
 - **Weather:** Open it from the menu or click the weather area of the expanded clock. Click the location name to search for your city or choose Windows location. The panel shows current conditions and an hourly forecast for that location.
 - **System Monitor:** Open it from the menu to see CPU load, memory use, and recent CPU activity.
@@ -98,7 +102,15 @@ Keys are stored in Windows Credential Manager; requests go to the provider you c
 
 ## 10. Personalize, update, or quit
 
+<img src="images/v1.0/preview-settings.png" width="320" alt="Archived v1.0 preview of settings">
+
 - **Appearance:** Choose Auto, Light, or Dark; adjust scale and top gap; choose the accent, equalizer, seek-hover style, and player background. Accent applies only to selected UI elements.
 - **Settings:** Toggle Do Not Disturb, fullscreen hiding, or sign-in startup. Choose a lyric transition; the display option appears on multi-monitor setups. When the app detects fullscreen video, hiding remains active while the video is paused and ends on fullscreen exit.
-- **Updates:** Download future builds from [GitHub Releases](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases). The original v1.0 EXE checks a retired release feed by default. If you use its Software Update panel, close the app, set the Windows user environment variable `ISLAND_RELEASE_REPO` to `KODALIROSHAN2006/Dynamic_Island`, and reopen it. The original EXE and its settings files are otherwise unchanged.
+- **Updates:** Download future builds from [GitHub Releases](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases). The current public asset checks this repository. If Software Update fails, compare the downloaded file with the [published checksum](WINDOWS-QA.md).
 - **Quit Island:** Choose it at the bottom of Settings to stop the app entirely. Reopen the EXE to bring the pill back.
+
+## 11. Remove the portable app or recover settings
+
+Turn off **Launch at startup**, choose **Quit Island**, then remove only the downloaded EXE. This leaves your data intact.
+
+For a reversible reset of the current source build, quit first. Back up the profile described in [Privacy](../PRIVACY.md), then rename desktop-v2 to an unused backup name. Restarting can import older preferences and location again. To restore, quit and move the newly created profile aside before restoring the original name. This procedure leaves Credential Manager untouched. Revoke unwanted keys at the provider.

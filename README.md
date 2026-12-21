@@ -2,21 +2,88 @@
 
 # Dynamic Island for Windows
 
-**See what’s playing, switch tools, and catch device changes without leaving your window.**
+**Your desktop, one island away.**
 
-A desktop pill for Windows 11, built by Kodali Roshan with Python and PySide6.
+Control playback, switch audio settings and start focus sessions from a small pill at the top of your Windows desktop.
 
-**[Download Dynamic_Island_v1.0.exe](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/download/v1.0/Dynamic_Island_v1.0.exe)** · [Release notes](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0) · [User guide](docs/USER-GUIDE.md)
+<a href="#screen-gallery"><img src="docs/images/v1.0/music-transparent.gif" width="390" alt="Archived v1.0 music player preview"></a>
 
-<a href="#4-explore-the-screen-gallery"><img src="docs/images/v1.0/music-transparent.gif" width="390" alt="Dynamic Island expanding into the music player"></a>
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-v1.0-1769d2?style=for-the-badge)](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/download/v1.0/Dynamic_Island_v1.0.exe)
 
-[Quick start](#1-download-and-launch) · [Controls](#2-learn-the-controls) · [Feature walkthrough](#3-use-the-app) · [Screenshots & GIFs](#4-explore-the-screen-gallery) · [AI setup](#5-set-up-the-optional-ai-assistant)
+[Latest release](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/latest) · [User guide](docs/USER-GUIDE.md) · [Source code](https://github.com/KODALIROSHAN2006/Dynamic_Island/tree/main) · [Verification](docs/VERIFICATION.md)
+
+![Latest GitHub release](https://img.shields.io/github/v/release/KODALIROSHAN2006/Dynamic_Island) ![Last commit](https://img.shields.io/github/last-commit/KODALIROSHAN2006/Dynamic_Island)
 
 </div>
 
-[Rebuild guide](docs/REBUILD.md) · [Contribute](CONTRIBUTING.md) · [Maintainer](https://github.com/KODALIROSHAN2006)
+> **Unsigned test build.** The download is the existing public v1.0. This page describes the public project and uses archived v1.0 previews. The [distribution review](docs/THIRD-PARTY-INVENTORY.md) remains open.
 
-## 1. Download and launch
+## Showcase
+
+<p align="center"><img src="docs/images/v1.0/quick-controls-motion-transparent.gif" width="340" alt="Quick Controls preview"> <img src="docs/images/v1.0/timer-transparent.gif" width="340" alt="Countdown preview"></p>
+
+## Features
+
+| Feature | What you can do |
+| --- | --- |
+| **Music** | Control supported players, see artwork, and follow synced lyrics when available. |
+| **Bluetooth** | See centered device names and matching earbuds, headset, or speaker icons on connection changes. Battery appears when Windows reports it. |
+| **Clipboard History** | Reuse recent text, links, files, and screenshots. |
+| **Timer & Pomodoro** | Start a countdown or focus session from the pill. |
+| **Study Hub** | Organize tasks, notes, reminders, classes, and exams. |
+| **Weather & System Monitor** | Check your city’s forecast, CPU, memory, and power status. |
+| **Screen QR Code** | Scan a QR code on your screen without reaching for your phone. |
+| **AI Assistant** | Ask questions with your own Gemini or OpenRouter key. Use Smart Search matches to jump to relevant app screens. |
+| **Appearance & Settings** | Choose a theme, adjust the pill, and set preferences such as Launch at startup. |
+| **System pop-ups** | See changes to volume, brightness, charging, network, or playback, and get an alert when a timer ends. |
+
+<a id="screen-gallery"></a>
+
+## Screenshots and animations
+
+Previews are ordered from the shortest pill and pop-ups to the tallest panels. Each group uses a consistent display width; GIFs replace stills that show the same view.
+
+<a id="compact-pill-and-small-alerts"></a>
+<a id="bluetooth-pop-ups"></a>
+
+### Compact pills and pop-ups
+
+<div align="center">
+<table width="100%" align="center">
+<tr><td width="50%" align="center"><strong>Volume</strong><br><br><img src="docs/images/v1.0/preview-volume.png" width="74%" alt="Volume preview"></td><td width="50%" align="center"><strong>Brightness</strong><br><br><img src="docs/images/v1.0/preview-brightness.png" width="74%" alt="Brightness preview"></td></tr>
+<tr><td width="50%" align="center"><strong>Charging</strong><br><br><img src="docs/images/v1.0/preview-charging.png" width="74%" alt="Charging preview"></td><td width="50%" align="center"><strong>Headset connected</strong><br><br><img src="docs/images/v1.0/preview-headset-connected.png" width="74%" alt="Headset connection pop-up with a headphones icon"></td></tr>
+<tr><td width="50%" align="center"><strong>Speaker connected</strong><br><br><img src="docs/images/v1.0/preview-speaker-connected.png" width="74%" alt="Speaker connection pop-up with a speaker icon"></td><td width="50%" align="center"><strong>Network connected</strong><br><br><img src="docs/images/v1.0/preview-network-connected.png" width="74%" alt="Network connected preview"></td></tr>
+<tr><td width="50%" align="center"><strong>Earbuds disconnected</strong><br><br><img src="docs/images/v1.0/preview-bluetooth-disconnected.png" width="74%" alt="Bluetooth disconnection pop-up preview"></td><td width="50%" align="center"><strong>Headset disconnected</strong><br><br><img src="docs/images/v1.0/preview-headset-disconnected.png" width="74%" alt="Headset disconnect pop-up with matching icon"></td></tr>
+<tr><td width="50%" align="center"><strong>Now Playing</strong><br><br><img src="docs/images/v1.0/preview-now-playing.png" width="74%" alt="Now Playing preview"></td><td width="50%" align="center"><strong>Timer finished</strong><br><br><img src="docs/images/v1.0/preview-timer-finished.png" width="74%" alt="Timer finished preview"></td></tr>
+<tr><td width="50%" align="center"><strong>Earbuds connect · GIF</strong><br><br><img src="assets/approved-connected-animation.gif" width="74%" alt="Bundled earbuds connection animation"></td><td width="50%" align="center"><strong>Idle clock</strong><br><br><img src="docs/images/v1.0/preview-idle.png" width="74%" alt="Idle clock preview"></td></tr>
+<tr><td colspan="2" align="center"><strong>Speaker disconnect · GIF</strong><br><br><img src="docs/images/v1.0/speaker-disconnect-motion-transparent.gif" width="37%" alt="Speaker disconnect pop-up appearing and dismissing"></td></tr>
+</table>
+</div>
+
+### Expanded controls and tools
+
+<div align="center">
+<table width="100%" align="center">
+<tr><td width="50%" align="center"><strong>Timer · GIF</strong><br><br><img src="docs/images/v1.0/timer-transparent.gif" width="84%" alt="Timer demo"></td><td width="50%" align="center"><strong>Clipboard History · GIF</strong><br><br><img src="docs/images/v1.0/clipboard-motion-transparent.gif" width="84%" alt="Clipboard History demo"></td></tr>
+<tr><td width="50%" align="center"><strong>Screen QR Code</strong><br><br><img src="docs/images/v1.0/preview-screen-qr.png" width="84%" alt="Screen QR Code preview"></td><td width="50%" align="center"><strong>Clock &amp; connections</strong><br><br><img src="docs/images/v1.0/preview-clock.png" width="84%" alt="Expanded clock and device status view"></td></tr>
+<tr><td width="50%" align="center"><strong>Quick Controls · GIF</strong><br><br><img src="docs/images/v1.0/quick-controls-motion-transparent.gif" width="84%" alt="Quick Controls opening from the pill"></td><td width="50%" align="center"><strong>Hourly weather</strong><br><br><img src="docs/images/v1.0/preview-weather.png" width="84%" alt="Hourly weather preview"></td></tr>
+<tr><td width="50%" align="center"><strong>System Monitor</strong><br><br><img src="docs/images/v1.0/preview-system-monitor.png" width="84%" alt="System Monitor preview"></td><td width="50%" align="center"><strong>Music player · GIF</strong><br><br><img src="docs/images/v1.0/music-transparent.gif" width="84%" alt="Music player expansion demo"></td></tr>
+</table>
+</div>
+
+### Full panels
+
+<div align="center">
+<table width="100%" align="center">
+<tr><td width="50%" align="center"><strong>Study Hub · To Do scrolling</strong><br><br><img src="docs/images/v1.0/study-hub-todo-scroll.gif" width="92%" alt="Study Hub To Do list scrolling through sample tasks"></td><td width="50%" align="center"><strong>AI Assistant</strong><br><br><img src="docs/images/v1.0/preview-ai-assistant.png" width="92%" alt="AI Assistant preview"></td></tr>
+<tr><td width="50%" align="center"><strong>Settings</strong><br><br><img src="docs/images/v1.0/preview-settings.png" width="92%" alt="Settings preview"></td><td width="50%" align="center"><strong>Appearance</strong><br><br><img src="docs/images/v1.0/preview-appearance.png" width="92%" alt="Appearance preview"></td></tr>
+<tr><td colspan="2" align="center"><strong>App menu</strong><br><br><img src="docs/images/v1.0/preview-menu.png" width="46%" alt="App menu preview"></td></tr>
+</table>
+</div>
+
+*The earbuds GIF is the same asset bundled in the v1.0 EXE. All other previews were rendered from the v1.0 source snapshot in a temporary profile with demo data. They do not record a live device or player.*
+
+## Download and installation
 
 1. Open [v1.0](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0) and download **Dynamic_Island_v1.0.exe** under **Assets**.
 2. Quit any older copy of Dynamic Island, then open the EXE on **Windows 11 x64**. No installer, extraction, or separate Python installation is needed.
@@ -26,26 +93,9 @@ The **Source code (zip)** and **Source code (tar.gz)** downloads are for reading
 
 > **About this build:** v1.0 is an unsigned test build. Check the published executable’s SHA-256 and the test coverage for each build in the [verification notes](docs/WINDOWS-QA.md). Fresh-PC and full hardware compatibility are not yet verified.
 
-<div align="center">
+Before opening the file, run `Get-FileHash .\Dynamic_Island_v1.0.exe -Algorithm SHA256` in its folder and compare the result with [Windows QA](docs/WINDOWS-QA.md). Stop if they differ.
 
-## 2. Learn the controls
-
-<table align="center">
-<thead><tr><th>Gesture</th><th>What it does</th></tr></thead>
-<tbody>
-<tr><td align="left"><strong>Left-click</strong></td><td align="left">Expand or collapse the pill.</td></tr>
-<tr><td align="left"><strong>Right-click</strong></td><td align="left">Open the app menu. Choose Settings from there.</td></tr>
-<tr><td align="left"><strong>Middle-click</strong> or <strong>hold left-click</strong></td><td align="left">Open Quick Controls directly.</td></tr>
-<tr><td align="left"><strong>Scroll over the left half of the pill</strong></td><td align="left">Adjust brightness where the display supports it.</td></tr>
-<tr><td align="left"><strong>Scroll over the right half of the pill</strong></td><td align="left">Adjust Windows volume.</td></tr>
-</tbody>
-</table>
-
-With a mouse wheel, scroll down to raise the level and up to lower it. Touchpad gestures may be reversed by Windows settings.
-
-</div>
-
-## 3. Use the app
+## How to use
 
 Tools open from the pill’s **right-click menu** unless noted otherwise.
 
@@ -95,69 +145,24 @@ Tools open from the pill’s **right-click menu** unless noted otherwise.
 
 </details>
 
-### Feature index
+## Keyboard and mouse controls
 
-| Feature | What you can do |
+| Gesture | What it does |
 | --- | --- |
-| **Music** | Control supported players, see artwork, and follow synced lyrics when available. |
-| **Bluetooth** | See centered device names and matching earbuds, headset, or speaker icons on connection changes. Battery appears when Windows reports it. |
-| **Clipboard History** | Reuse recent text, links, files, and screenshots. |
-| **Timer & Pomodoro** | Start a countdown or focus session from the pill. |
-| **Study Hub** | Organize tasks, notes, reminders, classes, and exams. |
-| **Weather & System Monitor** | Check your city’s forecast, CPU, memory, and power status. |
-| **Screen QR Code** | Scan a QR code on your screen without reaching for your phone. |
-| **AI Assistant** | Ask questions with your own Gemini or OpenRouter key. Use Smart Search matches to jump to relevant app screens. |
-| **Appearance & Settings** | Choose a theme, adjust the pill, and set preferences such as Launch at startup. |
-| **System pop-ups** | See changes to volume, brightness, charging, network, or playback, and get an alert when a timer ends. |
+| **Left-click** an empty area of the pill | Expands or collapses the clock, player, or timer, depending on what the Island is showing. |
+| **Right-click** | Opens the full app menu. |
+| **Middle-click** or **hold the left button** | Opens Quick Controls. Use it for playback, mute, Do Not Disturb, brightness, volume, and shortcuts. |
+| **Scroll over the left half** | Adjusts brightness when Windows exposes a brightness control for the display. |
+| **Scroll over the right half** | Adjusts Windows system volume. |
+| **Drag left or right across the pill** | Goes to the next or previous track, respectively, when the active player supports it. |
+| **Hold Ctrl and scroll** | Cycles between available media sessions. |
+| **Esc**, when the Island has focus | Goes back or dismisses the current panel. In the live timer view, Esc stops the timer. |
 
-<a id="screen-gallery"></a>
-<a id="pop-up-gallery"></a>
+In the released v1.0, a standard wheel scroll **down** raises the level and **up** lowers it. Touchpad settings can change which physical gesture sends those directions. The pop-up shows the resulting level. If brightness is unavailable, use your display’s own controls.
 
-## 4. Explore the screen gallery
+When the Island has keyboard focus, arrow keys move between controls, **Enter** or **Space** activates the focused control, and left/right adjusts a focused slider. In the running timer view, **Space** pauses or resumes.
 
-Previews are ordered from the shortest pill and pop-ups to the tallest panels. Each group uses a consistent display width; GIFs replace stills that show the same view.
-
-<a id="compact-pill-and-small-alerts"></a>
-<a id="bluetooth-pop-ups"></a>
-
-### Compact pills and pop-ups
-
-<div align="center">
-<table width="100%" align="center">
-<tr><td width="50%" align="center"><strong>Volume</strong><br><br><img src="docs/images/v1.0/preview-volume.png" width="74%" alt="Volume preview"></td><td width="50%" align="center"><strong>Brightness</strong><br><br><img src="docs/images/v1.0/preview-brightness.png" width="74%" alt="Brightness preview"></td></tr>
-<tr><td width="50%" align="center"><strong>Charging</strong><br><br><img src="docs/images/v1.0/preview-charging.png" width="74%" alt="Charging preview"></td><td width="50%" align="center"><strong>Headset connected</strong><br><br><img src="docs/images/v1.0/preview-headset-connected.png" width="74%" alt="Headset connection pop-up with a headphones icon"></td></tr>
-<tr><td width="50%" align="center"><strong>Speaker connected</strong><br><br><img src="docs/images/v1.0/preview-speaker-connected.png" width="74%" alt="Speaker connection pop-up with a speaker icon"></td><td width="50%" align="center"><strong>Network connected</strong><br><br><img src="docs/images/v1.0/preview-network-connected.png" width="74%" alt="Network connected preview"></td></tr>
-<tr><td width="50%" align="center"><strong>Earbuds disconnected</strong><br><br><img src="docs/images/v1.0/preview-bluetooth-disconnected.png" width="74%" alt="Bluetooth disconnection pop-up preview"></td><td width="50%" align="center"><strong>Headset disconnected</strong><br><br><img src="docs/images/v1.0/preview-headset-disconnected.png" width="74%" alt="Headset disconnect pop-up with matching icon"></td></tr>
-<tr><td width="50%" align="center"><strong>Now Playing</strong><br><br><img src="docs/images/v1.0/preview-now-playing.png" width="74%" alt="Now Playing preview"></td><td width="50%" align="center"><strong>Timer finished</strong><br><br><img src="docs/images/v1.0/preview-timer-finished.png" width="74%" alt="Timer finished preview"></td></tr>
-<tr><td width="50%" align="center"><strong>Earbuds connect · GIF</strong><br><br><img src="assets/approved-connected-animation.gif" width="74%" alt="Bundled earbuds connection animation"></td><td width="50%" align="center"><strong>Idle clock</strong><br><br><img src="docs/images/v1.0/preview-idle.png" width="74%" alt="Idle clock preview"></td></tr>
-<tr><td colspan="2" align="center"><strong>Speaker disconnect · GIF</strong><br><br><img src="docs/images/v1.0/speaker-disconnect-motion-transparent.gif" width="37%" alt="Speaker disconnect pop-up appearing and dismissing"></td></tr>
-</table>
-</div>
-
-### Expanded controls and tools
-
-<div align="center">
-<table width="100%" align="center">
-<tr><td width="50%" align="center"><strong>Timer · GIF</strong><br><br><img src="docs/images/v1.0/timer-transparent.gif" width="84%" alt="Timer demo"></td><td width="50%" align="center"><strong>Clipboard History · GIF</strong><br><br><img src="docs/images/v1.0/clipboard-motion-transparent.gif" width="84%" alt="Clipboard History demo"></td></tr>
-<tr><td width="50%" align="center"><strong>Screen QR Code</strong><br><br><img src="docs/images/v1.0/preview-screen-qr.png" width="84%" alt="Screen QR Code preview"></td><td width="50%" align="center"><strong>Clock &amp; connections</strong><br><br><img src="docs/images/v1.0/preview-clock.png" width="84%" alt="Expanded clock and device status view"></td></tr>
-<tr><td width="50%" align="center"><strong>Quick Controls · GIF</strong><br><br><img src="docs/images/v1.0/quick-controls-motion-transparent.gif" width="84%" alt="Quick Controls opening from the pill"></td><td width="50%" align="center"><strong>Hourly weather</strong><br><br><img src="docs/images/v1.0/preview-weather.png" width="84%" alt="Hourly weather preview"></td></tr>
-<tr><td width="50%" align="center"><strong>System Monitor</strong><br><br><img src="docs/images/v1.0/preview-system-monitor.png" width="84%" alt="System Monitor preview"></td><td width="50%" align="center"><strong>Music player · GIF</strong><br><br><img src="docs/images/v1.0/music-transparent.gif" width="84%" alt="Music player expansion demo"></td></tr>
-</table>
-</div>
-
-### Full panels
-
-<div align="center">
-<table width="100%" align="center">
-<tr><td width="50%" align="center"><strong>Study Hub · To Do scrolling</strong><br><br><img src="docs/images/v1.0/study-hub-todo-scroll.gif" width="92%" alt="Study Hub To Do list scrolling through sample tasks"></td><td width="50%" align="center"><strong>AI Assistant</strong><br><br><img src="docs/images/v1.0/preview-ai-assistant.png" width="92%" alt="AI Assistant preview"></td></tr>
-<tr><td width="50%" align="center"><strong>Settings</strong><br><br><img src="docs/images/v1.0/preview-settings.png" width="92%" alt="Settings preview"></td><td width="50%" align="center"><strong>Appearance</strong><br><br><img src="docs/images/v1.0/preview-appearance.png" width="92%" alt="Appearance preview"></td></tr>
-<tr><td colspan="2" align="center"><strong>App menu</strong><br><br><img src="docs/images/v1.0/preview-menu.png" width="46%" alt="App menu preview"></td></tr>
-</table>
-</div>
-
-*The earbuds GIF is the same asset bundled in the v1.0 EXE. All other previews were rendered from the v1.0 source snapshot in a temporary profile with demo data. They do not record a live device or player.*
-
-## 5. Set up the optional AI Assistant
+## AI Assistant setup
 
 1. In **Settings → AI Provider**, choose **Gemini** or **OpenRouter**.
 2. Save an API key from your own provider account. Select an available model; you only need one provider.
@@ -165,29 +170,65 @@ Previews are ordered from the shortest pill and pop-ups to the tallest panels. E
 
 Direct Gemini requests are text-only in this build. Model availability and quotas depend on the provider.
 
-You only need one provider. No key is included, and you don’t need one for the rest of the app. See [Privacy](PRIVACY.md) for how the app handles settings and external services.
+You only need one provider. The rest of the app works without one. See [Privacy](PRIVACY.md) for how the app handles settings and external services.
 
-<a id="build-from-source"></a>
+## Weather setup
 
-## 6. Build from source
+Open **Weather**, click the location name, type a city and select a result to save it. The public project also supports **Automatic** for Windows location.
+
+## Customization
+
+- **Appearance:** Choose Auto, Light, or Dark; adjust scale and top gap; choose the accent, equalizer, seek-hover style, and player background. Accent applies only to selected UI elements.
+- **Settings:** Toggle Do Not Disturb, fullscreen hiding, or sign-in startup. Choose a lyric transition; the display option appears on multi-monitor setups. When the app detects fullscreen video, hiding remains active while the video is paused and ends on fullscreen exit.
+
+## System requirements
+
+The documented test platform is Windows 11 x64. Brightness depends on display support. Media controls require an active Windows media session.
+
+## Build from source
 
 On Windows 11 x64 with Python 3.13 x64, open PowerShell in the project folder:
 
 ```powershell
 py -3.13 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt -r requirements-dev.txt -c constraints-win64.txt
-.\.venv\Scripts\python.exe main.py
+.\.venv\Scripts\python.exe -m unittest discover
+.\.venv\Scripts\python.exe build.py
 ```
 
 See [Contributing](CONTRIBUTING.md) for tests and [Rebuild notes](docs/REBUILD.md) for packaging. Report security issues through the [security policy](SECURITY.md).
 
----
+## Privacy and security
 
-## 7. Contributors
+Clipboard history stays in your profile. AI prompts go to the selected provider. Weather lookups can send location information. Older preferences can be imported on first run. See [data storage and network requests](PRIVACY.md) and [removal and recovery](docs/USER-GUIDE.md#11-remove-the-portable-app-or-recover-settings).
+
+## Troubleshooting
+
+| Symptom | What to check |
+| --- | --- |
+| No Bluetooth alert | Select the connected device as the default audio output, disable Do Not Disturb and reconnect. |
+| Startup stays off | Check Task Manager → Startup apps. After moving the EXE, enable startup again from its new folder. |
+| No lyrics | Try another track. A synchronized transcript may be unavailable. |
+
+## Frequently asked questions
+
+**Do I need Python?** Only for development. The Windows asset runs directly.
+
+**Does closing a panel quit the app?** To exit completely, choose **Settings → Quit Island**.
+
+## Contributing
+
+Read the [contribution guide](CONTRIBUTING.md) and [community guidelines](CODE_OF_CONDUCT.md). Include the file checksum and display scaling when reporting a visual issue.
+
+## License and third-party credits
+
+The [MIT license](LICENSE.md) covers original project code. Review [credits](CREDITS.md) and [third-party requirements](docs/THIRD-PARTY-INVENTORY.md) before redistribution.
+
+## Author and support
 
 - **[Kodali Roshan](https://github.com/KODALIROSHAN2006)** — project creator and maintainer.
 - **Development assistance:** Built with help from OpenAI Codex, ChatGPT (GPT‑6.3 Astra), and dot.
 
-Want to help? Start with the [contribution guide](CONTRIBUTING.md). See [Credits and third-party notices](CREDITS.md) for design references and library attribution.
+[Report a bug](https://github.com/KODALIROSHAN2006/Dynamic_Island/issues/new/choose) · [Report a security concern](SECURITY.md)
 
-[MIT License](LICENSE.md) for original project code. Not affiliated with Apple.
+If the island earns a spot on your desktop, consider starring the project.
