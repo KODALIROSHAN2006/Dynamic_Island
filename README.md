@@ -8,11 +8,13 @@ A desktop pill for Windows 11, built by Kodali Roshan with Python and PySide6.
 
 **[Download Dynamic Island.exe](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/download/v1.0/Dynamic.Island.exe)** · [Release notes](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0) · [User guide](docs/USER-GUIDE.md)
 
-<img src="docs/images/v1.0/preview-compact.png" width="300" alt="Compact Dynamic Island pill showing album art, track information, and an equalizer">
+<a href="#4-explore-the-screen-gallery"><img src="docs/images/v1.0/music-transparent.gif" width="390" alt="Dynamic Island expanding into the music player"></a>
 
 [Quick start](#1-download-and-launch) · [Controls](#2-learn-the-controls) · [Feature walkthrough](#3-use-the-app) · [Screenshots & GIFs](#4-explore-the-screen-gallery) · [AI setup](#5-set-up-the-optional-ai-assistant)
 
 </div>
+
+[Rebuild guide](docs/REBUILD.md) · [Contribute](CONTRIBUTING.md) · [Maintainer](https://github.com/KODALIROSHAN2006)
 
 ## 1. Download and launch
 
