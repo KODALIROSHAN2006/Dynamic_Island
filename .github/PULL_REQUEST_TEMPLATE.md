@@ -1,6 +1,6 @@
 ## Summary
 
-Explain the change and motivation.
+Explain the change and motivation. Use a Conventional Commits PR title (for example, `docs: improve product previews` or `fix(timer): synchronize countdown`).
 
 ## Related issue
 
@@ -23,6 +23,8 @@ List commands, results, Windows version/build, hardware or mock context. Include
 | Documentation links | |
 
 ## Contributor checklist
+
+- [ ] Related changes are grouped, validation completed, and the PR is ready for a meaningful squash merge. No history rewriting or unnecessary permanent branches.
 
 - [ ] Scope is focused; existing application behavior, imports and packaging paths are preserved unless explicitly changed.
 - [ ] Tests and documentation are updated; distinguish actual hardware verification from mocked or skipped checks.
