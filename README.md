@@ -4,39 +4,52 @@
 
 # Dynamic Island for Windows
 
-**Everything you need. One island away.**
+<img src="docs/branding/hero-banner.gif" width="1100" alt="Dynamic Island for Windows: original clock, media player, Bluetooth notification, hourglass countdown and charging displays in a rendered presentation">
+
+[Static hero image](docs/branding/hero-banner.png)
 
 Music, notifications, system controls and productivity tools together in one interactive space on your Windows desktop.
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-v1.0-238636?style=for-the-badge)](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/download/v1.0/Dynamic.Island-v1.0.exe)
+<a href="https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/download/v1.0/Dynamic.Island-v1.0.exe"><img src="docs/buttons/download.svg" width="270" alt="Download for Windows"></a>
 
-**Windows 11 x64 · Unsigned v1.0 test build** · [View releases](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0)
+**Windows 11 x64 · Unsigned v1.0 test build**
 
-[![Latest release](https://img.shields.io/github/v/release/KODALIROSHAN2006/Dynamic_Island?style=flat-square&color=58A6FF)](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0) [![Release downloads](https://img.shields.io/github/downloads/KODALIROSHAN2006/Dynamic_Island/total?style=flat-square&color=3FB950)](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases) [![GitHub stars](https://img.shields.io/github/stars/KODALIROSHAN2006/Dynamic_Island?style=flat-square&color=A78BFA)](https://github.com/KODALIROSHAN2006/Dynamic_Island/stargazers) [![Last commit](https://img.shields.io/github/last-commit/KODALIROSHAN2006/Dynamic_Island?style=flat-square&color=8B949E)](https://github.com/KODALIROSHAN2006/Dynamic_Island/commits/main)
+<a href="https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0"><img src="docs/buttons/release.svg" width="166" alt="Latest release"></a>
+<a href="#feature-showcase"><img src="docs/buttons/features.svg" width="172" alt="Explore features"></a>
+<a href="https://github.com/KODALIROSHAN2006/Dynamic_Island/issues"><img src="docs/buttons/issue.svg" width="164" alt="Report an issue"></a>
 
-[![Windows 11 x64](https://img.shields.io/badge/Windows_11-x64-0078D4?style=flat-square)](#system-requirements) [![Python 3.13](https://img.shields.io/badge/Python-3.13-3776AB?style=flat-square)](#building-from-source) [![Apache 2.0 for original contributions](https://img.shields.io/badge/License-Apache_2.0-A78BFA?style=flat-square)](#license-and-credits)
+[![Latest version](https://img.shields.io/github/v/release/KODALIROSHAN2006/Dynamic_Island?style=flat-square&color=4589FF)](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0)
+[![Release downloads](https://img.shields.io/github/downloads/KODALIROSHAN2006/Dynamic_Island/total?style=flat-square&color=3FB950)](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases)
+[![Stars](https://img.shields.io/github/stars/KODALIROSHAN2006/Dynamic_Island?style=flat-square&color=8957E5)](https://github.com/KODALIROSHAN2006/Dynamic_Island/stargazers)
+[![Windows 11](https://img.shields.io/badge/Windows_11-x64-4589FF?style=flat-square)](#system-requirements)
+[![License](https://img.shields.io/badge/License-Apache_2.0-8957E5?style=flat-square)](#license-and-credits)
 
-[Preview](#application-preview) · [Features](#key-features) · [Download](#download-and-installation) · [Showcase](#feature-showcase) · [Controls](#learn-the-controls) · [Development](#building-from-source) · [FAQ](#troubleshooting)
+[Overview](#application-preview) · [Features](#key-features) · [Download](#download-and-installation) · [Showcase](#feature-showcase) · [Controls](#learn-the-controls) · [Development](#building-from-source) · [FAQ](#troubleshooting)
+
+<sub>Animated product composition made from verified v1.0 app renders with synthetic data. Not a live screen recording.</sub>
 
 </div>
 
 <a id="application-preview"></a>
-<h2 align="center">Application preview</h2>
+<h2 align="center"><img src="docs/headers/overview.svg" width="350" alt="Application preview"></h2>
 
 <div align="center">
-
-<img src="docs/images/current-v1.0/music-falling-stars.gif" width="500" alt="Rendered music player demonstration showing album artwork, synchronized lyrics, equalizer, playback controls and Falling Stars background">
-
-**Music that stays with you.**
-
-An interactive player with artwork, available synchronized lyrics, equalizer and Falling Stars animation, controlled from the island.
-
-<sub>Rendered application demonstration with synthetic data, not a recording of a live desktop.</sub>
-
+<img src="docs/showcase/desktop-comparison.png" width="1100" alt="Illustrative before and after desktop mockups with identical original abstract wallpaper; the second shows the actual Dynamic Island clock pill">
+<p><sub>Illustrative desktop comparison. Actual app UI composited onto an original Windows-inspired backdrop.</sub></p>
 </div>
 
+<details>
+<summary><strong>Watch the island expand and collapse</strong></summary>
+
+<div align="center">
+<img src="docs/animations/desktop-expand-collapse.gif" width="800" alt="Rendered desktop montage transitioning between the actual compact clock and music player">
+<p><sub>Illustrative composition using actual app previews; transitions are presentation animation, not a native recording.</sub></p>
+</div>
+
+</details>
+
 <a id="key-features"></a>
-<h2 align="center">Key features</h2>
+<h2 align="center"><img src="docs/headers/features.svg" width="350" alt="Key features"></h2>
 
 <table align="center">
 <tr><td width="50%" valign="top"><strong>Media &amp; entertainment</strong><br>Playback controls, album artwork, synchronized lyrics when available, equalizer and animated player backgrounds.</td><td width="50%" valign="top"><strong>System controls</strong><br>Volume, supported display brightness, charging status, Bluetooth connection alerts and Quick Controls.</td></tr>
@@ -45,7 +58,7 @@ An interactive player with artwork, available synchronized lyrics, equalizer and
 </table>
 
 <a id="download-and-installation"></a>
-<h2 align="center">Download and installation</h2>
+<h2 align="center"><img src="docs/headers/installation.svg" width="350" alt="Download and installation"></h2>
 
 <div align="center">
 
@@ -59,6 +72,10 @@ The executable includes the required application files; no separate Python insta
 
 > [!IMPORTANT]
 > This release is unsigned. Windows or antivirus software may warn about or block it. Do not disable security protections or restore a quarantined file; report the exact warning through the [security policy](SECURITY.md) or [issue tracker](https://github.com/KODALIROSHAN2006/Dynamic_Island/issues).
+
+<div align="center">
+<img src="docs/guides/install-steps.svg" width="900" alt="Download, install, launch, and personalize: four steps to getting started">
+</div>
 
 ### Install
 
@@ -81,11 +98,29 @@ The executable includes the required application files; no separate Python insta
 - **Reinstall:** The uninstaller removes that installation's saved API keys and location; other profile data is retained. A new installation begins with its own setup.
 
 <a id="feature-showcase"></a>
-<h2 align="center">Feature showcase</h2>
+<h2 align="center"><img src="docs/headers/gallery.svg" width="350" alt="Feature showcase"></h2>
 
 <div align="center">
 
-The following previews are rendered from the current v1.0 application using synthetic demonstration data. Images retain their original proportions; timer previews are accelerated. No personal clipboard, API keys, or live recordings are shown.
+Eight focused experiences, one island. Every card is composed from the verified v1.0 application renders, retaining the original interface and proportions.
+
+</div>
+
+<table align="center">
+<tr><td width="50%" align="center" valign="top"><img src="docs/showcase/music.png" width="415" alt="Your music. Always within reach. Playback, artwork, equalizer and available synchronized lyrics."></td><td width="50%" align="center" valign="top"><img src="docs/showcase/bluetooth.png" width="415" alt="Connected in an instant. Actual headset connected and disconnected popups."></td></tr>
+<tr><td width="50%" align="center" valign="top"><img src="docs/showcase/timer.png" width="415" alt="Stay focused. Every second counts. Original hourglass at two distinct countdown states."></td><td width="50%" align="center" valign="top"><img src="docs/showcase/controls.png" width="415" alt="Control without interruption. System volume, brightness and Quick Controls."></td></tr>
+<tr><td width="50%" align="center" valign="top"><img src="docs/showcase/weather.png" width="415" alt="Know what’s ahead. Actual weather interface using a sample city."></td><td width="50%" align="center" valign="top"><img src="docs/showcase/ai.png" width="415" alt="Intelligence at your fingertips. Actual AI Assistant and provider settings."></td></tr>
+<tr><td width="50%" align="center" valign="top"><img src="docs/showcase/privacy.png" width="415" alt="Your privacy. Your control. Actual microphone and camera dots and privacy settings."></td><td width="50%" align="center" valign="top"><img src="docs/showcase/personalization.png" width="415" alt="Make it yours. Actual appearance settings."></td></tr>
+</table>
+
+<details>
+<summary><strong>Explore the complete gallery — original screens and animations</strong></summary>
+
+The unmodified screenshots and GIFs below use synthetic demo data. Timers are accelerated in the demonstrations. No personal clipboard, API keys, or live recordings are shown.
+
+<div align="center">
+
+<img src="docs/images/current-v1.0/music-falling-stars.gif" width="500" alt="Original music player render with animated Falling Stars, artwork and synchronized lyrics">
 
 </div>
 
@@ -235,8 +270,14 @@ Right-click to access your tools.
 
 </details>
 
+</details>
+
 <a id="learn-the-controls"></a>
-<h2 align="center">Learn the controls</h2>
+<h2 align="center"><img src="docs/headers/controls.svg" width="350" alt="Learn the controls"></h2>
+
+<div align="center">
+<img src="docs/guides/controls.svg" width="900" alt="Mouse illustration: left-click expands, right-click opens menu, middle-click opens Quick Controls, scroll left for brightness, right for volume">
+</div>
 
 <table align="center">
 <tr><th align="center">Action</th><th align="center">Function</th></tr>
@@ -254,7 +295,7 @@ Right-click to access your tools.
 </div>
 
 <a id="personalization"></a>
-<h2 align="center">Personalization</h2>
+<h2 align="center"><img src="docs/headers/personalization.svg" width="350" alt="Personalization"></h2>
 
 Open **Appearance** to choose Auto, Light or Dark themes, island size, top gap, equalizer, lyric transition, progress style, player background and accent color. Background options include Falling Stars, Rising Embers and Nebula Haze.
 
@@ -266,7 +307,7 @@ In **Settings**, configure fullscreen hiding, Do Not Disturb, startup and the op
 AI is optional. Select Gemini, Groq or OpenRouter in **Settings > AI Provider** and enter your own key. Available models and free-tier limits depend on the chosen provider. Your selected provider processes your submitted prompts and conversation when AI is used. Voice input is user-triggered. You can use the rest of the application without an AI key.
 
 <a id="privacy-and-security"></a>
-<h2 align="center">Privacy and security</h2>
+<h2 align="center"><img src="docs/headers/privacy.svg" width="350" alt="Privacy and security"></h2>
 
 - **Microphone and camera:** When enabled, the red and green dots appear on the compact time pill in response to Windows-reported activity. The indicators do not capture microphone or camera content; detection depends on Windows and hardware.
 - **Clipboard History:** Opt-in capture of copied content, with individual deletion and Clear all. Sensitive-content filtering is best effort and is not a guarantee; avoid copying secrets when history is enabled.
@@ -288,7 +329,7 @@ Read [Privacy](PRIVACY.md), [Security](SECURITY.md), [Credits](CREDITS.md) and t
 </table>
 
 <a id="building-from-source"></a>
-<h2 align="center">Building from source</h2>
+<h2 align="center"><img src="docs/headers/development.svg" width="350" alt="Building from source"></h2>
 
 **Stack:** Python 3.13, PySide6 / Qt, Windows Runtime and Core Audio adapters, PyInstaller. Dependencies are listed in [requirements.txt](requirements.txt) and the [Windows constraints](constraints-win64.txt).
 
@@ -419,7 +460,7 @@ The [release-readiness record](docs/RELEASE-READINESS.md) tracks the outstanding
 - [ ] Complete third-party redistribution and corresponding-source review
 
 <a id="contributing"></a>
-<h2 align="center">Contributing</h2>
+<h2 align="center"><img src="docs/headers/contributing.svg" width="350" alt="Contributing"></h2>
 
 <div align="center">
 
@@ -442,11 +483,13 @@ The earlier Windows WPF DynamicIsland project by [Mihail Kotovski](https://githu
 
 <div align="center">
 
-### Dynamic Island for Windows
+<img src="docs/branding/footer.svg" width="1000" alt="Built for Windows. Designed with attention to every detail. Developed by Kodali Roshan.">
 
 **Designed and developed by [Kodali Roshan](https://github.com/KODALIROSHAN2006)**
 
 [Report a bug](https://github.com/KODALIROSHAN2006/Dynamic_Island/issues/new?template=bug.md) · [Request a feature](https://github.com/KODALIROSHAN2006/Dynamic_Island/issues/new?template=feature.md) · [Release notes](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0) · [Back to top](#top)
+
+[Star the repository](https://github.com/KODALIROSHAN2006/Dynamic_Island/stargazers) · [Documentation artwork and provenance](docs/branding/ASSET-NOTES.md)
 
 If Dynamic Island earns a place on your desktop, consider starring the project.
 
