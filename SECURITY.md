@@ -1,4 +1,4 @@
-# Security Policy
+<h1 align="center">Security Policy</h1>
 
 Thank you for helping keep Dynamic Island for Windows safe. Please report suspected vulnerabilities privately and include only the information needed to reproduce the issue.
 
