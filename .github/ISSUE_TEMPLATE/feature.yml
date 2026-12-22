@@ -1,0 +1,35 @@
+name: Feature request
+description: Suggest a focused enhancement.
+title: '[Feature] '
+labels:
+- enhancement
+body:
+- type: markdown
+  attributes:
+    value: Do not include API keys, credentials, personal clipboard entries, precise locations or other
+      private data. For vulnerabilities, follow the [security policy](https://github.com/KODALIROSHAN2006/Dynamic_Island/blob/main/SECURITY.md). Do not bypass
+      antivirus warnings.
+- type: textarea
+  id: goal
+  attributes:
+    label: User goal
+  validations:
+    required: true
+- type: textarea
+  id: proposed
+  attributes:
+    label: Proposed behavior
+  validations:
+    required: true
+- type: textarea
+  id: alternatives
+  attributes:
+    label: Alternatives
+  validations:
+    required: false
+- type: textarea
+  id: success
+  attributes:
+    label: Success criteria
+  validations:
+    required: true

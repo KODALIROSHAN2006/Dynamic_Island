@@ -13,6 +13,6 @@
 - Retest real-time startup, restart/resume, browser playback and sensor behavior on a second Windows PC.
 - Verify distribution rights and complete corresponding-source/relink materials. Qt/PySide shared libraries are replaceable; matching publisher wheels and four source archives were verified, but complete dependency and artwork clearance is outstanding. Retain Apache, legacy MIT and third-party terms.
 - Complete full-package update: validate release version and SHA-256, verify a trusted publisher signature, stage complete files, preserve the current installation and its credentials, then verify startup and rollback before activation. No partial EXE replacement.
-- Trusted signing: verify open-source eligibility, rights, automated build provenance and required account approvals before applying to an appropriate signing provider. No approval/certificate has been issued. Do not claim trusted publisher status or disable antivirus.
+- Trusted signing: the maintainer reported submitting an eligibility application with current local-build and rights-review limitations disclosed. No approval/certificate has been verified. Complete rights review and exact automated build provenance before trusted signing. Do not claim trusted publisher status or disable antivirus.
 
 The current public download remains unsigned and should be treated as a test build. The K7 quarantine report for an earlier build remains unresolved.

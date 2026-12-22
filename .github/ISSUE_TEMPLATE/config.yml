@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Support and FAQ
+    url: https://github.com/KODALIROSHAN2006/Dynamic_Island/blob/main/SUPPORT.md
+    about: Read installation and troubleshooting guidance first.
+  - name: Private security reporting
+    url: https://github.com/KODALIROSHAN2006/Dynamic_Island/blob/main/SECURITY.md
+    about: Follow the security policy; never post vulnerability details publicly.

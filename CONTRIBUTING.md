@@ -11,6 +11,8 @@ Thanks for helping improve Dynamic Island for Windows. Contributions, reproducib
 
 ## 2. Run the Windows app from source
 
+See the [architecture](docs/architecture.md) and [developer guide](docs/development.md) for the desktop/web distinction and baseline build scope.
+
 Use Windows 11 x64 and Python 3.13 x64. From the repository root in PowerShell:
 
 ```powershell
@@ -40,6 +42,8 @@ For UI changes, use sample data and check the affected layouts at 100%, 125%, 15
 - **Keep the diff focused.** Update relevant docs; avoid unrelated formatting, dependency, or packaging changes. Don't commit API keys, profile files, clipboard contents, or locally built EXEs.
 
 ## 4. Documentation and release checks
+
+For documentation changes run `python tools/validate_docs.py`. See [Support](SUPPORT.md) and [Roadmap](ROADMAP.md) for appropriate channels and priorities.
 
 For documentation-only changes, check the links and try any commands you added or changed. Say explicitly if no application behavior changed.
 

@@ -25,10 +25,10 @@ If an API key may have been exposed, revoke it at the provider and create a repl
 Download only from this project's [official releases](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases). For the existing public v1.0 asset, run this from your download folder:
 
 ```powershell
-Get-FileHash -LiteralPath '.\Dynamic_Island_v1.0.exe' -Algorithm SHA256
+Get-FileHash -LiteralPath '.\Dynamic.Island-v1.0.exe' -Algorithm SHA256
 ```
 
-Compare the result with the SHA-256 in the [Windows verification notes](docs/WINDOWS-QA.md). A mismatch means you should not run the file. A matching checksum confirms byte integrity, not independent security approval.
+Compare the result with the SHA-256 in the [current release-readiness record](docs/RELEASE-READINESS.md). A mismatch means you should not run the file. A matching checksum confirms byte integrity, not independent security approval.
 
 ## 4. Respond to antivirus alerts
 
