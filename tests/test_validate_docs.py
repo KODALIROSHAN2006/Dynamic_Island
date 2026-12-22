@@ -19,8 +19,10 @@ class DocumentationChecks(TestCase):
                 "[bad](missing.md) [anchor](guide.md#unknown)",
                 encoding="utf-8",
             )
+            (root / "nested").mkdir()
+            aliased_root = root / "nested" / ".."
             self.assertEqual(
-                document_errors(root, readme),
+                document_errors(aliased_root, readme),
                 ["Missing Markdown anchor: guide.md#unknown", "Missing local target: missing.md"],
             )
 

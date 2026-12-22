@@ -53,6 +53,7 @@ def anchors(text: str) -> set[str]:
     return result
 
 def document_errors(root: Path, document: Path) -> list[str]:
+    root = root.resolve()
     errors: list[str] = []
     text = document.read_text(encoding="utf-8-sig")
     body, closed = markdown_content(text)
