@@ -4,7 +4,7 @@
 
 # Dynamic Island for Windows
 
-<img src="docs/branding/hero-banner.gif" width="1100" alt="Dynamic Island for Windows: original clock with opt-in privacy indicators, media player, Bluetooth notification, hourglass countdown and charging displays in a full-colour rendered presentation">
+<img src="https://raw.githubusercontent.com/KODALIROSHAN2006/Dynamic_Island/fd1bffb6990c8391d30c2dbf3904c81d5073c1db/docs/branding/hero-banner.gif" width="1100" alt="Dynamic Island for Windows: original clock with opt-in privacy indicators, media player, Bluetooth notification, hourglass countdown and charging displays in a full-colour rendered presentation">
 
 [Static hero image](docs/branding/hero-banner.png)
 
