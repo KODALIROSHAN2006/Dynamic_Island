@@ -1,15 +1,15 @@
-# Contributing to Dynamic Island
+# Contributing to Dynamic Island for Windows
 
-Thanks for helping improve Dynamic Island for Windows. For this private repository, work with the maintainer if you need access. Start with one focused change or one clear test report.
+Thanks for helping improve Dynamic Island for Windows. Contributions, reproducible bug reports, and Windows device testing are welcome. Start with one focused change or one clear test report. The repository is public; the next release candidate is still under private verification.
 
-## Report a bug or help test
+## 1. Report a bug or help test
 
 - Use an issue for ordinary bugs or feature requests. Include the release version, Windows version, what you expected, and what happened.
 - For Bluetooth issues, include the device type and say whether the issue happened on connect, disconnect, or both. For music, include the player. For display issues, include scale and monitor count.
 - Label simulated checks separately from real-device tests. Remove private data from screenshots and logs.
 - Use the [security policy](SECURITY.md) for vulnerabilities or suspected exposure. Do not post those details in a public issue.
 
-## Run the Windows app from source
+## 2. Run the Windows app from source
 
 Use Windows 11 x64 and Python 3.13 x64. From the repository root in PowerShell:
 
@@ -30,14 +30,16 @@ Run the relevant checks before opening a pull request:
 & $py main.py --smoke-test
 ```
 
-For UI changes, use sample data and check the affected layouts at 100%, 125%, 150%, and 200% scale where practical. The separate browser companion uses Node 24; its output should stay out of the desktop package.
+For UI changes, use sample data and check the affected layouts at 100%, 125%, 150%, 175%, and 200% scale where practical. The separate browser companion uses Node 24; its output should stay out of the desktop package.
 
-## Before opening a pull request
+## 3. Before opening a pull request
 
 - **Explain the change.** Give a short before-and-after summary, say which part of the app is affected, and link the issue if there is one.
 - **Show what you tested.** List the commands and results. For behavior changes, add a regression test where practical. Record checks you skipped or couldn't run rather than assuming they passed.
 - **Check the actual Windows UI.** For UI changes, include a screenshot with sample data. For hardware-dependent changes, identify which audio device, player, or display you tested.
 - **Keep the diff focused.** Update relevant docs; avoid unrelated formatting, dependency, or packaging changes. Don't commit API keys, profile files, clipboard contents, or locally built EXEs.
+
+## 4. Documentation and release checks
 
 For documentation-only changes, check the links and try any commands you added or changed. Say explicitly if no application behavior changed.
 
