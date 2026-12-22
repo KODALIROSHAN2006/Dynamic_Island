@@ -16,11 +16,14 @@ Control playback, switch audio settings and start focus sessions from a small pi
 
 </div>
 
-> **Unsigned test build.** The download is the existing public v1.0. This page describes the public project and uses archived v1.0 previews. The [distribution review](docs/THIRD-PARTY-INVENTORY.md) remains open.
+## Release status
 
-## Showcase
+| Channel | Availability |
+| --- | --- |
+| **Public v1.0** | Existing unsigned Windows test build. [Download information and checksum](docs/WINDOWS-QA.md). |
+| **Next build** | In development. Startup, browser playback, setup isolation, and Windows compatibility are being reviewed. Not yet published. |
 
-<p align="center"><img src="docs/images/v1.0/quick-controls-motion-transparent.gif" width="340" alt="Quick Controls preview"> <img src="docs/images/v1.0/timer-transparent.gif" width="340" alt="Countdown preview"></p>
+The gallery below contains **archived v1.0 previews**; it is not a certification of the next build. See [verification](docs/VERIFICATION.md) and the [third-party distribution review](docs/THIRD-PARTY-INVENTORY.md). If security software detects or quarantines a file, do not bypass the protection.
 
 ## Features
 
@@ -67,7 +70,7 @@ Previews are ordered from the shortest pill and pop-ups to the tallest panels. E
 <tr><td width="50%" align="center"><strong>Timer · GIF</strong><br><br><img src="docs/images/v1.0/timer-transparent.gif" width="84%" alt="Timer demo"></td><td width="50%" align="center"><strong>Clipboard History · GIF</strong><br><br><img src="docs/images/v1.0/clipboard-motion-transparent.gif" width="84%" alt="Clipboard History demo"></td></tr>
 <tr><td width="50%" align="center"><strong>Screen QR Code</strong><br><br><img src="docs/images/v1.0/preview-screen-qr.png" width="84%" alt="Screen QR Code preview"></td><td width="50%" align="center"><strong>Clock &amp; connections</strong><br><br><img src="docs/images/v1.0/preview-clock.png" width="84%" alt="Expanded clock and device status view"></td></tr>
 <tr><td width="50%" align="center"><strong>Quick Controls · GIF</strong><br><br><img src="docs/images/v1.0/quick-controls-motion-transparent.gif" width="84%" alt="Quick Controls opening from the pill"></td><td width="50%" align="center"><strong>Hourly weather</strong><br><br><img src="docs/images/v1.0/preview-weather.png" width="84%" alt="Hourly weather preview"></td></tr>
-<tr><td width="50%" align="center"><strong>System Monitor</strong><br><br><img src="docs/images/v1.0/preview-system-monitor.png" width="84%" alt="System Monitor preview"></td><td width="50%" align="center"><strong>Music player · GIF</strong><br><br><img src="docs/images/v1.0/music-transparent.gif" width="84%" alt="Music player expansion demo"></td></tr>
+<tr><td width="50%" align="center"><strong>System Monitor</strong><br><br><img src="docs/images/v1.0/preview-system-monitor.png" width="84%" alt="System Monitor preview"></td><td width="50%" align="center"><strong>Timer setup</strong><br><br><img src="docs/images/v1.0/preview-timer-setup.png" width="84%" alt="Timer duration and Pomodoro setup"></td></tr>
 </table>
 </div>
 
@@ -83,7 +86,7 @@ Previews are ordered from the shortest pill and pop-ups to the tallest panels. E
 
 *The earbuds GIF is the same asset bundled in the v1.0 EXE. All other previews were rendered from the v1.0 source snapshot in a temporary profile with demo data. They do not record a live device or player.*
 
-## Download and installation
+## Download and installation (public v1.0)
 
 1. Open [v1.0](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0) and download **Dynamic_Island_v1.0.exe** under **Assets**.
 2. Quit any older copy of Dynamic Island, then open the EXE on **Windows 11 x64**. No installer, extraction, or separate Python installation is needed.
@@ -93,7 +96,7 @@ The **Source code (zip)** and **Source code (tar.gz)** downloads are for reading
 
 > **About this build:** v1.0 is an unsigned test build. Check the published executable’s SHA-256 and the test coverage for each build in the [verification notes](docs/WINDOWS-QA.md). Fresh-PC and full hardware compatibility are not yet verified.
 
-Before opening the file, run `Get-FileHash .\Dynamic_Island_v1.0.exe -Algorithm SHA256` in its folder and compare the result with [Windows QA](docs/WINDOWS-QA.md). Stop if they differ.
+Before opening the file, run `Get-FileHash -LiteralPath '.\Dynamic_Island_v1.0.exe' -Algorithm SHA256` in its folder and compare the result with [Windows QA](docs/WINDOWS-QA.md). Stop if they differ. A matching checksum verifies file identity, not safety.
 
 ## How to use
 
@@ -207,7 +210,9 @@ Clipboard history stays in your profile. AI prompts go to the selected provider.
 | Symptom | What to check |
 | --- | --- |
 | No Bluetooth alert | Select the connected device as the default audio output, disable Do Not Disturb and reconnect. |
-| Startup stays off | Check Task Manager → Startup apps. After moving the EXE, enable startup again from its new folder. |
+| Startup stays off or starts slowly | In the public v1.0, keep the EXE in a stable folder. Check Task Manager → Startup apps and enable Launch at startup from the app if you want it. If you move the EXE, the shortcut may need repair. Startup improvements are in development. |
+| Island disappears during video playback | Fullscreen hiding can intentionally hide the Island. Exit fullscreen and check whether it reappears. If the process stops during normal windowed playback, report the app version, Windows version, and browser. |
+| Antivirus quarantines the file | Leave the file quarantined. Check its origin and checksum, and use the antivirus vendor’s official review channel. Do not disable protections or restore the file while it is under review. |
 | No lyrics | Try another track. A synchronized transcript may be unavailable. |
 
 ## Frequently asked questions
