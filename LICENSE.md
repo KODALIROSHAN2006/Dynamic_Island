@@ -1,4 +1,4 @@
-# Apache License 2.0
+<h1 align="center">Apache License 2.0</h1>
 
 **Version 2.0, January 2004**
 
