@@ -459,6 +459,19 @@ The [release-readiness record](docs/RELEASE-READINESS.md) tracks the outstanding
 - [ ] Verified complete-package updates with rollback
 - [ ] Complete third-party redistribution and corresponding-source review
 
+<a id="documentation"></a>
+<h2 align="center">Explore the documentation</h2>
+
+<div align="center">
+
+[Installation](docs/installation.md) · [Features](docs/features.md) · [Configuration](docs/configuration.md) · [FAQ](docs/faq.md)
+
+[Architecture](docs/architecture.md) · [Development](docs/development.md) · [Roadmap](ROADMAP.md) · [Support](SUPPORT.md)
+
+[Release readiness](docs/RELEASE-READINESS.md) · [Repository audit](docs/repository-audit.md)
+
+</div>
+
 <a id="contributing"></a>
 <h2 align="center"><img src="docs/headers/contributing.svg" width="350" alt="Contributing"></h2>
 
@@ -466,7 +479,7 @@ The [release-readiness record](docs/RELEASE-READINESS.md) tracks the outstanding
 
 Contributions, reproducible Windows bug reports and feature requests are welcome.
 
-[Report a bug](https://github.com/KODALIROSHAN2006/Dynamic_Island/issues/new?template=bug.md) · [Request a feature](https://github.com/KODALIROSHAN2006/Dynamic_Island/issues/new?template=feature.md) · [Contributing guide](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md)
+[Report a bug](https://github.com/KODALIROSHAN2006/Dynamic_Island/issues/new?template=bug.yml) · [Request a feature](https://github.com/KODALIROSHAN2006/Dynamic_Island/issues/new?template=feature.yml) · [Contributing guide](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md)
 
 When reporting a problem, include the app version, Windows version, steps to reproduce, and relevant device information. Remove API keys and other private details from logs or screenshots.
 
@@ -487,7 +500,7 @@ The earlier Windows WPF DynamicIsland project by [Mihail Kotovski](https://githu
 
 **Designed and developed by [Kodali Roshan](https://github.com/KODALIROSHAN2006)**
 
-[Report a bug](https://github.com/KODALIROSHAN2006/Dynamic_Island/issues/new?template=bug.md) · [Request a feature](https://github.com/KODALIROSHAN2006/Dynamic_Island/issues/new?template=feature.md) · [Release notes](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0) · [Back to top](#top)
+[Report a bug](https://github.com/KODALIROSHAN2006/Dynamic_Island/issues/new?template=bug.yml) · [Request a feature](https://github.com/KODALIROSHAN2006/Dynamic_Island/issues/new?template=feature.yml) · [Release notes](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0) · [Back to top](#top)
 
 [Star the repository](https://github.com/KODALIROSHAN2006/Dynamic_Island/stargazers) · [Documentation artwork and provenance](docs/branding/ASSET-NOTES.md)
 

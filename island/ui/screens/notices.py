@@ -6,7 +6,11 @@ import time
 
 from PySide6.QtGui import QFontMetricsF
 
-from ...core.earbud_notice import bluetooth_device_icon, bluetooth_display_name, charge_progress
+from ...core.earbud_notice import (
+    bluetooth_device_icon,
+    bluetooth_display_name,
+    charge_progress,
+)
 from .. import earbuds
 from .. import resources as res
 from ..battery import battery_ink, draw_battery

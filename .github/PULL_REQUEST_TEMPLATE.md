@@ -1,9 +1,31 @@
-## Change and motivation
+## Summary
+
+Explain the change and motivation.
+
+## Related issue
+
+Link the issue if one exists.
+
+## Changes made
+
+- Describe the primary change.
+- Describe related tests or documentation.
 
 ## Verification
 
-- [ ] Recorded Windows version, commands and results
-- [ ] Distinguished hardware tests from simulations and untested cases
-- [ ] Checked saved profiles and removed private data from examples
-- [ ] Updated relevant documentation and dependency notices
-- [ ] Kept distribution safeguards intact
+List commands, results, Windows version/build, hardware or mock context. Include screenshots for UI changes with synthetic data.
+
+| Check | Result |
+| --- | --- |
+| Relevant automated tests | |
+| Windows runtime/hardware | |
+| Display/DPI/session compatibility (when relevant) | |
+| Documentation links | |
+
+## Contributor checklist
+
+- [ ] Scope is focused; existing application behavior, imports and packaging paths are preserved unless explicitly changed.
+- [ ] Tests and documentation are updated; distinguish actual hardware verification from mocked or skipped checks.
+- [ ] No personal data, credentials, native payloads or generated executables are committed.
+- [ ] Third-party notices and distribution safeguards are intact.
+- [ ] Release version, existing tag and published assets remain unchanged unless separately approved.

@@ -12,3 +12,15 @@ __pycache__/
 docs/audit/
 .ruff_cache/
 .mypy_cache/
+
+# Local development, signing material and user-private working data
+.pytest_cache/
+.hypothesis/
+.idea/
+.vscode/
+*.pfx
+*.p12
+private-*.pem
+secrets/
+profiles/
+shelf-cache/

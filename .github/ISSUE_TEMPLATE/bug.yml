@@ -1,0 +1,59 @@
+name: Bug report
+description: Report reproducible application behavior.
+title: '[Bug] '
+labels:
+- bug
+body:
+- type: markdown
+  attributes:
+    value: Do not include API keys, credentials, personal clipboard entries, precise locations or other
+      private data. For vulnerabilities, follow the [security policy](https://github.com/KODALIROSHAN2006/Dynamic_Island/blob/main/SECURITY.md). Do not bypass
+      antivirus warnings.
+- type: input
+  id: app-version
+  attributes:
+    label: Dynamic Island version
+    description: Exact release or development commit.
+  validations:
+    required: true
+- type: input
+  id: windows
+  attributes:
+    label: Windows version and architecture
+    description: 'Example: Windows 11 x64, build number.'
+  validations:
+    required: true
+- type: input
+  id: display
+  attributes:
+    label: Display resolution, DPI scaling and monitor count
+    description: For visual/device issues.
+  validations:
+    required: false
+- type: textarea
+  id: reproduction
+  attributes:
+    label: Steps to reproduce
+    description: Use numbered steps and identify the affected feature.
+  validations:
+    required: true
+- type: textarea
+  id: expected
+  attributes:
+    label: Expected behavior
+  validations:
+    required: true
+- type: textarea
+  id: actual
+  attributes:
+    label: Actual behavior
+    description: Exact error if applicable.
+  validations:
+    required: true
+- type: textarea
+  id: evidence
+  attributes:
+    label: Optional screenshots / sanitized logs
+    description: Remove all private information; synthetic sample data is preferred.
+  validations:
+    required: false

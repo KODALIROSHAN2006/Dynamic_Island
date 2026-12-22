@@ -75,10 +75,13 @@ def check_latest() -> dict[str, Any]:
     if not candidates:
         return {"current": True}
     _, tag, release = max(candidates, key=lambda row: row[0])
+    raw_assets = release.get("assets")
+    if not isinstance(raw_assets, list):
+        raise ValueError("Release is missing a verified Windows executable")
     assets = {
-        asset.get("name"): asset
-        for asset in release.get("assets", [])
-        if isinstance(asset, dict)
+        asset["name"]: asset
+        for asset in raw_assets
+        if isinstance(asset, dict) and isinstance(asset.get("name"), str)
     }
     for name in expected_assets(tag):
         asset = assets.get(name)

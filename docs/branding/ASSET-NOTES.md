@@ -9,3 +9,5 @@ This branding is a documentation-only composition, not new application functiona
 - The bento cards preserve source aspect ratios; the Bluetooth card uses the verified current headset connection/disconnection previews rather than substituting unverified ancillary artwork. The timer states come from the existing animated timer render.
 - Original documentation vectors implement the requested button, section-header, icon and visual-guide family. Raster graphics use Inter (SIL Open Font License); vector text uses the system font fallback. No font binaries, Windows wallpaper downloads, or third-party illustration packs are bundled in the new documentation.
 - The original gallery, animated assets, release, application source, licensing terms and existing credits are unchanged. See [credits](../../CREDITS.md), [notice](../../NOTICE) and [release readiness](../RELEASE-READINESS.md).
+
+- The 1280 × 640 social preview and 1280 × 360 release banner use the same original background composition, actual emerald launcher mark, and black application UI renders. These are documentation assets, not changes to runtime artwork.
