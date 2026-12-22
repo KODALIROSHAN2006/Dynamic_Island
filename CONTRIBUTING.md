@@ -1,4 +1,4 @@
-# Contributing to Dynamic Island for Windows
+<h1 align="center">Contributing to Dynamic Island for Windows</h1>
 
 Thanks for helping improve Dynamic Island for Windows. Contributions, reproducible bug reports, and Windows device testing are welcome. Start with one focused change or one clear test report. The repository is public; the next release candidate is still under private verification.
 
