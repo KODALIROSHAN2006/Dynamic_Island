@@ -21,7 +21,7 @@ Control playback, switch audio settings and start focus sessions from a small pi
 | Channel | Availability |
 | --- | --- |
 | **Public v1.0** | Existing unsigned Windows test build. [Download information and checksum](docs/WINDOWS-QA.md). |
-| **Next build** | In development. Startup, browser playback, setup isolation, and Windows compatibility are being reviewed. Not yet published. |
+| **Next build** | In development. Automatic launch after Windows sign-in, restart and shutdown (without an in-app startup switch), reliable sleep/resume, browser playback, and fresh setup isolation are planned and under test. Not yet published. |
 
 The gallery below contains **archived v1.0 previews**; it is not a certification of the next build. See [verification](docs/VERIFICATION.md) and the [third-party distribution review](docs/THIRD-PARTY-INVENTORY.md). If security software detects or quarantines a file, do not bypass the protection.
 
