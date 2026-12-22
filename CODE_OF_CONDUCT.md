@@ -1,4 +1,4 @@
-# Code of Conduct
+<h1 align="center">Code of Conduct</h1>
 
 Dynamic Island for Windows is a community project. Everyone who participates in its issues, pull requests, discussions, or testing deserves respect.
 
