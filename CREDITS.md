@@ -1,7 +1,7 @@
 # Credits and licenses
 
 ### Dynamic Island project
-[Apache License 2.0](LICENSE) is the primary license for the maintainer's own original contributions, as scoped in [NOTICE](NOTICE). Existing MIT-licensed code and previously granted MIT permissions remain covered by [the retained MIT text](LICENSE.md). Third-party components retain their original terms.
+[Apache License 2.0](LICENSE.md) is the primary license for the maintainer's own original contributions, as scoped in [NOTICE](NOTICE). Existing MIT-licensed code and previously granted MIT permissions remain covered by [the retained MIT text](docs/LEGACY-MIT-LICENSE.md). Third-party components retain their original terms.
 
 This is a plain-language summary; the applicable full license texts and notices control.
 
