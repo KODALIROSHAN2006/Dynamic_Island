@@ -1,13 +1,9 @@
 # Credits and licenses
 
 ### Dynamic Island project
-[Read the project’s MIT License](LICENSE.md). It covers the original Dynamic Island Python contributions.
+[Apache License 2.0](LICENSE) is the primary license for the maintainer's own original contributions, as scoped in [NOTICE](NOTICE). Existing MIT-licensed code and previously granted MIT permissions remain covered by [the retained MIT text](LICENSE.md). Third-party components retain their original terms.
 
-- **Permission:** You may use, modify, and share the project code, including for commercial purposes.
-- **Condition:** Keep the copyright and license notice with copies or substantial portions of the code.
-- **Warranty:** The software is provided as is, without a warranty.
-
-This is a plain-language summary. The full license text controls.
+This is a plain-language summary; the applicable full license texts and notices control.
 
 ### Windows libraries and other components
 [Read the PyWinRT notice](third_party/PYWINRT-LICENSE.md). It credits the Windows Runtime library used by the app, not the Dynamic Island project itself. Its copyright and license text are reproduced separately.
