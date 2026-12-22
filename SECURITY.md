@@ -15,13 +15,17 @@ If you think an API key was exposed, revoke it at the provider and create a repl
 
 ## Verify your download
 
-The [private v1.0 release](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0) is an **unsigned Windows test build**. Download it only from this repository while signed in with access. From the download folder in PowerShell, run:
+The [public v1.0 release](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0) is an **unsigned Windows test build**. Download it only from this repository. The current Windows asset is `Dynamic_Island_v1.0.exe`; no GitHub sign-in is required. From the download folder in PowerShell, run:
 
 ```powershell
-Get-FileHash -LiteralPath '.\Dynamic Island.exe' -Algorithm SHA256
+Get-FileHash -LiteralPath '.\Dynamic_Island_v1.0.exe' -Algorithm SHA256
 ```
 
 Use the actual filename if your browser saved it differently. Compare the result with the SHA-256 listed in the [Windows verification notes](docs/WINDOWS-QA.md). **If it doesn't match, don't run the file.** A matching checksum confirms the bytes match this release; it is not an independent security audit.
+
+## Antivirus alerts
+
+If your security software flags or quarantines a download, leave the file quarantined and follow the vendor’s guidance. Do not disable antivirus, add exclusions, or restore the file just to run it. A suspected false positive should be reviewed by the antivirus vendor using its official sample submission process. Report the detection name, download source, and checksum privately to the maintainer; omit unrelated personal information.
 
 ## Scope and expectations
 
