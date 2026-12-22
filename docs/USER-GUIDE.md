@@ -2,6 +2,8 @@
 
 [Download v1.0](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0)
 
+**Scope:** This guide documents the existing public v1.0 and identifies later source behavior where relevant. A replacement build is in development; new features and fixes are not yet available through Releases.
+
 ## 1. Start the Island
 
 1. On Windows 11 x64, download **Dynamic_Island_v1.0.exe** from the v1.0 release's **Assets**. GitHub's **Source code** archives are not the runnable app.
@@ -9,9 +11,9 @@
 3. Look for the pill at the top of your display. Right-click it to open the app menu.
 4. For automatic startup, open **Settings → Launch at startup**. Otherwise, run the EXE whenever you want the Island.
 
-The build is unsigned. Download only from the official release and verify the checksum in the [Windows verification notes](WINDOWS-QA.md) before trusting the EXE. Settings, keys, and clipboard data are kept separately.
+The build is unsigned. Download only from the official release and compare the checksum in the [Windows verification notes](WINDOWS-QA.md). A matching checksum is not proof of safety. If antivirus flags or quarantines the EXE, leave it quarantined and follow the [security guidance](../SECURITY.md#antivirus-alerts). Settings, keys, and clipboard data are kept separately.
 
-For current source builds, choose a stable folder before enabling startup. If the app stays Off, check **Task Manager → Startup apps** and the shortcut in **Win+R → shell:startup**. Windows can disable a registered entry. Move the program only after turning the switch off, then enable it from the new path.
+For current source builds, choose a stable folder before enabling startup. If the app stays Off, check **Task Manager → Startup apps** and the shortcut in **Win+R → shell:startup**. Windows can disable a registered entry. Move the program only after turning the switch off, then enable it from the new path. If it still fails, report the issue; do not repeatedly reinstall or bypass any antivirus alert.
 
 ## 2. Use the pill
 
@@ -88,7 +90,7 @@ Typing a city shows local suggestions first. Online results may follow. Select a
 
 - **Weather:** Open it from the menu or click the weather area of the expanded clock. Click the location name to search for your city or choose Windows location. The panel shows current conditions and an hourly forecast for that location.
 - **System Monitor:** Open it from the menu to see CPU load, memory use, and recent CPU activity.
-- **Battery and connection pop-ups:** The expanded clock shows battery and active audio-device information when available. Short notices may appear for power, network, audio-device, and playback changes. [See examples.](../README.md#pop-up-gallery)
+- **Battery and connection pop-ups:** The expanded clock shows battery and active audio-device information when available. Short notices may appear for power, network, audio-device, and playback changes. [See examples.](../README.md#compact-pill-and-small-alerts)
 
 ## 9. Set up the AI Assistant
 
