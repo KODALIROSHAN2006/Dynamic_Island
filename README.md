@@ -97,13 +97,14 @@ The matching device icon, name and battery information appear when supported by 
 <a id="learn-the-controls"></a>
 <h2 align="center">Learn the controls</h2>
 
-| Action | Result |
-| --- | --- |
-| Left-click | Expand or collapse the current pill |
-| Right-click | Open the app menu and Settings |
-| Middle-click | Open Quick Controls |
-| Scroll on the left half | Adjust brightness on supported displays |
-| Scroll on the right half | Adjust system volume |
+<table align="center">
+<tr><th align="center">Action</th><th align="center">Result</th></tr>
+<tr><td align="center">Left-click</td><td align="center">Expand or collapse the current pill</td></tr>
+<tr><td align="center">Right-click</td><td align="center">Open the app menu and Settings</td></tr>
+<tr><td align="center">Middle-click</td><td align="center">Open Quick Controls</td></tr>
+<tr><td align="center">Scroll on the left half</td><td align="center">Adjust brightness on supported displays</td></tr>
+<tr><td align="center">Scroll on the right half</td><td align="center">Adjust system volume</td></tr>
+</table>
 
 <a id="personalize-your-island"></a>
 <h3 align="center">Personalize your island</h3>
@@ -154,14 +155,15 @@ Current application-source snapshots: [ZIP](https://github.com/KODALIROSHAN2006/
 <a id="troubleshooting"></a>
 <h2 align="center">Troubleshooting</h2>
 
-| Issue | What to do |
-| --- | --- |
-| Island does not open | Quit the older instance, check the release checksum and report the exact error. |
-| No camera or microphone indicator | Enable Privacy Indicators. Windows and hardware must report usage. |
-| AI is unavailable | Set your own provider key and check model availability or quota. |
-| No media or lyrics | Check the active player and track; media metadata and synchronized lyrics depend on support. |
-| Software update | Check Again can look for releases; automatic installation of the full package is not yet verified. Use official release instructions. |
-| Uninstall or reinstall | Turn off Launch at Startup and Quit Island. Use Windows Settings > Apps > Installed apps > Dynamic Island > Uninstall. Reinstallation starts with a fresh location and API-key setup. |
+<table align="center">
+<tr><th align="center">Issue</th><th align="center">What to do</th></tr>
+<tr><td align="center">Island does not open</td><td align="center">Quit the older instance, check the release checksum and report the exact error.</td></tr>
+<tr><td align="center">No camera or microphone indicator</td><td align="center">Enable Privacy Indicators. Windows and hardware must report usage.</td></tr>
+<tr><td align="center">AI is unavailable</td><td align="center">Set your own provider key and check model availability or quota.</td></tr>
+<tr><td align="center">No media or lyrics</td><td align="center">Check the active player and track; media metadata and synchronized lyrics depend on support.</td></tr>
+<tr><td align="center">Software update</td><td align="center">Check Again can look for releases; automatic installation of the full package is not yet verified. Use official release instructions.</td></tr>
+<tr><td align="center">Uninstall or reinstall</td><td align="center">Turn off Launch at Startup and Quit Island. Use Windows Settings &gt; Apps &gt; Installed apps &gt; Dynamic Island &gt; Uninstall. Reinstallation starts with a fresh location and API-key setup.</td></tr>
+</table>
 
 <a id="contributing-and-license"></a>
 <h2 align="center">Contributing and license</h2>
