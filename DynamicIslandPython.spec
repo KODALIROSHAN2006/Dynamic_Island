@@ -24,7 +24,7 @@ datas = [
 
 # Carry the actual build's metadata notices. This is only part of the
 # inventory. Native and statically linked components need separate review.
-for filename in ("LICENSE.md", "CREDITS.md", "LUCIDE-LICENSE.txt", "third_party/PYWINRT-LICENSE.md",
+for filename in ("LICENSE.md", "docs/APACHE-2.0.txt", "docs/LEGACY-MIT-LICENSE.md", "CREDITS.md", "LUCIDE-LICENSE.txt", "third_party/PYWINRT-LICENSE.md",
                  "COPYING-GPL-3.0.txt", "COPYING-LGPL-3.0.txt", "PRIVACY.md",
                  "docs/THIRD-PARTY-INVENTORY.md", "docs/PROVENANCE.md", "docs/REBUILD.md"):
     datas.append((str(ROOT / filename), str(Path("notices") / Path(filename).parent)))
