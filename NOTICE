@@ -2,6 +2,6 @@ Dynamic Island for Windows
 Copyright 2026 Kodali Roshan (original contributions)
 
 Licensing scope:
-Apache License 2.0 (see LICENSE) applies to Kodali Roshan's own original contributions where he holds the rights to grant it, and is the intended license for his new contributions. Previously granted MIT permissions remain valid. Existing MIT-licensed source, other contributors' work, and their copyright notices remain governed by the applicable original terms; see LICENSE.md.
+Apache License 2.0 (see LICENSE.md and docs/APACHE-2.0.txt) applies to Kodali Roshan's own original contributions where he holds the rights to grant it, and is the intended license for his new contributions. Previously granted MIT permissions remain valid. Existing MIT-licensed source, other contributors' work, and their copyright notices remain governed by the applicable original terms; see docs/LEGACY-MIT-LICENSE.md.
 
 This is not an assertion that dependencies, third-party artwork, bundled native components, or other contributors' code have been relicensed. Retain applicable notices and review CREDITS.md and docs/THIRD-PARTY-INVENTORY.md before distributing a binary. Distribution and signing eligibility remain subject to that review.
