@@ -227,7 +227,7 @@ Read the [contribution guide](CONTRIBUTING.md) and [community guidelines](CODE_O
 
 ## License and third-party credits
 
-The maintainer's original contributions are licensed under [Apache License 2.0](LICENSE), as described in [NOTICE](NOTICE). Earlier MIT grants and existing MIT-licensed source remain under [their original terms](LICENSE.md). Third-party components and artwork retain their applicable licenses; review [credits](CREDITS.md) and [third-party requirements](docs/THIRD-PARTY-INVENTORY.md) before redistribution.
+The maintainer's original contributions are licensed under [Apache License 2.0](docs/APACHE-2.0.md) ([plain-text license](LICENSE)), as described in [NOTICE](NOTICE). Earlier MIT grants and existing MIT-licensed source remain under [their original terms](LICENSE.md). Third-party components and artwork retain their applicable licenses; review [credits](CREDITS.md) and [third-party requirements](docs/THIRD-PARTY-INVENTORY.md) before redistribution.
 
 ## Author and support
 
