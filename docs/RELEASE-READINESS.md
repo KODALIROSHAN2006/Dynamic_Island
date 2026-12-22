@@ -1,20 +1,18 @@
-# Release readiness — next Windows build
+# Release readiness - Dynamic Island v1.0
 
-The existing v1.0 release has not been replaced. The following checks concern a private candidate and recovered local source, not the downloadable public EXE.
+## Current public asset
 
-## Verified
+- Dynamic.Island-v1.0.exe, 179,262,683 bytes
+- SHA-256: 85a6ce53aacda6b7bc811d1ae8cda5cd497f9293a2aed007cf7fd1d0e4a0aa14
+- 123 source tests passed; packaged extraction, clean profile and rendering smoke tests passed locally.
+- Microsoft Defender completed the exact executable scan with no matching detections. This is not independent clearance.
+- The matching application-source ZIP and TAR.GZ are source-only snapshots; the automatic archives refer to the original v1.0 tag. No tag was rewritten.
 
-- Recovered the exact original Python source; fixed the startup registration and fullscreen-video behavior in the working copy. The current regression suite passed 114 tests (including simulated startup, media and update cases).
-- A private candidate passed isolated clean-profile and UI rendering checks. New-profile location and API credentials are not inherited from the earlier installation.
-- A private folder-mode Qt build contains 6.12.1 shared libraries separately from its launcher. Publisher wheel hashes and 34 native Qt/PySide/Shiboken files matched. Four Qt/PySide source archives matched published checksums. Replacement of QtCore with an independently obtained, byte-identical official library passed isolated packaged checks.
-- Microsoft Defender reported no detections in the private folder candidate's targeted scan; this is not independent antivirus clearance.
-- The working source now prevents a legacy single-file update from replacing the launcher in a folder installation. Full-package update support still needs implementation and verification.
+## Remaining checks
 
-## Before publishing a replacement
+- Retest real-time startup, restart/resume, browser playback and sensor behavior on a second Windows PC.
+- Verify distribution rights and complete corresponding-source/relink materials. Qt/PySide shared libraries are replaceable; matching publisher wheels and four source archives were verified, but complete dependency and artwork clearance is outstanding. Retain Apache, legacy MIT and third-party terms.
+- Complete full-package update: validate release version and SHA-256, verify a trusted publisher signature, stage complete files, preserve the current installation and its credentials, then verify startup and rollback before activation. No partial EXE replacement.
+- Trusted signing: verify open-source eligibility, rights, automated build provenance and required account approvals before applying to an appropriate signing provider. No approval/certificate has been issued. Do not claim trusted publisher status or disable antivirus.
 
-- Validate restart/sign-in, sleep/resume, real browser fullscreen video and Spotify on Windows hardware; repeat on a clean second PC.
-- Complete corresponding-source and LGPL distribution documentation, native dependency and artwork rights verification, and release asset checksums. Apache-2.0 applies to maintainer-owned contributions as scoped in NOTICE; earlier MIT grants and third-party terms remain intact.
-- Verify full-package installation/update and rollback; build and scan the actual final candidate.
-- Trusted publisher signing is now planned. The next folder-build recipe has a validated Windows product/version metadata resource. SignPath Foundation is a potential free signing route, subject to its eligibility, build-origin verification and approval. No certificate has been issued. Any unsigned download must be labeled accurately. A previous K7 quarantine report remains unresolved. Never disable antivirus or restore a quarantined download to install the app.
-
-No replacement binary is published by this update.
+The current public download remains unsigned and should be treated as a test build. The K7 quarantine report for an earlier build remains unresolved.
