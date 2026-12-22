@@ -13,5 +13,5 @@ winrt-Windows.Devices.Geolocation>=3.2,<4
 winrt-Windows.Devices.Enumeration>=3.2,<4
 winrt-Windows.Networking.Connectivity>=3.2,<4
 winrt-Windows.Foundation>=3.2,<4
-winrt-Windows.Foundation.Collections>=3.2,<4
+winrt-Windows.Foundation.Collections<11,>=4!10.0.28000.3231
 PyInstaller>=6.12,<7
