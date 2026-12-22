@@ -34,16 +34,16 @@ Music, notifications, system controls and productivity tools together in one int
 <h2 align="center"><img src="docs/headers/overview.svg" width="350" alt="Application preview"></h2>
 
 <div align="center">
-<img src="docs/showcase/desktop-comparison.png" width="1100" alt="Illustrative before and after desktop mockups with identical original abstract wallpaper; the second shows the actual Dynamic Island clock pill">
-<p><sub>Illustrative desktop comparison. Actual app UI composited onto an original Windows-inspired backdrop.</sub></p>
+<img src="docs/showcase/desktop-comparison.png" width="1100" alt="Illustrative before and after desktop mockups with identical original abstract wallpaper; the second shows the actual Dynamic Island clock pill with red microphone and green camera indicators">
+<p><sub>Illustrative desktop comparison using the actual app's opt-in privacy indicators in a sample active state.</sub></p>
 </div>
 
 <details>
-<summary><strong>Watch the island expand and collapse</strong></summary>
+<summary><strong>Watch the island's popups in action</strong></summary>
 
 <div align="center">
-<img src="docs/animations/desktop-expand-collapse.gif" width="800" alt="Rendered desktop montage transitioning between the actual compact clock and music player">
-<p><sub>Illustrative composition using actual app previews; transitions are presentation animation, not a native recording.</sub></p>
+<img src="docs/animations/desktop-expand-collapse.gif" width="800" alt="Rendered desktop montage showing original coloured privacy, volume, brightness, charging, headset, timer and music popups">
+<p><sub>Illustrative desktop montage using original v1.0 app renders with synthetic data. The popup colours and black surfaces reflect the actual interface; this is presentation animation, not a native recording.</sub></p>
 </div>
 
 </details>
