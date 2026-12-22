@@ -15,6 +15,6 @@ The existing v1.0 release has not been replaced. The following checks concern a 
 - Validate restart/sign-in, sleep/resume, real browser fullscreen video and Spotify on Windows hardware; repeat on a clean second PC.
 - Complete corresponding-source and LGPL distribution documentation, native dependency and artwork rights verification, and release asset checksums. Apache-2.0 applies to maintainer-owned contributions as scoped in NOTICE; earlier MIT grants and third-party terms remain intact.
 - Verify full-package installation/update and rollback; build and scan the actual final candidate.
-- Trusted publisher signing is deferred; any eventual unsigned download must be labeled accurately. A previous K7 quarantine report remains unresolved. Never disable antivirus or restore a quarantined download to install the app.
+- Trusted publisher signing is now planned. The next folder-build recipe has a validated Windows product/version metadata resource. SignPath Foundation is a potential free signing route, subject to its eligibility, build-origin verification and approval. No certificate has been issued. Any unsigned download must be labeled accurately. A previous K7 quarantine report remains unresolved. Never disable antivirus or restore a quarantined download to install the app.
 
 No replacement binary is published by this update.
