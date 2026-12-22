@@ -1,32 +1,44 @@
-# Security policy
+# Security Policy
 
-## Report privately
+Thank you for helping keep Dynamic Island for Windows safe. Please report suspected vulnerabilities privately and include only the information needed to reproduce the issue.
 
-Use GitHub’s **Security → Report a vulnerability** if available. Otherwise, use a private contact method listed by the [maintainer](https://github.com/KODALIROSHAN2006). If you need to ask for a contact method in an issue, leave out the vulnerability details. Please don’t post them in issues, discussions, or pull requests.
+## 1. Release status
 
-A useful report includes:
+| Version | Status |
+| --- | --- |
+| [v1.0](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0) | Public, unsigned Windows test build |
+| Next Windows build | Private verification in progress; trusted signing not yet approved |
 
-- **Affected build:** release version or commit, and the EXE checksum if available.
-- **Environment:** Windows version and the relevant app feature or device.
-- **Observed behavior and impact:** what happened, what data or capability could be affected, and whether it happens consistently.
-- **Safe evidence:** sanitized logs or screenshots made with sample data. Never attach your Windows profile, clipboard history, API keys, session tokens, or unrelated files.
+See the [release-readiness checklist](docs/RELEASE-READINESS.md). No release is guaranteed to be accepted by every antivirus product.
 
-If you think an API key was exposed, revoke it at the provider and create a replacement. Don’t wait for a response before protecting your account.
+## 2. Report a vulnerability
 
-## Verify your download
+1. Use **Security → Report a vulnerability** on GitHub if available.
+2. Otherwise use a private contact method listed on the [maintainer's profile](https://github.com/KODALIROSHAN2006). If requesting a contact method in an issue, omit all vulnerability details.
+3. Include the affected version or commit, Windows version, relevant feature, reproducible behavior, and potential impact.
+4. Include sanitized evidence only. Never share API keys, access tokens, personal clipboard entries, Windows profiles, or unrelated files.
 
-The [public v1.0 release](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0) is an **unsigned Windows test build**. Download it only from this repository. The current Windows asset is `Dynamic_Island_v1.0.exe`; no GitHub sign-in is required. From the download folder in PowerShell, run:
+If an API key may have been exposed, revoke it at the provider and create a replacement immediately.
+
+## 3. Verify your download
+
+Download only from this project's [official releases](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases). For the existing public v1.0 asset, run this from your download folder:
 
 ```powershell
 Get-FileHash -LiteralPath '.\Dynamic_Island_v1.0.exe' -Algorithm SHA256
 ```
 
-Use the actual filename if your browser saved it differently. Compare the result with the SHA-256 listed in the [Windows verification notes](docs/WINDOWS-QA.md). **If it doesn't match, don't run the file.** A matching checksum confirms the bytes match this release; it is not an independent security audit.
+Compare the result with the SHA-256 in the [Windows verification notes](docs/WINDOWS-QA.md). A mismatch means you should not run the file. A matching checksum confirms byte integrity, not independent security approval.
 
-## Antivirus alerts
+## 4. Respond to antivirus alerts
 
-If your security software flags or quarantines a download, leave the file quarantined and follow the vendor’s guidance. Do not disable antivirus, add exclusions, or restore the file just to run it. A suspected false positive should be reviewed by the antivirus vendor using its official sample submission process. Report the detection name, download source, and checksum privately to the maintainer; omit unrelated personal information.
+- Leave a flagged or quarantined file under your security software's control.
+- Do not disable protection, add exclusions, or restore a quarantined file to run it.
+- Report the detection name, download source, and checksum privately.
+- Use the antivirus vendor's official review procedure for suspected false positives.
 
-## Scope and expectations
+## 5. Privacy and scope
 
-Please report suspected data exposure, unsafe secret handling, unexpected access to local data, and update or download integrity problems privately. For ordinary bugs, see [Contributing](CONTRIBUTING.md). The test release has no promised maintenance window or response deadline. See [Privacy](PRIVACY.md) for how the app stores data and uses external services.
+Report unexpected access to local data, exposure of secrets, or download/update integrity issues privately. See [Privacy](PRIVACY.md) for local storage and network integrations. For ordinary feature requests or bugs, use [Contributing](CONTRIBUTING.md).
+
+This test release does not promise a maintenance window or fixed response deadline.
