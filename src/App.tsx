@@ -245,6 +245,10 @@ export default function App() {
   const [timerRemaining, setTimerRemaining] = useState(0);
   const [timerTotal, setTimerTotal] = useState(0);
   const [timerRunning, setTimerRunning] = useState(false);
+  // Bumped on every new countdown so a restart while running gets a new deadline.
+  const [timerRun, setTimerRun] = useState(0);
+  const timerRemainingRef = useRef(0);
+  timerRemainingRef.current = timerRemaining;
   const [timerMode, setTimerMode] = useState<'timer' | 'pomodoro'>('timer');
   const [pomodoroPhase, setPomodoroPhase] = useState<PomodoroPhase>('focus');
   const [pomodoroCount, setPomodoroCount] = useState(() =>
@@ -352,74 +356,71 @@ export default function App() {
   useEffect(() => writeStorage('wdi.clipboard.v1', clipboardEntries.filter((entry) => entry.pinned)), [clipboardEntries]);
   useEffect(() => writeStorage('wdi.notifications.v1', notifications), [notifications]);
 
-  // Timer tick & Pomodoro completion handler
+  // Timer tick & Pomodoro completion handler.
+  // Counts down against a wall-clock deadline so throttled tabs do not drift.
   useEffect(() => {
-    if (!timerRunning || timerRemaining <= 0) return;
+    if (!timerRunning) return;
+    const deadline = Date.now() + timerRemainingRef.current * 1000;
     const id = window.setInterval(() => {
-      setTimerRemaining((prev) => {
-        if (prev <= 1) {
-          setTimerRunning(false);
-          if (timerMode === 'pomodoro' && pomodoroPhase === 'focus') {
-            setPomodoroCount((c) => c + 1);
-          }
-          playSoftChime();
-          setNotifications((n) => [
-            {
-              id: `notif-${Date.now()}`,
-              app: 'Timer & Pomodoro',
-              title:
-                timerMode === 'timer'
-                  ? 'Timer finished'
-                  : pomodoroPhase === 'focus'
-                    ? 'Focus session complete'
-                    : 'Break timer finished',
-              detail: 'Ready for your next block.',
-              priority: 'high',
-              read: false,
-              createdAt: Date.now(),
-            },
-            ...n,
-          ]);
-          setView('Finished');
-          return 0;
-        }
-        return prev - 1;
-      });
-    }, 1000);
+      const left = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
+      timerRemainingRef.current = left;
+      setTimerRemaining(left);
+      if (left > 0) return;
+      window.clearInterval(id);
+      setTimerRunning(false);
+      if (timerMode === 'pomodoro' && pomodoroPhase === 'focus') {
+        setPomodoroCount((c) => c + 1);
+      }
+      playSoftChime();
+      setNotifications((n) => [
+        {
+          id: `notif-${Date.now()}`,
+          app: 'Timer & Pomodoro',
+          title:
+            timerMode === 'timer'
+              ? 'Timer finished'
+              : pomodoroPhase === 'focus'
+                ? 'Focus session complete'
+                : 'Break timer finished',
+          detail: 'Ready for your next block.',
+          priority: 'high',
+          read: false,
+          createdAt: Date.now(),
+        },
+        ...n,
+      ]);
+      setView('Finished');
+    }, 250);
     return () => window.clearInterval(id);
-  }, [timerRunning, timerRemaining, timerMode, pomodoroPhase]);
+  }, [timerRunning, timerRun, timerMode, pomodoroPhase]);
 
   // Check due reminders
+  const remindersRef = useRef(reminders);
+  remindersRef.current = reminders;
+
   useEffect(() => {
     const id = window.setInterval(() => {
       const nowMs = Date.now();
-      let triggered: ReminderItem | null = null;
-      setReminders((prev) =>
-        prev.map((r) => {
-          if (!r.fired && Date.parse(r.remindAt) <= nowMs) {
-            triggered = r;
-            return {...r, fired: true};
-          }
-          return r;
-        }),
+      const due = remindersRef.current.filter(
+        (r) => !r.fired && Date.parse(r.remindAt) <= nowMs,
       );
-      if (triggered) {
-        const hit = triggered as ReminderItem;
-        playSoftChime();
-        setNotifications((n) => [
-          {
-            id: `notif-${Date.now()}`,
-            app: 'Study Reminders',
-            title: hit.title,
-            detail: 'Scheduled reminder is due now.',
-            priority: 'high',
-            read: false,
-            createdAt: Date.now(),
-          },
-          ...n,
-        ]);
-        pushNotice('Toast', 'Reminder Due', hit.title, 3400);
-      }
+      if (due.length === 0) return;
+      const dueIds = new Set(due.map((r) => r.id));
+      setReminders((prev) => prev.map((r) => (dueIds.has(r.id) ? {...r, fired: true} : r)));
+      playSoftChime();
+      setNotifications((n) => [
+        ...due.map((hit) => ({
+          id: `notif-${nowMs}-${hit.id}`,
+          app: 'Study Reminders',
+          title: hit.title,
+          detail: 'Scheduled reminder is due now.',
+          priority: 'high' as const,
+          read: false,
+          createdAt: nowMs,
+        })),
+        ...n,
+      ]);
+      pushNotice('Toast', 'Reminder Due', due.map((r) => r.title).join(', '), 3400);
     }, 15_000);
     return () => window.clearInterval(id);
   }, [pushNotice]);
@@ -666,13 +667,13 @@ export default function App() {
             if (!jsonText || jsonText === '[DONE]') continue;
             const payload = JSON.parse(jsonText) as {
               type: string;
-              text?: string;
+              delta?: string;
               answer?: string;
               sources?: AiCitation[];
               error?: string;
             };
             if (payload.type === 'delta') {
-              streamedText = payload.text ?? streamedText;
+              streamedText += payload.delta ?? '';
               setAiStreamingText(streamedText);
             } else if (payload.type === 'done') {
               finalText = payload.answer ?? streamedText;
@@ -771,6 +772,8 @@ export default function App() {
     const secs = Math.max(60, Math.round(mins * 60));
     setTimerTotal(secs);
     setTimerRemaining(secs);
+    timerRemainingRef.current = secs;
+    setTimerRun((run) => run + 1);
     setTimerRunning(true);
     setView('Timer');
   }, []);
@@ -783,6 +786,8 @@ export default function App() {
       const secs = Math.max(60, Math.round(mins * 60));
       setTimerTotal(secs);
       setTimerRemaining(secs);
+      timerRemainingRef.current = secs;
+      setTimerRun((run) => run + 1);
       setTimerRunning(true);
       setView('Timer');
     },
