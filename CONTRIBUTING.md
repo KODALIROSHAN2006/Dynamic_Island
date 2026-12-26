@@ -41,6 +41,12 @@ For UI changes, use sample data and check the affected layouts at 100%, 125%, 15
 - **Check the actual Windows UI.** For UI changes, include a screenshot with sample data. For hardware-dependent changes, identify which audio device, player, or display you tested.
 - **Keep the diff focused.** Update relevant docs; avoid unrelated formatting, dependency, or packaging changes. Don't commit API keys, profile files, clipboard contents, or locally built EXEs.
 
+### Browser companion timer check
+
+- [ ] Start a one-minute timer and a separate stopwatch together.
+- [ ] Pause JavaScript in browser DevTools for 20 seconds. Resume and verify the countdown catches up within one tick (about 40 seconds left).
+- [ ] At one minute on the stopwatch, verify the timer stops and exactly one new **Timer finished** notification appears.
+
 ## 4. Commit and merge workflow
 
 - Keep `main` as the only permanent branch. Use a short-lived topic branch for a focused pull request; delete it after resolution, retaining unmerged work until reviewed.
