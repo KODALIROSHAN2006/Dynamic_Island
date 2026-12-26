@@ -10,7 +10,7 @@
 
 Music, notifications, system controls and productivity tools together in one interactive space on your Windows desktop.
 
-<a href="https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/download/v1.0/Dynamic.Island-v1.0.exe"><img src="docs/buttons/download.svg" width="270" alt="Download for Windows"></a>
+<a href="https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/download/v1.0/Dynamic.Island.for.Windows.exe"><img src="docs/buttons/download.svg" width="270" alt="Download for Windows"></a>
 
 **Windows 11 x64 · Unsigned v1.0 test build**
 
@@ -62,9 +62,9 @@ Music, notifications, system controls and productivity tools together in one int
 
 <div align="center">
 
-**[Download Dynamic.Island-v1.0.exe](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/download/v1.0/Dynamic.Island-v1.0.exe)** · [Release notes](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0)
+**[Download Dynamic.Island.for.Windows.exe](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/download/v1.0/Dynamic.Island.for.Windows.exe)** · [Release notes](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0)
 
-Windows 11 x64 · 179,262,683 bytes (179.3 MB) · unsigned test build
+Windows 11 x64 · 160,517,781 bytes (160.5 MB / 153.08 MiB) · unsigned test build
 
 The executable includes the required application files; no separate Python installation or manual extraction is needed.
 
@@ -73,15 +73,17 @@ The executable includes the required application files; no separate Python insta
 > [!IMPORTANT]
 > This release is unsigned. Windows or antivirus software may warn about or block it. Do not disable security protections or restore a quarantined file; report the exact warning through the [security policy](SECURITY.md) or [issue tracker](https://github.com/KODALIROSHAN2006/Dynamic_Island/issues).
 
+
+
 <div align="center">
-<img src="docs/guides/install-steps.svg" width="900" alt="Download, install, launch, and personalize: four steps to getting started">
+<img src="docs/guides/install-steps.svg" width="900" alt="Download, keep the EXE, launch, and personalize">
 </div>
 
-### Install
+### Download and run
 
-1. Open the [v1.0 release](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0) and download **Dynamic.Island-v1.0.exe** from Assets, not the source archive.
+1. Open the [v1.0 release](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0) and download **Dynamic.Island.for.Windows.exe** from Assets, not a source archive.
 2. Quit any older running instance of Dynamic Island.
-3. Double-click the downloaded application and confirm installation for your Windows user when prompted.
+3. Keep the downloaded portable EXE in a permanent folder and double-click it. No installation wizard or Python is required.
 4. Look for the compact island at the top of your screen. Right-click to open its menu.
 
 ### First-time configuration
@@ -94,8 +96,8 @@ The executable includes the required application files; no separate Python insta
 ### Updates and removal
 
 - **Update:** In Settings, open Software Update and choose Check Again. Automatic full-package installation is not yet verified; use the [official release instructions](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0) when a new version is available.
-- **Uninstall:** Turn off Launch at Startup and select Quit Island. Go to Windows Settings > Apps > Installed apps > Dynamic Island > Uninstall.
-- **Reinstall:** The uninstaller removes that installation's saved API keys and location; other profile data is retained. A new installation begins with its own setup.
+- **Uninstall:** Turn off Launch at Startup and select Quit Island. Remove the portable EXE. Saved preferences and credentials are not automatically deleted.
+- **Reinstall:** Quit Island and disable Launch at Startup before removing the portable executable. Deleting the executable does not remove saved app settings or Windows Credential Manager entries.
 
 <a id="feature-showcase"></a>
 <h2 align="center"><img src="docs/headers/gallery.svg" width="350" alt="Feature showcase"></h2>
@@ -311,7 +313,7 @@ AI is optional. Select Gemini, Groq or OpenRouter in **Settings > AI Provider** 
 
 - **Microphone and camera:** When enabled, the red and green dots appear on the compact time pill in response to Windows-reported activity. The indicators do not capture microphone or camera content; detection depends on Windows and hardware.
 - **Clipboard History:** Opt-in capture of copied content, with individual deletion and Clear all. Sensitive-content filtering is best effort and is not a guarantee; avoid copying secrets when history is enabled.
-- **User data:** The current installer starts with a separate user profile and does not distribute the maintainer's location or API keys. Each user configures their own location and AI keys; the release stores keys in Windows Credential Manager.
+- **User data:** The current portable executable starts with a separate release user profile and does not distribute the maintainer's location or API keys. Each user configures their own location and AI keys; the release stores keys in Windows Credential Manager.
 - **Online services:** Open-Meteo receives weather search and forecast information, online lyrics may send track metadata to the lyrics service, AI requests go to the selected provider, and update checks contact GitHub.
 - **Release status:** The v1.0 executable is unsigned. Local tests and a clean Defender scan do not establish independent antivirus approval. Do not bypass security warnings.
 
@@ -333,7 +335,7 @@ Read [Privacy](PRIVACY.md), [Security](SECURITY.md), [Credits](CREDITS.md) and t
 
 **Stack:** Python 3.13, PySide6 / Qt, Windows Runtime and Core Audio adapters, PyInstaller. Dependencies are listed in [requirements.txt](requirements.txt) and the [Windows constraints](constraints-win64.txt).
 
-**Source availability:** The [current application-source ZIP](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/download/v1.0/Dynamic-Island-v1.0-application-source.zip) and [TAR.GZ](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/download/v1.0/Dynamic-Island-v1.0-application-source.tar.gz) contain the application code, launcher source, build recipes, tests and notices associated with the current v1.0 executable. They are source-only snapshots: unresolved artwork, speech binaries and native dependencies are excluded. GitHub's automatic source archives refer to the original v1.0 tag, and the repository's current development checkout is not an exact source-to-binary reproduction of the latest uploaded EXE. A complete reproducible build and corresponding-source/relink package are not yet available.
+**Source availability:** The [current application-source ZIP](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/download/v1.0/Dynamic-Island-v1.0-application-source-20261226.zip) and [TAR.GZ](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/download/v1.0/Dynamic-Island-v1.0-application-source-20261226.tar.gz) contain the application code, launcher source, build recipes, tests and notices associated with the current v1.0 executable. They are source-only snapshots: unresolved artwork, speech binaries and native dependencies are excluded. GitHub's automatic source archives refer to the original v1.0 tag, and the repository's current development checkout is not an exact source-to-binary reproduction of the latest portable EXE. A complete reproducible build and corresponding-source/relink package are not yet available. The maintainer uploaded the unsigned VM-tested candidate while redistribution review remains pending; it is not a cleared distribution build.
 
 <details>
 <summary><strong>Development setup and Windows checks (repository baseline)</strong></summary>
@@ -357,7 +359,7 @@ $env:QT_QPA_PLATFORM = 'offscreen'
 Get-FileHash dist/DynamicIsland.exe -Algorithm SHA256
 ```
 
-The baseline workflow completed successfully in [run #36](https://github.com/KODALIROSHAN2006/Dynamic_Island/actions/runs/51114579224). These are development instructions for the repository baseline, not instructions for recreating or distributing the exact newer v1.0 installer.
+The baseline workflow completed successfully in [run #36](https://github.com/KODALIROSHAN2006/Dynamic_Island/actions/runs/51114579224). These are development instructions for the repository baseline, not instructions for recreating or distributing the exact newer v1.0 portable executable.
 
 | Path | Purpose |
 | --- | --- |
@@ -374,15 +376,15 @@ Read [Contributing](CONTRIBUTING.md), [Rebuild guide](docs/REBUILD.md), [Third-p
 
 ### Published release verification
 
-- **Asset:** `Dynamic.Island-v1.0.exe` (179,262,683 bytes)
-- **SHA-256:** `85a6ce53aacda6b7bc811d1ae8cda5cd497f9293a2aed007cf7fd1d0e4a0aa14`
-- **Local verification:** 123 source tests passed, including timer fractions, pause/resume, privacy settings and compact indicator rendering. Packaged extraction, clean-profile and renderer smoke checks passed; the exact executable received a Microsoft Defender scan with no matching detections.
+- **Asset:** `Dynamic.Island.for.Windows.exe` (160,517,781 bytes)
+- **SHA-256:** `302ea28192f555b3373e19286be9641939a82c324ce4f9c141feb6cb664f1b3b`
+- **Local verification:** 143 source tests passed. A private Windows 11 VM launched the exact executable with Defender enabled and no matching detections; Software Update, Pearl & Emerald taskbar icon, timer, clipboard and Study Hub To Do checks passed.
 - **Not yet verified:** Second-PC compatibility, trusted signing, complete-package automatic installation and redistribution/corresponding-source obligations.
 
 To compare the downloaded file with the published checksum, run this from its download folder:
 
 ```powershell
-Get-FileHash .\Dynamic.Island-v1.0.exe -Algorithm SHA256
+Get-FileHash .\Dynamic.Island.for.Windows.exe -Algorithm SHA256
 ```
 
 The expected SHA-256 above matches the [published asset metadata](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0). A matching hash verifies file identity, not safety or signing status.
@@ -452,7 +454,7 @@ Follow the [installation and removal instructions](#download-and-installation). 
 The [release-readiness record](docs/RELEASE-READINESS.md) tracks the outstanding work. The following items describe current capabilities and remaining checks, not release-date promises.
 
 - [x] Media, system and productivity tools
-- [x] Per-installation profile isolation and revised extraction handling
+- [x] Release-profile isolation and revised extraction handling
 - [x] Optional compact privacy indicators and duration-proportional hourglass timer
 - [ ] Wider real-device testing (startup, browser playback, sensors and resume)
 - [ ] Trusted publisher signing and exact automated release-build traceability

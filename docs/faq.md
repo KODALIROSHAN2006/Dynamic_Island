@@ -10,14 +10,14 @@ Windows 11 x64 is the documented test platform; broader hardware and second-PC c
 <details>
 <summary><strong>The application will not open, or extraction fails.</strong></summary>
 
-Quit an older instance. Verify you have the current official v1.0 EXE and its [checksum](installation.md#verify-the-download). Report the exact message, Windows version and whether it is a first install or reinstall. Do not delete profile data or bypass security protections.
+Quit an older instance. Verify you have the current official v1.0 EXE and its [checksum](installation.md#verify-the-download). Report the exact message, Windows version and whether it is a first launch or relaunch. Do not delete profile data or bypass security protections.
 
 </details>
 
 <details>
-<summary><strong>Can I install without Python?</strong></summary>
+<summary><strong>Can I run without Python?</strong></summary>
 
-Yes. The bundled single download installs its required files locally. Python 3.13 is only for desktop source development.
+Yes. The portable executable extracts its required files automatically at launch. Python 3.13 is only for desktop source development.
 
 </details>
 
