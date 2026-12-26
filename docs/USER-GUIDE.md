@@ -6,7 +6,7 @@
 
 ## 1. Start the Island
 
-1. On Windows 11 x64, download **Dynamic_Island_v1.0.exe** from the v1.0 release's **Assets**. GitHub's **Source code** archives are not the runnable app.
+1. On Windows 11 x64, download **Dynamic-Island-v1.0.exe** from the v1.0 release's **Assets**. GitHub's **Source code** archives are not the runnable app.
 2. Open the EXE directly; no extraction is needed.
 3. Look for the pill at the top of your display. Right-click it to open the app menu.
 4. For automatic startup, open **Settings → Launch at startup**. Otherwise, run the EXE whenever you want the Island.

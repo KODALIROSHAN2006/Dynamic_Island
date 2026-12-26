@@ -2,10 +2,10 @@
 
 ## Current public asset
 
-- Dynamic.Island.v1.0.exe, 160,519,164 bytes
-- SHA-256: d60a541cc79ca0c381118e4a0adcc461a8d64abc32ea483ce5bab09878d3b33a
-- 146 source tests passed; the exact packaged EXE passed synthetic speech, startup and clean-profile checks. The maintainer confirmed live microphone capture in the local Python app. The preceding build was tested in the Windows 11 VM; the new EXE has not been retested there.
-- Microsoft Defender completed the exact executable scan with no matching detections. This is not independent clearance.
+- Dynamic-Island-v1.0.exe, 160,519,711 bytes
+- SHA-256: a565af9667d9c1703ca07726df4bddb36a3dcf23bb998c707f2b98d52e6f671e
+- 147 source tests passed; the exact packaged EXE passed startup and fresh-profile checks. Packaged fullscreen, speech-worker and UI modules match tested source. The restarted local Python app was observed hiding during an actual embedded YouTube fullscreen video. Live packaged fullscreen, physical microphone, VM and Defender retests were not performed on this EXE.
+- Microsoft Defender completed a scan of the preceding executable with no matching detections; the latest EXE has not been scanned. This is not independent clearance.
 - The matching application-source ZIP and TAR.GZ are source-only snapshots; the automatic archives refer to the original v1.0 tag. No tag was rewritten.
 
 ## Remaining checks

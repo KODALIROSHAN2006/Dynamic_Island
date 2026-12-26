@@ -1,5 +1,16 @@
 # Windows verification
 
+## Current v1.0 asset (27 December 2026 IST)
+
+- [Download Dynamic-Island-v1.0.exe](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/download/v1.0/Dynamic-Island-v1.0.exe) — 160,519,711 bytes.
+- SHA-256: `a565af9667d9c1703ca07726df4bddb36a3dcf23bb998c707f2b98d52e6f671e`.
+- 147 source tests passed; the exact packaged EXE passed startup and fresh-profile checks. Packaged fullscreen, speech-worker and UI modules match tested source. The restarted local Python app was observed hiding during an actual embedded YouTube fullscreen video. Live packaged fullscreen, physical microphone, VM and Defender retests were not performed on this EXE.
+- Matching application-source ZIP and TAR.GZ are attached to the release. They are source-only, not a complete rebuild/relink package. The v1.0 tag is unchanged and main is a separate development checkout.
+
+## Historical verification record
+
+The following describes older assets only, not the current download.
+
 **Hold the v1.0 replacement.** The supplied candidate, the public download and a local development build are distinct. Keep the existing tag at `96e8c0c4ea958e8d1654494628e571238e65e62f`.
 
 | File | Bytes | SHA-256 |
