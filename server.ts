@@ -581,14 +581,14 @@ async function createApp() {
             event.delta.text
           ) {
             assembled += event.delta.text;
-            writeEvent({type: 'delta', delta: event.delta.text, text: assembled});
+            writeEvent({type: 'delta', delta: event.delta.text});
           } else if (event.event_type === 'interaction.completed') {
             citations = extractCitationsFromSteps(event.interaction?.steps);
             if (!assembled.trim()) {
               const fallback = extractTextFromSteps(event.interaction?.steps).trim();
               if (fallback) {
                 assembled = fallback;
-                writeEvent({type: 'delta', delta: fallback, text: assembled});
+                writeEvent({type: 'delta', delta: fallback});
               }
             }
           } else if (event.event_type === 'error') {
@@ -796,7 +796,7 @@ async function createApp() {
       return;
     }
 
-    const cacheKey = `lyrics:${artist.toLowerCase()}::${title.toLowerCase()}`;
+    const cacheKey = `lyrics:${artist.toLowerCase()}::${title.toLowerCase()}::${Math.round(duration) || 0}`;
     const cached = getCached<{syncedLyrics: string}>(lyricsCache, cacheKey);
     if (cached) {
       res.json(cached);
