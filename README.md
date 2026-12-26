@@ -489,12 +489,7 @@ When reporting a problem, include the app version, Windows version, steps to rep
 
 <h2 align="center">Contributors</h2>
 
-<p align="center">
-  <a href="https://github.com/KODALIROSHAN2006"><img src="https://avatars.githubusercontent.com/u/283757636?v=4&amp;s=96" width="48" height="48" alt="Kodali Roshan"></a>
-  <a href="https://github.com/claude"><img src="https://avatars.githubusercontent.com/u/81847?v=4&amp;s=96" width="48" height="48" alt="Claude"></a>
-  <a href="https://github.com/codex"><img src="https://avatars.githubusercontent.com/u/267193182?v=4&amp;s=96" width="48" height="48" alt="Codex"></a>
-  <a href="https://github.com/apps/dependabot"><img src="https://avatars.githubusercontent.com/in/29110?v=4&amp;s=96" width="48" height="48" alt="Dependabot"></a>
-</p>
+<p align="center"><a href="https://github.com/KODALIROSHAN2006"><img src="https://avatars.githubusercontent.com/u/283757636?v=4&amp;s=96" width="48" height="48" alt="Kodali Roshan"></a>&nbsp; <a href="https://github.com/codex"><img src="https://avatars.githubusercontent.com/u/267193182?v=4&amp;s=96" width="48" height="48" alt="Codex"></a>&nbsp; <a href="https://github.com/claude"><img src="https://avatars.githubusercontent.com/u/81847?v=4&amp;s=96" width="48" height="48" alt="Claude"></a>&nbsp; <a href="https://github.com/apps/dependabot"><img src="https://avatars.githubusercontent.com/in/29110?v=4&amp;s=96" width="48" height="48" alt="Dependabot"></a></p>
 
 <a id="license-and-credits"></a>
 <h2 align="center">License and credits</h2>
