@@ -10,7 +10,7 @@
 
 Music, notifications, system controls and productivity tools together in one interactive space on your Windows desktop.
 
-<a href="https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/download/v1.0/Dynamic.Island.for.Windows.exe"><img src="docs/buttons/download.svg" width="270" alt="Download for Windows"></a>
+<a href="https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/download/v1.0/Dynamic.Island.v1.0.exe"><img src="docs/buttons/download.svg" width="270" alt="Download for Windows"></a>
 
 **Windows 11 x64 · Unsigned v1.0 test build**
 
@@ -62,9 +62,9 @@ Music, notifications, system controls and productivity tools together in one int
 
 <div align="center">
 
-**[Download Dynamic.Island.for.Windows.exe](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/download/v1.0/Dynamic.Island.for.Windows.exe)** · [Release notes](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0)
+**[Download Dynamic.Island.v1.0.exe](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/download/v1.0/Dynamic.Island.v1.0.exe)** · [Release notes](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0)
 
-Windows 11 x64 · 160,517,781 bytes (160.5 MB / 153.08 MiB) · unsigned test build
+Windows 11 x64 · 160,519,164 bytes (160.5 MB / 153.08 MiB) · unsigned test build
 
 The executable includes the required application files; no separate Python installation or manual extraction is needed.
 
@@ -81,7 +81,7 @@ The executable includes the required application files; no separate Python insta
 
 ### Download and run
 
-1. Open the [v1.0 release](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0) and download **Dynamic.Island.for.Windows.exe** from Assets, not a source archive.
+1. Open the [v1.0 release](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0) and download **Dynamic.Island.v1.0.exe** from Assets, not a source archive.
 2. Quit any older running instance of Dynamic Island.
 3. Keep the downloaded portable EXE in a permanent folder and double-click it. No installation wizard or Python is required.
 4. Look for the compact island at the top of your screen. Right-click to open its menu.
@@ -335,7 +335,7 @@ Read [Privacy](PRIVACY.md), [Security](SECURITY.md), [Credits](CREDITS.md) and t
 
 **Stack:** Python 3.13, PySide6 / Qt, Windows Runtime and Core Audio adapters, PyInstaller. Dependencies are listed in [requirements.txt](requirements.txt) and the [Windows constraints](constraints-win64.txt).
 
-**Source availability:** The [current application-source ZIP](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/download/v1.0/Dynamic-Island-v1.0-application-source-20261226.zip) and [TAR.GZ](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/download/v1.0/Dynamic-Island-v1.0-application-source-20261226.tar.gz) contain the application code, launcher source, build recipes, tests and notices associated with the current v1.0 executable. They are source-only snapshots: unresolved artwork, speech binaries and native dependencies are excluded. GitHub's automatic source archives refer to the original v1.0 tag, and the repository's current development checkout is not an exact source-to-binary reproduction of the latest portable EXE. A complete reproducible build and corresponding-source/relink package are not yet available. The maintainer uploaded the unsigned VM-tested candidate while redistribution review remains pending; it is not a cleared distribution build.
+**Source availability:** The [current application-source ZIP](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/download/v1.0/Dynamic-Island-v1.0-source.zip) and [TAR.GZ](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/download/v1.0/Dynamic-Island-v1.0-source.tar.gz) contain the application code, launcher source, build recipes, tests and notices associated with the current v1.0 executable. They are source-only snapshots: unresolved artwork, speech binaries and native dependencies are excluded. GitHub's automatic source archives refer to the original v1.0 tag, and the repository's current development checkout is not an exact source-to-binary reproduction of the latest portable EXE. A complete reproducible build and corresponding-source/relink package are not yet available. The maintainer uploaded the unsigned microphone-fixed candidate while redistribution review remains pending; it is not a cleared distribution build.
 
 <details>
 <summary><strong>Development setup and Windows checks (repository baseline)</strong></summary>
@@ -376,15 +376,15 @@ Read [Contributing](CONTRIBUTING.md), [Rebuild guide](docs/REBUILD.md), [Third-p
 
 ### Published release verification
 
-- **Asset:** `Dynamic.Island.for.Windows.exe` (160,517,781 bytes)
-- **SHA-256:** `302ea28192f555b3373e19286be9641939a82c324ce4f9c141feb6cb664f1b3b`
-- **Local verification:** 143 source tests passed. A private Windows 11 VM launched the exact executable with Defender enabled and no matching detections; Software Update, Pearl & Emerald taskbar icon, timer, clipboard and Study Hub To Do checks passed.
+- **Asset:** `Dynamic.Island.v1.0.exe` (160,519,164 bytes)
+- **SHA-256:** `d60a541cc79ca0c381118e4a0adcc461a8d64abc32ea483ce5bab09878d3b33a`
+- **Local verification:** 146 source tests passed; the exact packaged EXE passed synthetic speech, startup and clean-profile checks. The maintainer confirmed live microphone capture in the local Python app; the preceding build was VM-tested, not this new EXE.
 - **Not yet verified:** Second-PC compatibility, trusted signing, complete-package automatic installation and redistribution/corresponding-source obligations.
 
 To compare the downloaded file with the published checksum, run this from its download folder:
 
 ```powershell
-Get-FileHash .\Dynamic.Island.for.Windows.exe -Algorithm SHA256
+Get-FileHash .\Dynamic.Island.v1.0.exe -Algorithm SHA256
 ```
 
 The expected SHA-256 above matches the [published asset metadata](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0). A matching hash verifies file identity, not safety or signing status.

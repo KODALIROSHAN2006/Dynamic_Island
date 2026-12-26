@@ -1,12 +1,12 @@
 <h1 align="center">Run Dynamic Island v1.0</h1>
 <p align="center"><img src="branding/release-v1.0.png" width="900" alt="Version 1.0 unsigned Windows 11 test build"></p>
-<p align="center"><a href="https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/download/v1.0/Dynamic.Island.for.Windows.exe"><img src="buttons/download.svg" width="270" alt="Download Dynamic Island"></a></p>
+<p align="center"><a href="https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/download/v1.0/Dynamic.Island.v1.0.exe"><img src="buttons/download.svg" width="270" alt="Download Dynamic Island"></a></p>
 
 **Documented test platform:** Windows 11 x64. The executable is an unsigned test build; Python is not required separately.
 
 ## Download and run
 
-1. Download `Dynamic.Island.for.Windows.exe` from the [official v1.0 release](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0).
+1. Download `Dynamic.Island.v1.0.exe` from the [official v1.0 release](https://github.com/KODALIROSHAN2006/Dynamic_Island/releases/tag/v1.0).
 2. Quit any older running instance.
 3. Keep the portable EXE in a permanent folder and double-click it; it extracts required files automatically. No installer wizard or Python installation is needed.
 4. Right-click the compact black island at the top of the desktop to open its menu.
@@ -22,16 +22,16 @@
 
 | Asset | Value |
 | --- | --- |
-| Filename | `Dynamic.Island.for.Windows.exe` |
+| Filename | `Dynamic.Island.v1.0.exe` |
 | Version | v1.0 |
-| Size | 160,517,781 bytes |
-| SHA-256 | `302ea28192f555b3373e19286be9641939a82c324ce4f9c141feb6cb664f1b3b` |
+| Size | 160,519,164 bytes |
+| SHA-256 | `d60a541cc79ca0c381118e4a0adcc461a8d64abc32ea483ce5bab09878d3b33a` |
 | Signing | Unsigned test build |
 
 In PowerShell, from the download folder:
 
 ```powershell
-Get-FileHash -LiteralPath '.\Dynamic.Island.for.Windows.exe' -Algorithm SHA256
+Get-FileHash -LiteralPath '.\Dynamic.Island.v1.0.exe' -Algorithm SHA256
 ```
 
 A matching hash establishes file identity, not independent safety approval. If Windows or antivirus blocks the download, do not bypass protection. Follow [Security](../SECURITY.md).

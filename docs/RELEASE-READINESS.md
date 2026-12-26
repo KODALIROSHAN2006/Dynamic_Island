@@ -2,9 +2,9 @@
 
 ## Current public asset
 
-- Dynamic.Island.for.Windows.exe, 160,517,781 bytes
-- SHA-256: 302ea28192f555b3373e19286be9641939a82c324ce4f9c141feb6cb664f1b3b
-- 143 source tests passed; the exact portable executable launched in a clean Windows 11 VM. Software Update, approved taskbar icon, clipboard, timer and Study Hub To Do checks passed.
+- Dynamic.Island.v1.0.exe, 160,519,164 bytes
+- SHA-256: d60a541cc79ca0c381118e4a0adcc461a8d64abc32ea483ce5bab09878d3b33a
+- 146 source tests passed; the exact packaged EXE passed synthetic speech, startup and clean-profile checks. The maintainer confirmed live microphone capture in the local Python app. The preceding build was tested in the Windows 11 VM; the new EXE has not been retested there.
 - Microsoft Defender completed the exact executable scan with no matching detections. This is not independent clearance.
 - The matching application-source ZIP and TAR.GZ are source-only snapshots; the automatic archives refer to the original v1.0 tag. No tag was rewritten.
 
