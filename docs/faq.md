@@ -29,6 +29,15 @@ Weather requires your city and an internet connection. Lyrics require supported 
 </details>
 
 <details>
+<summary><strong>Why does the AI Assistant stay on Thinking for a long time?</strong></summary>
+
+Response time depends on the selected model, provider availability, network connection and usage limits. For a quick comparison, open **Settings > AI Provider**, select an available model manually instead of Auto, and send the same short prompt again. If the manual model is faster, keep it selected while troubleshooting; this does not by itself establish the cause of the delay.
+
+If both modes are slow, check your internet connection and provider quota or service status. When reporting the issue, include the provider, selected model or Auto mode, approximate response time and any error message. Never share API keys or private prompts.
+
+</details>
+
+<details>
 <summary><strong>Why is brightness or Bluetooth battery unavailable?</strong></summary>
 
 Windows and the hardware must report those capabilities. Use your display's native controls if brightness cannot be adjusted.
