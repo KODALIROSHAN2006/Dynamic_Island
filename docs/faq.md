@@ -38,6 +38,17 @@ If both modes are slow, check your internet connection and provider quota or ser
 </details>
 
 <details>
+<summary><strong>Why does the island stay visible during a fullscreen video?</strong></summary>
+
+Check **Hide in fullscreen** in Settings, then enter the video's actual fullscreen mode rather than just maximizing the browser window. Exit fullscreen to return to normal use.
+
+The current v1.0 candidate includes an embedded YouTube fullscreen-detection correction; the corresponding local source was tested on a DPI-scaled Windows display. Live fullscreen behavior of the exact packaged executable and other browser/hardware combinations remains unverified.
+
+If the issue persists, report the browser and version, Windows version, display scaling, video site, and whether the island stays visible after entering fullscreen or fails to return after leaving it. Do not include private browsing details.
+
+</details>
+
+<details>
 <summary><strong>Why is brightness or Bluetooth battery unavailable?</strong></summary>
 
 Windows and the hardware must report those capabilities. Use your display's native controls if brightness cannot be adjusted.
