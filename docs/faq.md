@@ -15,6 +15,15 @@ Quit an older instance. Verify you have the current official v1.0 EXE and its [c
 </details>
 
 <details>
+<summary><strong>Why does the island look different after restarting Windows?</strong></summary>
+
+An older portable EXE may still be configured to launch at sign-in. Quit the running island, then open the official v1.0 executable from its permanent folder. Compare its SHA-256 hash with the [published checksum](installation.md#verify-the-download) if you are unsure which build you are using.
+
+Check the startup shortcut or Windows Startup Apps configuration for the older executable. Also check **Settings > System > Display > Scale** in Windows: display scaling can affect the apparent size of the pill and its text. If the size still looks wrong, report the display scaling percentage, screen resolution and verified build. Keep your existing application settings intact.
+
+</details>
+
+<details>
 <summary><strong>Can I run without Python?</strong></summary>
 
 Yes. The portable executable extracts its required files automatically at launch. Python 3.13 is only for desktop source development.
