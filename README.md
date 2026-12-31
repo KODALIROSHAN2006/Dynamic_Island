@@ -494,7 +494,7 @@ When reporting a problem, include the app version, Windows version, steps to rep
 
 The maintainer's original contributions are licensed under [Apache License 2.0](LICENSE.md), within the scope described in [NOTICE](NOTICE). Earlier MIT grants remain valid and are preserved in the [legacy MIT license](docs/LEGACY-MIT-LICENSE.md). Third-party software and artwork retain their own terms; see [Credits](CREDITS.md), the [third-party inventory](docs/THIRD-PARTY-INVENTORY.md) and [provenance record](docs/PROVENANCE.md).
 
-The earlier Windows WPF DynamicIsland project by [Mihail Kotovski](https://github.com/mihailkotovski/DynamicIsland) served as a behavior and visual reference. The project is not affiliated with Apple. Development assistance: ChatGPT and OpenAI Codex.
+The project is not affiliated with Apple. Development assistance: ChatGPT and OpenAI Codex.
 
 ---
 
