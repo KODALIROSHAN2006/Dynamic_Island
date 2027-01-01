@@ -15,4 +15,21 @@
 - Complete full-package update: validate release version and SHA-256, verify a trusted publisher signature, stage complete files, preserve the current installation and its credentials, then verify startup and rollback before activation. No partial EXE replacement.
 - Trusted signing: the maintainer reported submitting an eligibility application with current local-build and rights-review limitations disclosed. No approval/certificate has been verified. Complete rights review and exact automated build provenance before trusted signing. Do not claim trusted publisher status or disable antivirus.
 
+## Second-PC validation checklist
+
+Use a separate Windows 11 x64 PC for this pass. Record the Windows version/build (run `winver`), display scaling and resolution, monitor count, and the exact executable SHA-256. Verify the hash using the [installation guide](installation.md#verify-the-download) before testing. Stop if security software blocks the unsigned executable; do not bypass protection.
+
+| Scenario | Expected behavior | Result |
+| --- | --- | --- |
+| First launch | Compact island appears without requiring Python; no maintainer-specific API key or city is preconfigured. | Not run |
+| Quit and relaunch | Island opens again without extraction errors; settings persist where expected. | Not run |
+| Windows sign-in with startup enabled | Only one instance opens from the intended portable executable. | Not run |
+| Sleep and resume | Island remains responsive and the clock refreshes after resuming. | Not run |
+| Browser media, windowed to fullscreen and back | With fullscreen hiding enabled, island hides in actual video fullscreen and returns when fullscreen ends. | Not run |
+| Display scaling and monitor changes | Island stays visible, usable and correctly positioned; record each tested scale and monitor arrangement. | Not run |
+| Microphone and camera indicators | With indicators enabled, test actual sensor activity and check that the relevant dot appears and clears. | Not run |
+| Bluetooth and media controls | A supported device connects/disconnects and available media controls respond; mark unsupported hardware separately. | Not run |
+
+For each scenario record Pass, Fail, or Not applicable, actual behavior, approximate startup duration where relevant, and any reproducible steps. Preserve the original executable and existing user settings. Use the [support guide](../SUPPORT.md) to report sanitized results; never attach credentials, private clipboard content or personal recordings. These rows are proposed tests, not evidence that the current package has passed them.
+
 The current public download remains unsigned and should be treated as a test build. The K7 quarantine report for an earlier build remains unresolved.
